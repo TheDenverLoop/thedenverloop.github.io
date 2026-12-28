@@ -20,14 +20,14 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Denver Loop">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <!-- Art: all illustrations are original inline SVG/CSS. No third-party photos, so no credits needed. -->
 <style>
 :root{
  --ink:#0b2545;--ink-2:#1c3a63;--paper:#f7f4ee;--paper-2:#efeae1;--line:#e2dcd1;--mut:#4f5b6e;--acc:#e8572a;--acc-d:#b3401a;--acc-dd:#9a3615;
  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s6:48px;--s8:64px;--s12:96px;--s16:128px;
  --r:20px;--r-sm:12px;--sh:0 1px 2px rgba(11,37,69,.06),0 12px 32px -12px rgba(11,37,69,.18);
- --display:"Inter Tight",system-ui,sans-serif;--text:"Inter",system-ui,sans-serif;
+ --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--text:"Archivo",system-ui,sans-serif;
 }
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,svg{display:block;max-width:100%}
@@ -211,6 +211,36 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 .clsb.sold{color:#fff;background:#b3261e;border-color:#b3261e}
 .clsb{display:inline-block;font:600 12px/1 var(--text);letter-spacing:.04em;text-transform:uppercase;color:var(--ink);background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:5px 9px;vertical-align:3px;margin-left:6px;white-space:nowrap}
 .more{text-align:center;margin:24px 0 0}
+
+/* ===== v8.7 gig-poster look ===== */
+:root{--r:4px;--r-sm:2px;--sh:none}
+h1,h2,h3{font-weight:800;letter-spacing:0;text-transform:uppercase;line-height:.95}
+h1{font-size:clamp(56px,9vw,120px);font-weight:900;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5vw,64px)}
+h3{font-size:24px;line-height:1.05}
+.eyebrow,.flab,.day h3{font-family:var(--mono);font-weight:600;letter-spacing:.08em}
+.eyebrow{display:inline-block;background:var(--ink);color:var(--paper);padding:5px 8px 4px}
+.btn{border-radius:2px;text-transform:uppercase;letter-spacing:.04em;font-weight:700;border-width:2px}
+.btn-p{box-shadow:4px 4px 0 var(--ink)}.btn-p:hover{box-shadow:2px 2px 0 var(--ink);transform:translate(2px,2px)}
+.btn-s{border-color:var(--ink);background:transparent}
+.chip{border-radius:2px;border:2px solid var(--ink);background:transparent;font-weight:600;text-transform:uppercase;font-size:13px;letter-spacing:.04em;padding:9px 12px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.badge{border-radius:0;font-family:var(--mono);background:transparent;border:1.5px solid currentColor;color:var(--ink)}
+.sel,.navlist,.mnav summary{border-radius:2px!important;border:2px solid var(--ink)!important}
+.pick,.step,.tier,.spc,.sp-tz{border-radius:0!important;box-shadow:none!important;border:2px solid var(--ink);background:#fff}
+.pick:hover{transform:none;box-shadow:6px 6px 0 var(--acc)!important}
+.pick .ph{border-bottom:2px solid var(--ink)}
+.step .n{border-radius:0;background:var(--acc);color:#fff;font-size:22px}
+.day h3{color:var(--ink);border-bottom:3px solid var(--ink)}
+.ev .t{font-family:var(--mono);font-weight:600;font-size:14px}
+.ev .tt{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:22px;letter-spacing:.01em;line-height:1}
+.ticker{font-family:var(--mono);text-transform:uppercase;font-size:13px;letter-spacing:.05em;border-top:3px solid var(--acc);border-bottom:3px solid var(--acc)}
+.cta{border-radius:0;box-shadow:8px 8px 0 var(--ink)}
+.art .scene,.art{border-radius:0!important}
+.sec-head{border-top:4px solid var(--ink);padding-top:16px}
+.dl-end{border-radius:0;font-family:var(--mono);background:var(--acc);color:#fff}
+.sp-live{border-radius:0}
+.mnav-p a{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:22px}
 </style>
 </head>
 <body>
