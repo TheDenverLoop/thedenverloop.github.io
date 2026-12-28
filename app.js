@@ -74,9 +74,9 @@ function chips(el,vals,cur,set){el.innerHTML=vals.map(function(v){return '<butto
 (function(){var sel=document.getElementById('fArea'),fb=document.getElementById('fbar'),tg=document.getElementById('fToggle'),nav=document.querySelector('.nav');
  sel.onchange=function(){area=sel.value;syncUrl();renderList()};
  document.getElementById('fReset').onclick=function(){cat='';area='';pick=false;setRange('','')};
- tg.onclick=function(){var o=!fb.classList.contains('open');fb.classList.toggle('open',o);tg.setAttribute('aria-expanded',String(o))};
+ tg.onclick=function(){var o=!fb.classList.contains('open');fb.classList.toggle('open',o);tg.setAttribute('aria-expanded',String(o));pad()};
  function top(){fb.style.top=(nav?nav.offsetHeight:0)+'px'}top();addEventListener('resize',top);
- var sent=document.getElementById('fSent'),was=null;function chk(){var st=matchMedia('(max-width:700px)').matches&&sent.getBoundingClientRect().top<(nav?nav.offsetHeight:0)-1;if(st===was)return;was=st;fb.classList.toggle('stuck',st);if(!st)fb.classList.remove('open');tg.setAttribute('aria-expanded',String(!st||fb.classList.contains('open')))}addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);chk()})();
+ var sent=document.getElementById('fSent'),was=null,h0=0;function pad(){fb.style.marginBottom='';if(!fb.classList.contains('stuck'))return;var mb=parseFloat(getComputedStyle(fb).marginBottom)||0,d=h0-fb.offsetHeight;if(d>0)fb.style.marginBottom=(mb+d)+'px'}function chk(){var st=matchMedia('(max-width:700px)').matches&&sent.getBoundingClientRect().top<(nav?nav.offsetHeight:0)-1;if(st===was)return;was=st;if(st)h0=fb.offsetHeight;fb.classList.toggle('stuck',st);if(!st)fb.classList.remove('open');pad();tg.setAttribute('aria-expanded',String(!st||fb.classList.contains('open')))}addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);chk()})();
 var PAGE=60,lim=60,lastSig=null;
 function renderList(){
  var cats=[...new Set(all.map(function(e){return e.category}).filter(Boolean))];if(all.some(isCom)&&cats.indexOf('Comedy')<0)cats.push('Comedy');cats.sort();if(all.some(function(e){return e.kids}))cats.push('Kids');if(all.some(function(e){return e['class']}))cats.push('Classes');
