@@ -207,19 +207,8 @@
   "price": null,
   "url": "https://dairyblock.com/events/seven-grand-whiskey-society-5/2026-12-30/",
   "source": "Dairy Block",
-  "featured": false
- },
- {
-  "id": "evt-833",
-  "title": "Dazzle Membership",
-  "start": "2026-12-30T01:00:00-07:00",
-  "venue": "Dazzle",
-  "neighborhood": "Downtown",
-  "category": "Music",
-  "price": null,
-  "url": "https://tickets.venuepilot.com/e/dazzle-membership-2026-12-30-dazzle-the-arts-complex-denver-320c4b",
-  "source": "Dazzle",
-  "featured": false
+  "featured": false,
+  "allDay": true
  },
  {
   "id": "evt-521",
@@ -258,18 +247,6 @@
   "featured": false
  },
  {
-  "id": "evt-551",
-  "title": "Christmas in Color",
-  "start": "2026-12-30T17:00:00-07:00",
-  "venue": "Red Rocks Amphitheatre",
-  "neighborhood": "Morrison",
-  "category": "Family",
-  "price": null,
-  "url": "https://www.redrocksonline.com/events/christmas-in-color-2-2/",
-  "source": "Red Rocks Amphitheatre",
-  "featured": false
- },
- {
   "id": "evt-834",
   "title": "Otis Taylor",
   "start": "2026-12-30T17:00:00-07:00",
@@ -296,7 +273,7 @@
  },
  {
   "id": "evt-658",
-  "title": "DeadPhish Orchestra w/ Gabe Mintz & the Sparrows **WEDNESDAY 12/30**",
+  "title": "DeadPhish Orchestra w/ Gabe Mintz & the Sparrows",
   "start": "2026-12-30T19:00:00-07:00",
   "venue": "Cervantes' Other Side",
   "neighborhood": "Five Points",
@@ -340,7 +317,7 @@
  },
  {
   "id": "evt-731",
-  "title": "The Infamous Stringdusters - 2 NIGHTS! with Broken Compass Bluegrass (12/31 ONLY)",
+  "title": "The Infamous Stringdusters - 2 NIGHTS! with Broken Compass Bluegrass",
   "start": "2026-12-30T20:00:00-07:00",
   "venue": "Boulder Theater",
   "neighborhood": "Boulder",
@@ -638,7 +615,7 @@
  },
  {
   "id": "evt-661",
-  "title": "DeadPhish Orchestra w/ Flash Mountain Flood **THURSDAY 12/31**",
+  "title": "DeadPhish Orchestra w/ Flash Mountain Flood",
   "start": "2026-12-31T20:00:00-07:00",
   "venue": "Cervantes' Other Side",
   "neighborhood": "Five Points",
@@ -686,7 +663,7 @@
  },
  {
   "id": "evt-706",
-  "title": "Face To Face - 35th Anniversary NYE. ****SOLD OUT****",
+  "title": "Face To Face - 35th Anniversary NYE",
   "start": "2026-12-31T20:30:00-07:00",
   "venue": "The Oriental Theater",
   "neighborhood": "Berkeley",
@@ -694,7 +671,8 @@
   "price": null,
   "url": "https://theorientaltheater.com/",
   "source": "The Oriental Theater",
-  "featured": false
+  "featured": false,
+  "soldOut": true
  },
  {
   "id": "evt-785",
@@ -877,18 +855,6 @@
   "price": null,
   "url": "https://www.redrocksonline.com/events/",
   "source": "Red Rocks",
-  "featured": false
- },
- {
-  "id": "evt-553",
-  "title": "Christmas in Color",
-  "start": "2027-01-01T17:00:00-07:00",
-  "venue": "Red Rocks Amphitheatre",
-  "neighborhood": "Morrison",
-  "category": "Family",
-  "price": null,
-  "url": "https://www.redrocksonline.com/events/christmas-in-color-2-4/",
-  "source": "Red Rocks Amphitheatre",
   "featured": false
  },
  {
@@ -1161,7 +1127,7 @@
  },
  {
   "id": "evt-841",
-  "title": "Kids' Matinee: The Man Who Blamed His Farts on the Animals, a musical, interactive event.",
+  "title": "Kids' Matinee: The Man Who Blamed His Farts on the Animals, a musical, interactive event",
   "start": "2027-01-02T12:00:00-07:00",
   "venue": "Dazzle",
   "neighborhood": "Downtown",
@@ -1247,20 +1213,8 @@
   "featured": true
  },
  {
-  "id": "evt-554",
-  "title": "Christmas in Color",
-  "start": "2027-01-02T17:00:00-07:00",
-  "venue": "Red Rocks Amphitheatre",
-  "neighborhood": "Morrison",
-  "category": "Family",
-  "price": null,
-  "url": "https://www.redrocksonline.com/events/christmas-in-color-2-5/",
-  "source": "Red Rocks Amphitheatre",
-  "featured": false
- },
- {
   "id": "evt-842",
-  "title": "Ty Morris and H.O.W.",
+  "title": "Ty Morris and H.O.W",
   "start": "2027-01-02T18:00:00-07:00",
   "venue": "Dazzle",
   "neighborhood": "Downtown",
@@ -1721,7 +1675,8 @@
   "price": null,
   "url": "https://dairyblock.com/events/seven-grand-whiskey-society-5/2027-01-06/",
   "source": "Dairy Block",
-  "featured": false
+  "featured": false,
+  "allDay": true
  },
  {
   "id": "evt-137",
@@ -2487,7 +2442,7 @@
  },
  {
   "id": "evt-666",
-  "title": "Denver Comes Alive ft. Eric Krasno, George Porter Jr, Ivan Neville & More w/ MTN Lion, Deadtronica (Late Set) **SATURDAY 1/9**",
+  "title": "Denver Comes Alive ft. Eric Krasno, George Porter Jr, Ivan Neville & More w/ MTN Lion, Deadtronica (Late Set)",
   "start": "2027-01-09T19:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -2847,7 +2802,7 @@
  },
  {
   "id": "evt-668",
-  "title": "Swing Nights Lindy Jam **TUESDAY 1/12**",
+  "title": "Swing Nights Lindy Jam",
   "start": "2027-01-12T18:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -2879,7 +2834,8 @@
   "price": null,
   "url": "https://dairyblock.com/events/seven-grand-whiskey-society-5/2027-01-13/",
   "source": "Dairy Block",
-  "featured": false
+  "featured": false,
+  "allDay": true
  },
  {
   "id": "evt-252",
@@ -3346,7 +3302,7 @@
  },
  {
   "id": "evt-672",
-  "title": "Yonder Mountain String Band w/ Remedy Tree **FRIDAY 1/15**",
+  "title": "Yonder Mountain String Band w/ Remedy Tree",
   "start": "2027-01-15T19:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -3601,7 +3557,7 @@
  },
  {
   "id": "evt-674",
-  "title": "Yonder Mountain String Band w/ Pixie & The Partygrass Boys **SATURDAY 1/16**",
+  "title": "Yonder Mountain String Band w/ Pixie & The Partygrass Boys",
   "start": "2027-01-16T19:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -4065,7 +4021,7 @@
  },
  {
   "id": "evt-675",
-  "title": "Swing Nights Lindy Jam **TUESDAY 1/19**",
+  "title": "Swing Nights Lindy Jam",
   "start": "2027-01-19T18:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -4134,7 +4090,8 @@
   "price": null,
   "url": "https://dairyblock.com/events/seven-grand-whiskey-society-5/2027-01-20/",
   "source": "Dairy Block",
-  "featured": false
+  "featured": false,
+  "allDay": true
  },
  {
   "id": "evt-255",
@@ -4324,18 +4281,6 @@
   "price": null,
   "url": "https://tickets.coloradosymphony.org/7952/7956",
   "source": "Colorado Symphony",
-  "featured": false
- },
- {
-  "id": "evt-523",
-  "title": "William Shatner: VIP Photo Opportunity",
-  "start": "2027-01-21T19:00:00-07:00",
-  "venue": "Paramount Theatre",
-  "neighborhood": "Downtown",
-  "category": "Music",
-  "price": null,
-  "url": "https://www.ticketmaster.com/william-shatner-vip-photo-opportunity-denver-colorado-01-21-2027/event/1E006523A850A1A3",
-  "source": "Paramount Theatre",
   "featured": false
  },
  {
@@ -4560,7 +4505,7 @@
  },
  {
   "id": "evt-678",
-  "title": "Lotus w/ Michael Wilbur (of Moon Hooch), Mike Greenfield (Late Set) **FRIDAY 1/22**",
+  "title": "Lotus w/ Michael Wilbur (of Moon Hooch), Mike Greenfield (Late Set)",
   "start": "2027-01-22T19:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -4833,7 +4778,7 @@
  },
  {
   "id": "evt-679",
-  "title": "Lotus w/ Michael Wilbur (of Moon Hooch) **SATURDAY 1/23**",
+  "title": "Lotus w/ Michael Wilbur (of Moon Hooch)",
   "start": "2027-01-23T19:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -5138,7 +5083,7 @@
  },
  {
   "id": "evt-681",
-  "title": "Swing Nights Lindy Jam **TUESDAY 1/26**",
+  "title": "Swing Nights Lindy Jam",
   "start": "2027-01-26T18:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -5170,7 +5115,8 @@
   "price": null,
   "url": "https://dairyblock.com/events/seven-grand-whiskey-society-5/2027-01-27/",
   "source": "Dairy Block",
-  "featured": false
+  "featured": false,
+  "allDay": true
  },
  {
   "id": "evt-259",
@@ -5336,18 +5282,6 @@
   "price": null,
   "url": "https://dairyblock.com/events/thursday-jazz-at-seven-grand/2027-01-28/",
   "source": "Dairy Block",
-  "featured": false
- },
- {
-  "id": "evt-397",
-  "title": "Dark Star Orchestra - 2 Day Pass (1/29 - 1/30)",
-  "start": "2027-01-29T17:55:00-07:00",
-  "venue": "Fillmore Auditorium",
-  "neighborhood": "Capitol Hill",
-  "category": "Music",
-  "price": null,
-  "url": "https://www.axs.com/events/1653818",
-  "source": "Fillmore Auditorium",
   "featured": false
  },
  {
@@ -5613,7 +5547,7 @@
  },
  {
   "id": "evt-685",
-  "title": "**SOLD OUT** Party Pupils: Yacht House",
+  "title": "Party Pupils: Yacht House",
   "start": "2027-01-30T19:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -5621,7 +5555,8 @@
   "price": null,
   "url": "https://cervantesmasterpiece.com/event/sold-out-party-pupils-yacht-house/cervantes-masterpiece-ballroom/denver-colorado/",
   "source": "Cervantes' Masterpiece Ballroom",
-  "featured": false
+  "featured": false,
+  "soldOut": true
  },
  {
   "id": "evt-816",
@@ -5789,7 +5724,7 @@
  },
  {
   "id": "evt-687",
-  "title": "Party Pupils: Yacht House **2nd Night Added**",
+  "title": "Party Pupils: Yacht House (2nd night added)",
   "start": "2027-01-31T15:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -7016,7 +6951,7 @@
  },
  {
   "id": "evt-698",
-  "title": "Duffrey w/ Russ Liquid, Kuhlin, DJ Rewild, Duffrey Opening Beats Set **FRIDAY 2/12**",
+  "title": "Duffrey w/ Russ Liquid, Kuhlin, DJ Rewild, Duffrey Opening Beats Set",
   "start": "2027-02-12T20:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",
@@ -7263,7 +7198,7 @@
  },
  {
   "id": "evt-699",
-  "title": "Duffrey w/ Keota, Restraint, FREQ, Duffrey Opening Beats Set **SATURDAY 2/13**",
+  "title": "Duffrey w/ Keota, Restraint, FREQ, Duffrey Opening Beats Set",
   "start": "2027-02-13T20:00:00-07:00",
   "venue": "Cervantes' Masterpiece Ballroom",
   "neighborhood": "Five Points",

@@ -12,7 +12,7 @@ function mins(t){var m=/^(\d{1,2}):(\d{2})/.exec(t||'');return m?+m[1]*60+ +m[2]
 function days(r){var s={};(r.days||[]).forEach(function(d){d=String(d).toLowerCase();if(/daily|every/.test(d))DN.forEach(function(x){s[x]=1});else if(/weekday/.test(d))DN.slice(1,6).forEach(function(x){s[x]=1});else if(/weekend/.test(d)){s.sat=s.sun=1}else if(DN.indexOf(d.slice(0,3))>-1)s[d.slice(0,3)]=1});return s}
 function on(r,di){return !!days(r)[DN[di]]}
 function t12(t){var m=mins(t);if(m==null)return '';var h=Math.floor(m/60)%24,mm=m%60;return (h%12||12)+(mm?':'+(mm<10?'0':'')+mm:'')+(h<12?' AM':' PM')}
-function span(r){var a=mins(r.startTime),b=mins(r.endTime);if(a==null)return null;if(b==null)b=a+120;if(b<=a)b+=1440;return[a,b]}
+function span(r){var a=mins(r.startTime),b=mins(r.endTime);if(a==null)return null;if(b==null)b=26*60;if(b<=a)b+=1440;return[a,b]}
 function liveNow(r,n){var s=span(r);if(!s)return false;if(on(r,n.d)&&n.m>=s[0]&&n.m<s[1])return true;var y=(n.d+6)%7;return on(r,y)&&s[1]>1440&&n.m<s[1]-1440}
 function tonight(r,n){var s=span(r);return s&&on(r,n.d)&&s[0]>=900&&s[1]>n.m&&!liveNow(r,n)}
 function dayTxt(r){var s=days(r),k=DN.filter(function(d){return s[d]});if(k.length===7)return 'Daily';var wd=['mon','tue','wed','thu','fri'];if(k.length===5&&wd.every(function(d){return s[d]}))return 'Mon to Fri';if(k.length===2&&s.sat&&s.sun)return 'Sat and Sun';return k.map(function(d){return DL[d]}).join(', ')}
@@ -20,9 +20,9 @@ function vdate(d){var t=Date.parse(d+'T12:00:00');return isNaN(t)?esc(d):new Int
 function card(r,n){var live=liveNow(r,n);
  return '<article class="spc"><div class="sp-top"><span class="badge">'+esc(TYPES[r.type]||'Special')+'</span>'+(live?'<span class="sp-live">Happening now</span>':'')+'</div>'+
  '<h3>'+esc(r.venue)+'</h3><p class="sp-deal">'+esc(r.deal)+'</p>'+
- '<div class="meta">'+esc(dayTxt(r))+(r.startTime?' · '+t12(r.startTime)+(r.endTime?' to '+t12(r.endTime):''):'')+(r.neighborhood?' · '+esc(r.neighborhood):'')+'</div>'+
+ '<div class="meta">'+esc(dayTxt(r))+(r.startTime?' · '+t12(r.startTime)+(r.endTime?' to '+t12(r.endTime):' to close'):'')+(r.neighborhood?' · '+esc(r.neighborhood):'')+'</div>'+
  '<div class="src">Verified '+vdate(r.lastVerified)+' · <a href="'+esc(safe(r.url))+'" target="_blank" rel="noopener">Source</a></div></article>'}
-function mini(r,n){var s=span(r);return '<li><b>'+esc(r.venue)+'</b> <span>'+esc(r.deal)+'</span> <em>'+(liveNow(r,n)?'until '+t12(r.endTime):t12(r.startTime))+(r.neighborhood?' · '+esc(r.neighborhood):'')+'</em></li>'}
+function mini(r,n){var s=span(r);return '<li><b>'+esc(r.venue)+'</b> <span>'+esc(r.deal)+'</span> <em>'+(liveNow(r,n)?(r.endTime?'until '+t12(r.endTime):'until close'):t12(r.startTime))+(r.neighborhood?' · '+esc(r.neighborhood):'')+'</em></li>'}
 function teaser(){var el=document.getElementById('spTeaser');if(!el)return;var n=now();
  var a=rows.filter(function(r){return liveNow(r,n)}),b=rows.filter(function(r){return tonight(r,n)}).sort(function(x,y){return mins(x.startTime)-mins(y.startTime)});
  function col(t,l,e){return '<div class="sp-col"><h3>'+t+' <span class="sp-n">'+l.length+'</span></h3>'+(l.length?'<ul>'+l.slice(0,4).map(function(r){return mini(r,n)}).join('')+'</ul>':'<p class="mut">'+e+'</p>')+'</div>'}

@@ -58,7 +58,7 @@ function dateChips(){var P=presets(),el=document.getElementById('fDate'),cur='An
 /* ---------- render ---------- */
 var SK={beginner:'Beginner',all:'All levels',advanced:'Advanced'};
 function cls(e){if(!e['class'])return '';var k=String(e.skill||'').toLowerCase();return ' <span class="clsb">Class'+(SK[k]?' · '+SK[k]:'')+'</span>'}
-function kid(e){return cls(e)+(e.kids?' <span class="kid" title="Made for kids"><svg aria-hidden="true"><use href="#i-kid"/></svg><span class="vh">Made for kids</span></span>':'')}
+function kid(e){return cls(e)+(e.soldOut?' <span class="clsb sold">Sold out</span>':'')+(e.kids?' <span class="kid" title="Made for kids"><svg aria-hidden="true"><use href="#i-kid"/></svg><span class="vh">Made for kids</span></span>':'')}
 function meta(e){return whenLabel(e)+' · '+esc(e.venue)+(e.neighborhood?' · '+esc(e.neighborhood):'')}
 function imgOk(m){return m&&typeof m.src==='string'&&/^(img\/[\w\/.-]+|https:\/\/[^"'<>\s]+)$/.test(m.src)}
 function card(e){var c=COL[e.category]||'#2a2d3a',i=ICON[e.category]||'i-pin',m=e.image;
