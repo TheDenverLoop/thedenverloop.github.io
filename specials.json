@@ -1,0 +1,841 @@
+[
+ {
+  "id": "spc-001",
+  "venue": "Avanti Food & Beverage",
+  "neighborhood": "LoHi",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "14:00",
+  "endTime": "18:00",
+  "deal": "Weekday happy hour with food and drink specials",
+  "type": "happy-hour",
+  "url": "https://avantifandb.com/event/happy-hour/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-002",
+  "venue": "Avanti Food & Beverage",
+  "neighborhood": "LoHi",
+  "days": [
+   "Wed"
+  ],
+  "startTime": "20:00",
+  "endTime": null,
+  "deal": "Girls Night: $10 espresso martinis and $20 wine bottles",
+  "type": "deal-night",
+  "url": "https://avantifandb.com/event/girls-night/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-003",
+  "venue": "Avanti Food & Beverage",
+  "neighborhood": "LoHi",
+  "days": [
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "11:00",
+  "endTime": "14:00",
+  "deal": "Weekend brunch; mimosas $10 glass or $30 carafe",
+  "type": "brunch",
+  "url": "https://avantifandb.com/brunch/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-004",
+  "venue": "Linger",
+  "neighborhood": "LoHi",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "16:00",
+  "endTime": "18:00",
+  "deal": "Weekday happy hour; bao buns $6.50, spicy tuna taco $5, wagyu slider $8.50",
+  "type": "happy-hour",
+  "url": "https://ediblebeats.com/wp-content/uploads/2026/10/Linger-HH-Menu-_Q4_2026_10.8.pdf",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-005",
+  "venue": "Root Down",
+  "neighborhood": "Highlands",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "16:00",
+  "endTime": "18:00",
+  "deal": "Bar-only weekday happy hour; lamb slider $8, sweet potato tots $5.50",
+  "type": "happy-hour",
+  "url": "https://ediblebeats.com/wp-content/uploads/2026/08/8.13.26-RD-HH.pdf",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-006",
+  "venue": "El Five",
+  "neighborhood": "LoHi",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "16:00",
+  "endTime": "17:30",
+  "deal": "Daily happy hour; spritzes $8, house wine $9, lager $6, pintxos from $5",
+  "type": "happy-hour",
+  "url": "https://ediblebeats.com/wp-content/uploads/2026/08/El-Five-HH.png",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-007",
+  "venue": "Recess Beer Garden",
+  "neighborhood": "LoHi",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "15:00",
+  "endTime": "18:00",
+  "deal": "$5 wells and select drafts, $7 smashburger and mules, $9 Caesar",
+  "type": "happy-hour",
+  "url": "https://www.recessbeergarden.com/happyhour",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-008",
+  "venue": "Denver Beer Co. Platte Street",
+  "neighborhood": "LoHi",
+  "days": [
+   "Wed"
+  ],
+  "startTime": "19:00",
+  "endTime": null,
+  "deal": "Free weekly Denver Trivia League team trivia (teams up to 6)",
+  "type": "trivia",
+  "url": "https://denverbeerco.com/events/denver-trivia-league-at-platte-st/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-009",
+  "venue": "Tavernetta",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "15:00",
+  "endTime": "18:00",
+  "deal": "Daily happy hour in bar and lounge; cicchetti from $5, salumi $12",
+  "type": "happy-hour",
+  "url": "https://www.tavernettadenver.com/menus/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-010",
+  "venue": "Jax Fish House & Oyster Bar",
+  "neighborhood": "LoDo",
+  "days": [
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "15:30",
+  "endTime": "18:00",
+  "deal": "Happy hour with oyster and seafood specials",
+  "type": "happy-hour",
+  "url": "https://www.jaxfishhouse.com/menu/happy-hour/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-011",
+  "venue": "Jax Fish House & Oyster Bar",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon"
+  ],
+  "startTime": "15:30",
+  "endTime": null,
+  "deal": "All-night Monday happy hour",
+  "type": "happy-hour",
+  "url": "https://www.jaxfishhouse.com/menu/happy-hour/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-012",
+  "venue": "Rioja",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "14:30",
+  "endTime": "17:00",
+  "deal": "Daily happy hour on drinks and cocktails",
+  "type": "happy-hour",
+  "url": "https://www.riojadenver.com",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-013",
+  "venue": "Bistro Vendome",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "16:00",
+  "endTime": "18:00",
+  "deal": "Happy hour every day of the week",
+  "type": "happy-hour",
+  "url": "https://www.bistrovendome.com",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-014",
+  "venue": "Osteria Marco",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "15:00",
+  "endTime": "17:00",
+  "deal": "Prosecco $5, drafts $7, house wine $8, Negroni $9; bites from $4",
+  "type": "happy-hour",
+  "url": "https://www.osteriamarco.com",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-015",
+  "venue": "Ultreia",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "15:00",
+  "endTime": "18:00",
+  "deal": "Specially priced drinks and pintxos daily",
+  "type": "happy-hour",
+  "url": "https://www.ultreiadenver.com",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-016",
+  "venue": "Terminal Bar",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat"
+  ],
+  "startTime": "16:00",
+  "endTime": "18:00",
+  "deal": "Union Station bar happy hour (also all day Sunday)",
+  "type": "happy-hour",
+  "url": "https://www.denverunionstation.com/locations/terminal-bar/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-017",
+  "venue": "Hopdoddy Burger Bar Union Station",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu"
+  ],
+  "startTime": "15:00",
+  "endTime": "18:00",
+  "deal": "Dine-in happy hour at the Union Station location",
+  "type": "happy-hour",
+  "url": "https://www.hopdoddy.com/locations/unionstation",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-018",
+  "venue": "Hapa Sushi LoDo",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "14:30",
+  "endTime": "17:30",
+  "deal": "Early bird HH: 2 rolls for $12, $7 house wine, $6.60 wells, $4 Hapa beer",
+  "type": "happy-hour",
+  "url": "https://hapasushi.com/pages/lodo",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-019",
+  "venue": "Hapa Sushi LoDo",
+  "neighborhood": "LoDo",
+  "days": [
+   "Fri",
+   "Sat"
+  ],
+  "startTime": "22:00",
+  "endTime": "00:00",
+  "deal": "Night Owl HH: 2 rolls for $12, $12 sake bomb, $7 house wine",
+  "type": "happy-hour",
+  "url": "https://hapasushi.com/pages/lodo",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-020",
+  "venue": "Denver Milk Market",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "15:00",
+  "endTime": "18:00",
+  "deal": "Weekday happy hour food and drink specials in the food hall",
+  "type": "happy-hour",
+  "url": "https://www.denvermilkmarket.com/happenings",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-021",
+  "venue": "Denver Milk Market",
+  "neighborhood": "LoDo",
+  "days": [
+   "Mon"
+  ],
+  "startTime": "12:00",
+  "endTime": "20:00",
+  "deal": "All-day Monday happy hour specials",
+  "type": "happy-hour",
+  "url": "https://www.denvermilkmarket.com/happenings",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-022",
+  "venue": "Denver Milk Market",
+  "neighborhood": "LoDo",
+  "days": [
+   "Thu"
+  ],
+  "startTime": "19:00",
+  "endTime": "21:00",
+  "deal": "Geeks Who Drink trivia night",
+  "type": "trivia",
+  "url": "https://www.denvermilkmarket.com/happenings",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-023",
+  "venue": "Denver Milk Market",
+  "neighborhood": "LoDo",
+  "days": [
+   "Sun"
+  ],
+  "startTime": "11:00",
+  "endTime": "13:00",
+  "deal": "Drag Queen Bingo Brunch",
+  "type": "brunch",
+  "url": "https://www.denvermilkmarket.com/happenings",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-024",
+  "venue": "BrewDog Denver",
+  "neighborhood": "RiNo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "16:00",
+  "endTime": "18:00",
+  "deal": "$5 house-brewed beers daily",
+  "type": "happy-hour",
+  "url": "https://drink.brewdog.com/denver",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-025",
+  "venue": "BrewDog Denver",
+  "neighborhood": "RiNo",
+  "days": [
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "11:00",
+  "endTime": "14:00",
+  "deal": "Bottomless mimosas and beermosas $20 per person",
+  "type": "brunch",
+  "url": "https://drink.brewdog.com/denver",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-026",
+  "venue": "Dio Mio",
+  "neighborhood": "RiNo",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu"
+  ],
+  "startTime": "16:00",
+  "endTime": "18:00",
+  "deal": "Happy hour Monday to Thursday",
+  "type": "happy-hour",
+  "url": "https://www.diomiopasta.com",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-027",
+  "venue": "Punch Bowl Social Denver",
+  "neighborhood": "Baker",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "15:00",
+  "endTime": "18:00",
+  "deal": "Weekday happy hour menu; bites from $5",
+  "type": "happy-hour",
+  "url": "https://www.punchbowlsocial.com/location/denver",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-028",
+  "venue": "Punch Bowl Social Denver",
+  "neighborhood": "Baker",
+  "days": [
+   "Mon"
+  ],
+  "startTime": "19:00",
+  "endTime": "21:00",
+  "deal": "Weekly Trivia Showdown, free to play, prizes incl. gift cards and merch",
+  "type": "trivia",
+  "url": "https://www.punchbowlsocial.com/location/denver",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-029",
+  "venue": "Punch Bowl Social Denver",
+  "neighborhood": "Baker",
+  "days": [
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "10:00",
+  "endTime": "15:00",
+  "deal": "Weekend brunch menu",
+  "type": "brunch",
+  "url": "https://www.punchbowlsocial.com/location/denver",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-030",
+  "venue": "Sputnik",
+  "neighborhood": "South Broadway",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "16:00",
+  "endTime": "18:00",
+  "deal": "$3 PBR, $2 Tivoli Outlaw drafts, $4 wells, $5 wine, $2.50 tacos, $3 fries (dine-in)",
+  "type": "happy-hour",
+  "url": "https://sputnikdenver.com/happy-hour",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-031",
+  "venue": "Sputnik",
+  "neighborhood": "South Broadway",
+  "days": [
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "11:00",
+  "endTime": "15:00",
+  "deal": "Weekend brunch menu",
+  "type": "brunch",
+  "url": "https://sputnikdenver.com",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-032",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "14:00",
+  "endTime": "18:00",
+  "deal": "BOGO on many draft taps, house margaritas and well drinks",
+  "type": "happy-hour",
+  "url": "https://historiansalehouse.com/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-033",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Mon",
+   "Wed"
+  ],
+  "startTime": "14:00",
+  "endTime": "15:00",
+  "deal": "$11.95 burger/chicken/veggie patty w/ fries + 10oz beer, margarita or well",
+  "type": "deal-night",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-034",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Thu"
+  ],
+  "startTime": "11:00",
+  "endTime": "15:00",
+  "deal": "$11.95 burger/chicken/veggie patty w/ fries + 10oz beer, margarita or well",
+  "type": "deal-night",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-035",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Fri"
+  ],
+  "startTime": "10:00",
+  "endTime": "15:00",
+  "deal": "$11.95 burger/chicken/veggie patty w/ fries + 10oz beer, margarita or well",
+  "type": "deal-night",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-036",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Mon"
+  ],
+  "startTime": "14:00",
+  "endTime": "00:00",
+  "deal": "$12.95 sandwiches; $10 six wings w/ fries + 10oz draft",
+  "type": "deal-night",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-037",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Tue"
+  ],
+  "startTime": "14:00",
+  "endTime": "00:00",
+  "deal": "$11.95 burger special with 10oz draft, margarita or well",
+  "type": "deal-night",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-038",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Wed"
+  ],
+  "startTime": "15:00",
+  "endTime": "00:00",
+  "deal": "$14 chicken strips with fries and $5 wells",
+  "type": "deal-night",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-039",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Thu"
+  ],
+  "startTime": "18:00",
+  "endTime": "00:00",
+  "deal": "3-slider plate with fries and $5 house margaritas",
+  "type": "deal-night",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-040",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Fri"
+  ],
+  "startTime": "11:00",
+  "endTime": "02:00",
+  "deal": "$15.95 fish and chips with 10oz draft, margarita or well",
+  "type": "deal-night",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-041",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "10:00",
+  "endTime": "14:00",
+  "deal": "$18 bottomless mimosas with entree purchase",
+  "type": "brunch",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-042",
+  "venue": "Historians Ale House",
+  "neighborhood": "Baker",
+  "days": [
+   "Sun"
+  ],
+  "startTime": "16:00",
+  "endTime": "00:00",
+  "deal": "BOGO drafts, wells and margaritas",
+  "type": "happy-hour",
+  "url": "https://historiansalehouse.com/specials",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-043",
+  "venue": "North Italia Cherry Creek",
+  "neighborhood": "Cherry Creek",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "15:00",
+  "endTime": "18:00",
+  "deal": "Bar happy hour; snacks and flatbreads $10, spritz and snacks $15",
+  "type": "happy-hour",
+  "url": "https://www.northitalia.com/locations/denver-co-cherry-creek/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-044",
+  "venue": "North Italia Cherry Creek",
+  "neighborhood": "Cherry Creek",
+  "days": [
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "11:00",
+  "endTime": "16:00",
+  "deal": "Weekend brunch menu",
+  "type": "brunch",
+  "url": "https://www.northitalia.com/locations/denver-co-cherry-creek/",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-045",
+  "venue": "Kona Grill Denver",
+  "neighborhood": "Cherry Creek",
+  "days": [
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "14:00",
+  "endTime": "18:00",
+  "deal": "Happy hour: $3, $6 and $9 cocktails, sushi and bar bites",
+  "type": "happy-hour",
+  "url": "https://konagrill.com/locations/denver",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-046",
+  "venue": "Kona Grill Denver",
+  "neighborhood": "Cherry Creek",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "21:00",
+  "endTime": null,
+  "deal": "Late-night happy hour: $3/$6/$9 cocktails, sushi, bar bites",
+  "type": "happy-hour",
+  "url": "https://konagrill.com/locations/denver",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-047",
+  "venue": "Kona Grill Denver",
+  "neighborhood": "Cherry Creek",
+  "days": [
+   "Sun"
+  ],
+  "startTime": "10:00",
+  "endTime": null,
+  "deal": "Sunday brunch menu with cocktails",
+  "type": "brunch",
+  "url": "https://konagrill.com/locations/denver",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-048",
+  "venue": "Charlie Brown's Bar & Grill",
+  "neighborhood": "Capitol Hill",
+  "days": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "16:00",
+  "endTime": "19:00",
+  "deal": "Daily happy hour at the piano bar",
+  "type": "happy-hour",
+  "url": "https://charliebrownsbarandgrill.com",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-049",
+  "venue": "Ace Eat Serve",
+  "neighborhood": "Capitol Hill",
+  "days": [
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "startTime": "16:00",
+  "endTime": "18:00",
+  "deal": "Happy hour featuring $5 frozen cocktails",
+  "type": "happy-hour",
+  "url": "https://acedenver.com",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-050",
+  "venue": "Ace Eat Serve",
+  "neighborhood": "Capitol Hill",
+  "days": [
+   "Sat"
+  ],
+  "startTime": "15:00",
+  "endTime": "18:00",
+  "deal": "Weekend happy hour featuring $5 frozen cocktails",
+  "type": "happy-hour",
+  "url": "https://acedenver.com",
+  "lastVerified": "2026-12-28"
+ },
+ {
+  "id": "spc-051",
+  "venue": "Ace Eat Serve",
+  "neighborhood": "Capitol Hill",
+  "days": [
+   "Sat",
+   "Sun"
+  ],
+  "startTime": "09:00",
+  "endTime": "15:00",
+  "deal": "Weekend brunch",
+  "type": "brunch",
+  "url": "https://acedenver.com",
+  "lastVerified": "2026-12-28"
+ }
+]
