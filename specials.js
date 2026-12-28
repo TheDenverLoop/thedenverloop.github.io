@@ -43,7 +43,7 @@ function render(){var b=document.getElementById('spSample');if(b)b.hidden=!isSam
  var sec=document.getElementById('specials'),tz=document.getElementById('spHome');
  if(!rows.length){if(sec)sec.hidden=true;if(tz)tz.hidden=true;document.querySelectorAll('a[href="#specials"]').forEach(function(a){a.parentNode.tagName==='LI'?a.parentNode.hidden=true:a.hidden=true});return}
  teaser();list()}
-function load(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function load(u,n){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){if((n||0)<3)return new Promise(function(ok){setTimeout(ok,600*((n||0)+1))}).then(function(){return load(u,(n||0)+1)});throw e})}
 function ok(a){return (Array.isArray(a)?a:[]).filter(function(r){return r&&r.venue&&r.deal&&r.days})}
 load('specials.json').then(function(a){rows=ok(a).filter(function(r){return !r.sample})}).catch(function(){
  return load('specials.sample.json').then(function(a){rows=ok(a);isSample=rows.length>0}).catch(function(){rows=[]})
