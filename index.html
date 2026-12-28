@@ -53,7 +53,7 @@ header.nav.sc{border-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 18px/1 var(--display);letter-spacing:-.02em}.logo img{flex-shrink:0;object-fit:contain;max-width:none}@media(max-width:430px){#nav .logo img{height:36px!important}}@media(max-width:390px){#nav .logo img{height:28px!important}}.nav .btn-sm,.navlist{white-space:nowrap;flex-shrink:0}.navlist svg{flex-shrink:0}.nav .bs{display:none}@media(max-width:430px){.nav .btn-sm{padding:9px 12px;font-size:13.5px}.navlist{padding:8px 10px;gap:6px;margin-right:8px}}@media(max-width:359px){.nav .bl{display:none}.nav .bs{display:inline}}
 .nav ul{display:flex;gap:var(--s4);list-style:none;margin:0;padding:0;font-size:15px}.nav ul a{text-decoration:none;color:var(--mut)}.nav ul a:hover{color:var(--ink)}
-@media(max-width:900px){.nav ul{display:none}}
+@media(max-width:1100px){.nav ul{display:none}}
 /* hero */
 .hero{padding:var(--s12) 0 var(--s8)}
 .hero .copy{grid-column:1/8;align-self:center}
@@ -145,7 +145,7 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 @media(max-width:560px){.ev{grid-template-columns:60px 1fr 44px}}
 .navlist{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:600 15px/1 var(--text);padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;margin-left:auto;margin-right:12px}
 .mnav{display:none;margin-left:8px;border:0!important;padding:0!important;margin-top:0;margin-bottom:0;background:none}.mnav summary{list-style:none;cursor:pointer;width:42px;height:42px;border-radius:999px;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center}.mnav summary::-webkit-details-marker{display:none}.mnav summary::after,.mnav summary::before{content:none!important;display:none!important}.mnav summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}.mnav .bars,.mnav .bars:before,.mnav .bars:after{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:transform .2s}.mnav .bars:before,.mnav .bars:after{content:"";position:absolute;left:0}.mnav .bars:before{top:-6px}.mnav .bars:after{top:6px}.mnav[open] .bars{background:transparent}.mnav[open] .bars:before{transform:translateY(6px) rotate(45deg)}.mnav[open] .bars:after{transform:translateY(-6px) rotate(-45deg)}.mnav:not([open]) .mnav-p{display:none}.mnav-p{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.12);max-height:calc(100vh - 80px);overflow-y:auto;overscroll-behavior:contain}.mnav-p a{display:block;padding:14px 24px;font:600 16px/1.2 var(--text);text-decoration:none;color:var(--ink);border-top:1px solid var(--line)}.mnav-p a:active{background:var(--paper-2)}
-@media(max-width:900px){.mnav{display:block}}@media(max-width:430px){.nav .navlist{display:none}.nav .btn-sm{margin-left:auto}}section[id]{scroll-margin-top:84px}.mnav-p .mcnt{margin-left:6px;color:var(--mut);font-weight:500}@media(max-width:380px){.mnav{margin-left:6px}.mnav summary{width:38px;height:38px}}
+@media(max-width:1100px){.mnav{display:block}}@media(max-width:430px){.nav .navlist{display:none}.nav .btn-sm{margin-left:auto}}section[id]{scroll-margin-top:84px}.mnav-p .mcnt{margin-left:6px;color:var(--mut);font-weight:500}@media(max-width:380px){.mnav{margin-left:6px}.mnav summary{width:38px;height:38px}}
 .navlist:hover{border-color:var(--ink)}.navlist svg{width:16px;height:16px;color:var(--acc-d)}
 .cnt{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--ink);color:#fff;font:600 12px/22px var(--text);text-align:center}
 @media(max-width:480px){.navlist .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.nav .btn-sm{padding:10px 14px}}
@@ -204,6 +204,7 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 .spc .meta{font-size:14px;color:var(--mut)}.spc .src{font-size:13px;color:var(--mut);margin-top:8px}
 .sp-note{grid-column:1/-1;font-size:14px;margin-top:16px}
 .sp-sample{grid-column:1/-1;background:var(--paper-2);border:1px dashed var(--acc-d);color:var(--acc-dd);font-weight:700;border-radius:var(--r-sm);padding:10px 14px;margin:0 0 12px}
+.dl-end{font-size:13px;font-weight:700;color:var(--acc-dd);background:var(--paper-2);border-radius:999px;padding:4px 10px}.dl-price{margin:6px 0 4px;font-size:17px}.dl-price s{color:var(--mut);font-size:15px;margin-left:4px}.dl-meta{font-size:14px;margin:4px 0}.dl-src{margin:6px 0 0;font-size:14px}.dl-tz{margin-top:0}#deals .fpanel .frow{grid-template-columns:64px 1fr}@media(max-width:700px){#deals .fpanel .frow{grid-template-columns:1fr;gap:6px}}
 #specials .fpanel .frow{grid-template-columns:64px 1fr}
 @media(max-width:700px){.sp-cols{grid-template-columns:1fr}#specials .fpanel .frow{grid-template-columns:1fr;gap:6px}}
 [hidden]{display:none!important}
@@ -228,9 +229,9 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 
 <header class="nav" id="nav"><div class="wrap">
  <a class="logo" href="#" aria-label="The Denver Loop home"><img src="logo.svg" alt="" width="177" height="44" style="display:block;height:44px;width:auto"></a>
- <ul style="margin-left:auto;margin-right:24px"><li><a href="#how">How it works</a></li><li><a href="#picks">Picks</a></li><li><a href="#promoters">Promoters</a></li><li><a href="#specials">Specials</a></li><li><a href="#kids">Kids</a></li><li><a href="#faq">FAQ</a></li></ul>
+ <ul style="margin-left:auto;margin-right:24px"><li><a href="#how">How it works</a></li><li><a href="#picks">Picks</a></li><li><a href="#promoters">Promoters</a></li><li><a href="#specials">Specials</a></li><li><a href="#deals">Deals</a></li><li><a href="#kids">Kids</a></li><li><a href="#faq">FAQ</a></li></ul>
  <a class="navlist" href="#mylist"><svg aria-hidden="true"><use href="#i-heart"/></svg><span class="lbl">My List</span><span class="cnt" id="mlCount" aria-label="saved events">0</span></a><a class="btn btn-p btn-sm" href="https://thedenverloop.beehiiv.com/subscribe" target="_blank" rel="noopener" aria-label="Get in the Loop, free newsletter"><span class="bl">Get in the Loop</span><span class="bs" aria-hidden="true">Join</span></a>
- <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span></summary><nav class="mnav-p" aria-label="Sections"><a href="#picks">This weekend's picks</a><a href="#upcoming">What's on</a><a href="#specials">Specials &amp; deals</a><a href="#kids">Kids &amp; families</a><a href="#mylist">My List<span class="mcnt" id="mlCount2"></span></a><a href="#how">How it works</a><a href="#promoters">Promoters &amp; venues</a><a href="#faq">FAQ</a></nav></details>
+ <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span></summary><nav class="mnav-p" aria-label="Sections"><a href="#picks">This weekend's picks</a><a href="#upcoming">What's on</a><a href="#specials">Specials &amp; deals</a><a href="#deals">Deals &amp; bundles</a><a href="#kids">Kids &amp; families</a><a href="#mylist">My List<span class="mcnt" id="mlCount2"></span></a><a href="#how">How it works</a><a href="#promoters">Promoters &amp; venues</a><a href="#faq">FAQ</a></nav></details>
 </div></header>
 
 <main>
@@ -279,6 +280,10 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
  <div class="sp-tz"><div class="sp-tzh"><span class="eyebrow">Bar specials &amp; deals</span><a class="btn btn-s btn-sm" href="#specials">See all specials →</a></div><div class="sp-cols" id="spTeaser"></div></div>
 </div></section>
 
+<section id="dlHome" style="padding-top:0"><div class="wrap g">
+ <div class="sp-tz"><div class="sp-tzh"><span class="eyebrow">Deals &amp; bundles · ending soon</span><a class="btn btn-s btn-sm" href="#deals">See all deals →</a></div><div class="sp-grid dl-tz" id="dlTeaser"></div><p class="mut sp-note" style="margin-top:12px">Deals change often; confirm with the business. We don&#39;t earn commission.</p></div>
+</div></section>
+
 <section id="upcoming" style="padding-top:0"><div class="wrap g">
  <div class="sec-head fade"><span class="eyebrow">Upcoming</span><h2>What's on in Denver</h2></div>
  <div style="grid-column:1/-1">
@@ -308,6 +313,17 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
  </div>
  <div class="sp-grid" id="spList" aria-live="polite"></div>
  <p class="mut sp-note">Specials change; confirm with the venue.</p>
+</div></section>
+
+<section id="deals" style="padding-top:0"><div class="wrap g">
+ <div class="sec-head"><span class="eyebrow">Deals &amp; Bundles</span><h2>Save on the good stuff.</h2><p class="mut">Passes, bundles, memberships and discount nights around Denver. Every deal shows when we last checked it.</p></div>
+ <div class="fpanel" style="grid-column:1/-1">
+  <div class="frow"><span class="flab">Type</span><div class="chips scr" id="dlType"></div></div>
+  <div class="frow"><span class="flab">Budget</span><div class="chips scr" id="dlBud"></div></div>
+  <div class="frow"><span class="flab">Where</span><div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><select class="sel" id="dlArea" aria-label="Neighborhood"></select><button class="freset" type="button" id="dlReset" hidden>Reset filters</button></div></div>
+ </div>
+ <div class="sp-grid" id="dlList" aria-live="polite"><p class="mut">Loading deals…</p></div>
+ <p class="mut sp-note">Deals change often; confirm with the business. We don&#39;t earn commission.</p>
 </div></section>
 
 <section id="kids" style="padding-top:0"><div class="wrap g">
@@ -365,7 +381,7 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 
 <footer><div class="wrap g">
  <div class="brand"><a class="logo" href="#"><img src="logo.svg" alt="The Denver Loop" width="177" height="44" style="display:block;height:44px;width:auto"></a><p class="mut" style="max-width:360px">Get in the Loop. Denver's best events, every Thursday. Made in Denver, Colorado.</p></div>
- <div class="col"><h4>Explore</h4><ul><li><a href="#how">How it works</a></li><li><a href="#picks">This weekend</a></li><li><a href="#specials">Specials &amp; deals</a></li><li><a href="#promoters">Promoters</a></li><li><a href="#faq">FAQ</a></li><li><a href="#mylist">My List</a></li></ul></div>
+ <div class="col"><h4>Explore</h4><ul><li><a href="#how">How it works</a></li><li><a href="#picks">This weekend</a></li><li><a href="#specials">Specials &amp; deals</a></li><li><a href="#deals">Deals &amp; bundles</a></li><li><a href="#promoters">Promoters</a></li><li><a href="#faq">FAQ</a></li><li><a href="#mylist">My List</a></li></ul></div>
  <div class="col"><h4>Connect</h4><ul><li><a href="https://instagram.com/thedenverloop" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@thedenverloop" rel="noopener">TikTok</a></li><li><a href="mailto:hello@thedenverloop.com">hello@thedenverloop.com</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
  <div class="legal" style="grid-column:1/-1"><span>© 2026 The Denver Loop · Specials change; confirm with the venue.</span><span><a href="privacy.html">Privacy policy</a></span></div>
 </div></footer>
@@ -380,6 +396,7 @@ document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
 </script>
 <script src="app.js" defer></script>
 <script src="specials.js" defer></script>
+<script src="deals.js" defer></script>
 <script>/* Sunset on scroll: the sun sinks behind the mountain layers (drawn after it in the SVG). Transform only, passive listener, no layout reads while scrolling. */
 (function(){var g=document.getElementById('sunG'),w=document.getElementById('skyWarm'),sf=document.getElementById('sunSoft');if(!g||!w)return;
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
