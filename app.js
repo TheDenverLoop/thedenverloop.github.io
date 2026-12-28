@@ -67,7 +67,8 @@ function card(e){var c=COL[e.category]||'#2a2d3a',i=ICON[e.category]||'i-pin',m=
 function empty(msg){return '<div class="empty" style="grid-column:1/-1">'+msg+' <a href="'+SUB+'" target="_blank" rel="noopener">Get the Loop</a> for this week\'s picks.</div>'}
 var AREAS=[['Downtown & Central',['Downtown','LoDo','Central Platte Valley','Golden Triangle','Capitol Hill','Cheesman Park','City Park','Five Points','Union Station','Ballpark','Uptown','Civic Center']],['North Denver',['RiNo','Globeville','Elyria-Swansea','Sunnyside','Jefferson Park','Commerce City','LoHi','Highlands','Berkeley','Tennyson']],['East & South',['Cherry Creek','Lowry','Belmar','Aurora','South Broadway','Washington Park','Baker','Englewood','Stapleton','Central Park']],['West & Foothills',['Golden','Lakewood','Morrison','Edgewater','Wheat Ridge','Arvada','Standley Lake','Evergreen']],['South Metro',['Littleton','Columbine','Highlands Ranch','Centennial','Lone Tree']],['Citywide',['Citywide']]];
 function areaOf(h){if(!h)return 'Other';for(var i=0;i<AREAS.length;i++){if(AREAS[i][1].indexOf(h)>-1)return AREAS[i][0]}if(/arvada/i.test(h))return 'West & Foothills';return 'Other'}
-function catOk(e){return !cat||(cat==='Kids'?!!e.kids:cat==='Classes'?!!e['class']:e.category===cat)}
+function isCom(e){return e.category==='Comedy'||e.comedy===true}
+function catOk(e){return !cat||(cat==='Kids'?!!e.kids:cat==='Classes'?!!e['class']:cat==='Comedy'?isCom(e):e.category===cat)}
 function chips(el,vals,cur,set){el.innerHTML=vals.map(function(v){return '<button class="chip" type="button" aria-pressed="'+(v===cur)+'" data-v="'+esc(v)+'">'+esc(v)+'</button>'}).join('');
  el.onclick=function(ev){var b=ev.target.closest('button');if(!b)return;set(b.dataset.v===cur?'':b.dataset.v);syncUrl();renderList()}}
 (function(){var sel=document.getElementById('fArea'),fb=document.getElementById('fbar'),tg=document.getElementById('fToggle'),nav=document.querySelector('.nav');
@@ -78,7 +79,7 @@ function chips(el,vals,cur,set){el.innerHTML=vals.map(function(v){return '<butto
  var sent=document.getElementById('fSent'),was=null;function chk(){var st=matchMedia('(max-width:700px)').matches&&sent.getBoundingClientRect().top<(nav?nav.offsetHeight:0)-1;if(st===was)return;was=st;fb.classList.toggle('stuck',st);if(!st)fb.classList.remove('open');tg.setAttribute('aria-expanded',String(!st||fb.classList.contains('open')))}addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);chk()})();
 var PAGE=60,lim=60,lastSig=null;
 function renderList(){
- var cats=[...new Set(all.map(function(e){return e.category}).filter(Boolean))].sort();if(all.some(function(e){return e.kids}))cats.push('Kids');if(all.some(function(e){return e['class']}))cats.push('Classes');
+ var cats=[...new Set(all.map(function(e){return e.category}).filter(Boolean))];if(all.some(isCom)&&cats.indexOf('Comedy')<0)cats.push('Comedy');cats.sort();if(all.some(function(e){return e.kids}))cats.push('Kids');if(all.some(function(e){return e['class']}))cats.push('Classes');
  chips(document.getElementById('fCat'),cats,cat,function(v){cat=v});dateChips();
  ['fCat','fDate'].forEach(function(id){var r=document.getElementById(id),b=r.querySelector('[aria-pressed=true]');if(b&&(b.offsetLeft+b.offsetWidth>r.scrollLeft+r.clientWidth||b.offsetLeft<r.scrollLeft))r.scrollLeft=b.offsetLeft-r.offsetLeft-12});
  var cnt={};all.forEach(function(e){if(catOk(e)&&inRange(e)){var a=areaOf(e.neighborhood);cnt[a]=(cnt[a]||0)+1}});
