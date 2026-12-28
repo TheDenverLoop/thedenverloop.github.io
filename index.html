@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Denver Loop · Get in the Loop</title>
 <meta name="description" content="A free weekly newsletter with the best events in Denver and across Colorado: music, food, markets, outdoors and family days. Every Thursday.">
-<meta name="theme-color" content="#14161c">
+<meta name="theme-color" content="#0b2545">
 <link rel="canonical" href="https://thedenverloop.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Denver Loop">
@@ -24,9 +24,9 @@
 <!-- Art: all illustrations are original inline SVG/CSS. No third-party photos, so no credits needed. -->
 <style>
 :root{
- --ink:#14161c;--ink-2:#2a2d36;--paper:#f7f4ee;--paper-2:#efeae1;--line:#e2dcd1;--mut:#5c5f68;--acc:#e8572a;--acc-d:#b3401a;--acc-dd:#9a3615;
+ --ink:#0b2545;--ink-2:#1c3a63;--paper:#f7f4ee;--paper-2:#efeae1;--line:#e2dcd1;--mut:#4f5b6e;--acc:#e8572a;--acc-d:#b3401a;--acc-dd:#9a3615;
  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s6:48px;--s8:64px;--s12:96px;--s16:128px;
- --r:20px;--r-sm:12px;--sh:0 1px 2px rgba(20,22,28,.06),0 12px 32px -12px rgba(20,22,28,.18);
+ --r:20px;--r-sm:12px;--sh:0 1px 2px rgba(11,37,69,.06),0 12px 32px -12px rgba(11,37,69,.18);
  --display:"Inter Tight",system-ui,sans-serif;--text:"Inter",system-ui,sans-serif;
 }
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -76,7 +76,7 @@ section{padding:var(--s12) 0}
 @media(max-width:900px){.step{grid-column:1/-1}}
 /* picks */
 .pick{grid-column:span 3;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);transition:transform .3s,box-shadow .3s}
-.pick:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(20,22,28,.06),0 20px 40px -16px rgba(20,22,28,.25)}
+.pick:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(11,37,69,.06),0 20px 40px -16px rgba(11,37,69,.25)}
 .pick .im{aspect-ratio:4/3}
 .pick .bd{padding:var(--s3)}
 .pick .meta{font-size:14px;color:var(--mut);margin-top:var(--s1)}
@@ -144,6 +144,8 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 .ev{grid-template-columns:72px 1fr auto 44px}
 @media(max-width:560px){.ev{grid-template-columns:60px 1fr 44px}}
 .navlist{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:600 15px/1 var(--text);padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;margin-left:auto;margin-right:12px}
+.mnav{display:none;margin-left:8px}.mnav summary{list-style:none;cursor:pointer;width:42px;height:42px;border-radius:999px;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center}.mnav summary::-webkit-details-marker{display:none}.mnav summary::after,.mnav summary::before{content:none!important;display:none!important}.mnav summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}.mnav .bars,.mnav .bars:before,.mnav .bars:after{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:transform .2s}.mnav .bars:before,.mnav .bars:after{content:"";position:absolute;left:0}.mnav .bars:before{top:-6px}.mnav .bars:after{top:6px}.mnav[open] .bars{background:transparent}.mnav[open] .bars:before{transform:translateY(6px) rotate(45deg)}.mnav[open] .bars:after{transform:translateY(-6px) rotate(-45deg)}.mnav-p{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.12);max-height:calc(100vh - 80px);overflow-y:auto;overscroll-behavior:contain}.mnav-p a{display:block;padding:14px 24px;font:600 16px/1.2 var(--text);text-decoration:none;color:var(--ink);border-top:1px solid var(--line)}.mnav-p a:active{background:var(--paper-2)}
+@media(max-width:900px){.mnav{display:block}}@media(max-width:430px){.nav .navlist{display:none}.nav .btn-sm{margin-left:auto}}section[id]{scroll-margin-top:84px}.mnav-p .mcnt{margin-left:6px;color:var(--mut);font-weight:500}@media(max-width:380px){.mnav{margin-left:6px}.mnav summary{width:38px;height:38px}}
 .navlist:hover{border-color:var(--ink)}.navlist svg{width:16px;height:16px;color:var(--acc-d)}
 .cnt{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--ink);color:#fff;font:600 12px/22px var(--text);text-align:center}
 @media(max-width:480px){.navlist .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.nav .btn-sm{padding:10px 14px}}
@@ -158,7 +160,7 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 .chips.scr::-webkit-scrollbar{display:none}.chips.scr .chip{flex:0 0 auto;padding:8px 14px}
 .range[hidden]{display:none}#fRange{margin:0 0 10px 76px}
 .fwhere{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.sel{font:inherit;font-size:15px;padding:9px 36px 9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2314161c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;-webkit-appearance:none;appearance:none;color:var(--ink);min-height:44px;cursor:pointer}
+.sel{font:inherit;font-size:15px;padding:9px 36px 9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230b2545' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;-webkit-appearance:none;appearance:none;color:var(--ink);min-height:44px;cursor:pointer}
 .freset{font:inherit;font-size:15px;color:var(--acc-d);background:none;border:0;text-decoration:underline;cursor:pointer;padding:10px 0;min-height:44px}.freset[hidden]{display:none}
 .ftog{display:none;font:inherit;font-size:15px;font-weight:600;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);min-height:44px;cursor:pointer}
 .ftog span{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px}.ftog span:empty{display:none}
@@ -211,7 +213,7 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="mark" viewBox="0 0 1000 1000"><circle cx="500" cy="500" r="330" fill="none" stroke="#e8572a" stroke-width="80" stroke-linecap="round" stroke-dasharray="1800 273" transform="rotate(-25 500 500)"/><circle cx="736" cy="266" r="40" fill="#e8572a"/><path d="M250 625 L405 420 L468 500 L568 352 L750 625 Z" fill="#14161c" stroke="#14161c" stroke-width="26" stroke-linejoin="round"/></symbol>
+ <symbol id="mark" viewBox="0 0 1000 1000"><circle cx="500" cy="500" r="330" fill="none" stroke="#e8572a" stroke-width="80" stroke-linecap="round" stroke-dasharray="1800 273" transform="rotate(-25 500 500)"/><circle cx="736" cy="266" r="40" fill="#e8572a"/><path d="M250 625 L405 420 L468 500 L568 352 L750 625 Z" fill="#0b2545" stroke="#0b2545" stroke-width="26" stroke-linejoin="round"/></symbol>
  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 18a3 3 0 11-6 0 3 3 0 016 0zm11-2a3 3 0 11-6 0 3 3 0 016 0z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
  <symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v8a2 2 0 002 2v8M11 3v8M3 3v8a2 2 0 002 2M17 21V3c2 0 4 2 4 6s-2 5-4 5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
  <symbol id="i-mtn" viewBox="0 0 24 24"><path d="M3 20l6-10 4 6 3-4 5 8z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></symbol>
@@ -227,6 +229,7 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
  <a class="logo" href="#" aria-label="The Denver Loop home"><img src="logo.svg" alt="" width="177" height="44" style="display:block;height:44px;width:auto"></a>
  <ul style="margin-left:auto;margin-right:24px"><li><a href="#how">How it works</a></li><li><a href="#picks">Picks</a></li><li><a href="#promoters">Promoters</a></li><li><a href="#specials">Specials</a></li><li><a href="#kids">Kids</a></li><li><a href="#faq">FAQ</a></li></ul>
  <a class="navlist" href="#mylist"><svg aria-hidden="true"><use href="#i-heart"/></svg><span class="lbl">My List</span><span class="cnt" id="mlCount" aria-label="saved events">0</span></a><a class="btn btn-p btn-sm" href="https://thedenverloop.beehiiv.com/subscribe" target="_blank" rel="noopener" aria-label="Get in the Loop, free newsletter"><span class="bl">Get in the Loop</span><span class="bs" aria-hidden="true">Join</span></a>
+ <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span></summary><nav class="mnav-p" aria-label="Sections"><a href="#picks">This weekend's picks</a><a href="#upcoming">What's on</a><a href="#specials">Specials &amp; deals</a><a href="#kids">Kids &amp; families</a><a href="#mylist">My List<span class="mcnt" id="mlCount2"></span></a><a href="#how">How it works</a><a href="#promoters">Promoters &amp; venues</a><a href="#faq">FAQ</a></nav></details>
 </div></header>
 
 <main>
@@ -242,15 +245,17 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
   </div>
  </div>
  <div class="art fade"><div class="scene">
-  <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" role="img" aria-label="Illustration of the Front Range at sunset above the Denver skyline">
+  <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" width="100%" height="100%" role="img" aria-label="Illustration of the Front Range at sunset above the Denver skyline">
    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2030"/><stop offset=".45" stop-color="#5a3440"/><stop offset=".75" stop-color="#d4643a"/><stop offset="1" stop-color="#f2a065"/></linearGradient>
    <radialGradient id="sun"><stop offset="0" stop-color="#ffe2b8"/><stop offset="1" stop-color="#f08a4b"/></radialGradient></defs>
    <rect width="400" height="500" fill="url(#sky)"/>
-   <circle cx="250" cy="300" r="70" fill="url(#sun)" opacity=".95"/>
+   <rect id="skyWarm" width="400" height="500" fill="#e8572a" opacity="0"/><rect id="skyDark" width="400" height="500" fill="#120d1c" opacity="0"/>
+   <clipPath id="aboveRidge"><path d="M0 0H400V320l-40-30-40 30-60-60-40 30-50-50-70 80-40-30-60 50z"/></clipPath>
+   <g id="sunG2"><circle id="sunSoft" cx="250" cy="300" r="70" fill="url(#sun)" opacity=".95"/></g><g clip-path="url(#aboveRidge)"><g id="sunG"><circle id="sunHard" opacity="0" cx="250" cy="300" r="70" fill="url(#sun)"/></g></g>
    <path d="M0 340l60-50 40 30 70-80 50 50 40-30 60 60 40-30 40 30v180H0z" fill="#8b4a48" opacity=".8"/>
    <path d="M0 380l80-50 50 40 60-50 70 60 50-30 90 50v150H0z" fill="#4a2b38"/>
-   <path d="M0 430h30v-30h20v30h25v-55h18v-20h8v20h18v55h30v-40h26v40h22v-70h10v-18h6v18h10v70h30v-35h24v35h28v-50h20v50h25v-28h30v28h20v70H0z" fill="#1a1c26"/>
-   <g fill="#ffd9a8" opacity=".55"><rect x="98" y="390" width="3" height="3"/><rect x="104" y="400" width="3" height="3"/><rect x="214" y="380" width="3" height="3"/><rect x="214" y="400" width="3" height="3"/><rect x="290" y="410" width="3" height="3"/></g>
+   <path d="M0 500V448h30v-8h4v-40l6-28 6 28v40h4v8h26v-58h4v-12h16v12h4v58h4V395a16 20 0 0 1 32 0v105h4V360h30v140h4V374l12-12 12 12v126h4V392l12-8 12 8v108h4V420h28v80h4V404h24v96h4V428h8v-22h2v22h16v72h4V414h24v86h4V440h36v60z" fill="#1a1c26"/>
+   <g fill="#ffd9a8" opacity=".55"><rect x="39" y="384" width="2" height="3"/><rect x="88" y="396" width="3" height="3"/><rect x="94" y="410" width="3" height="3"/><rect x="118" y="404" width="3" height="3"/><rect x="128" y="420" width="3" height="3"/><rect x="154" y="372" width="3" height="3"/><rect x="164" y="390" width="3" height="3"/><rect x="156" y="414" width="3" height="3"/><rect x="190" y="380" width="3" height="3"/><rect x="198" y="402" width="3" height="3"/><rect x="220" y="400" width="3" height="3"/><rect x="258" y="430" width="3" height="3"/><rect x="284" y="416" width="3" height="3"/><rect x="342" y="426" width="3" height="3"/></g>
   </svg>
  </div></div>
 </div></section>
@@ -373,5 +378,14 @@ document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
 </script>
 <script src="app.js" defer></script>
 <script src="specials.js" defer></script>
+<script>/* Sunset on scroll: the sun sinks behind the mountain layers (drawn after it in the SVG). Transform only, passive listener, no layout reads while scrolling. */
+(function(){var g=document.getElementById('sunG'),w=document.getElementById('skyWarm'),sf=document.getElementById('sunSoft');if(!g||!w)return;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var start=0,end=1,tick=false,last=-1;function measure(){var r=g.closest('.art').getBoundingClientRect(),bt=r.bottom+scrollY;start=Math.max(0,bt-innerHeight);end=Math.max(start+1,bt-innerHeight*0.5)}
+function draw(){tick=false;var p=Math.min(1,Math.max(0,(scrollY-start)/(end-start)));p=Math.round(p*400)/400;if(p===last)return;last=p;
+var e=p*p*(3-2*p);var tf='translate(0 '+(e*100).toFixed(1)+')';g.setAttribute('transform',tf);document.getElementById('sunG2').setAttribute('transform',tf);w.setAttribute('opacity',(e*.22).toFixed(3));sf.setAttribute('opacity',(.95*Math.max(0,1-p/0.3)).toFixed(3));var hd=document.getElementById('sunHard');var dk=document.getElementById('skyDark');if(dk)dk.setAttribute('opacity',(e*.5).toFixed(3));if(hd)hd.setAttribute('opacity',(.95*Math.min(1,p/0.3)).toFixed(3))}
+function on(){if(!tick){tick=true;requestAnimationFrame(draw)}}
+measure();draw();addEventListener('scroll',on,{passive:true});addEventListener('resize',function(){measure();on()});addEventListener('load',function(){measure();on()})})();</script>
+<script>(function(){var d=document.querySelector('.mnav');if(!d)return;var c1=document.getElementById('mlCount'),c2=document.getElementById('mlCount2');function sy(){if(c1&&c2)c2.textContent='('+c1.textContent+')'}sy();if(c1)new MutationObserver(sy).observe(c1,{childList:true,characterData:true,subtree:true});d.addEventListener('click',function(e){if(e.target.closest('.mnav-p a'))d.open=false});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}})})();</script>
 </body>
 </html>
