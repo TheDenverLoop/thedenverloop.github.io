@@ -149,6 +149,18 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 .range{display:flex;flex-wrap:wrap;gap:var(--s1);align-items:flex-end}
 .range label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut)}
 .range input{font:inherit;font-size:15px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:44px}
+.fbar{margin:0 0 8px;background:var(--paper)}
+.frow{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;margin:0 0 10px}
+.flab{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.chips.scr{margin:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 0}
+.chips.scr::-webkit-scrollbar{display:none}.chips.scr .chip{flex:0 0 auto;padding:8px 14px}
+.range[hidden]{display:none}#fRange{margin:0 0 10px 76px}
+.fwhere{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.sel{font:inherit;font-size:15px;padding:9px 36px 9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2314161c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;-webkit-appearance:none;appearance:none;color:var(--ink);min-height:44px;cursor:pointer}
+.freset{font:inherit;font-size:15px;color:var(--acc-d);background:none;border:0;text-decoration:underline;cursor:pointer;padding:10px 0;min-height:44px}.freset[hidden]{display:none}
+.ftog{display:none;font:inherit;font-size:15px;font-weight:600;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);min-height:44px;cursor:pointer}
+.ftog span{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px}.ftog span:empty{display:none}
+@media(max-width:700px){.fbar{position:sticky;z-index:15;padding:8px 0;margin:0 -4px 8px;padding-left:4px;padding-right:4px}.fbar.stuck{box-shadow:0 1px 0 var(--line)}.fbar.stuck .ftog{display:inline-flex}.fbar.stuck:not(.open) .fpanel{display:none}.fbar.stuck.open .fpanel{margin-top:10px}.frow{grid-template-columns:1fr;gap:6px}#fRange{margin-left:0}}
 .fnote{font-size:14px;color:var(--mut);margin:0 0 24px;min-height:1.6em}
 .fnote button{font:inherit;color:var(--acc-d);background:none;border:0;text-decoration:underline;cursor:pointer;padding:0}
 #mylist .wrap>div{grid-column:1/-1}
@@ -241,10 +253,16 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 <section id="upcoming" style="padding-top:0"><div class="wrap g">
  <div class="sec-head fade"><span class="eyebrow">Upcoming</span><h2>What's on in Denver</h2></div>
  <div style="grid-column:1/-1">
-  <div class="dates" role="group" aria-label="Filter by date"><div class="chips" id="fDate" style="margin:0"></div>
-   <div class="range"><label>From<input type="date" id="dFrom"></label><label>To<input type="date" id="dTo"></label></div></div>
-  <div class="chips" id="fCat" aria-label="Filter by category" style="margin:0 0 8px"></div>
-  <div class="chips" id="fHood" aria-label="Filter by neighborhood" style="margin:0 0 12px"></div>
+  <div id="fSent" aria-hidden="true"></div>
+  <div class="fbar" id="fbar" role="search" aria-label="Filter events">
+   <button class="ftog" id="fToggle" type="button" aria-expanded="true" aria-controls="fPanel">Filters<span id="fCount"></span></button>
+   <div class="fpanel" id="fPanel">
+    <div class="frow"><span class="flab" id="lWhen">When</span><div class="chips scr" id="fDate" role="group" aria-labelledby="lWhen"></div></div>
+    <div class="range" id="fRange" hidden><label>From<input type="date" id="dFrom"></label><label>To<input type="date" id="dTo"></label></div>
+    <div class="frow"><span class="flab" id="lWhat">What</span><div class="chips scr" id="fCat" role="group" aria-labelledby="lWhat"></div></div>
+    <div class="frow"><label class="flab" for="fArea">Where</label><div class="fwhere"><select id="fArea" class="sel"></select><button class="freset" id="fReset" type="button" hidden>Reset filters</button></div></div>
+   </div>
+  </div>
   <p class="fnote" id="fNote" aria-live="polite"></p>
   <div id="upList" aria-live="polite"></div>
  </div>
