@@ -597,8 +597,8 @@
    "Mon"
   ],
   "startTime": "14:00",
-  "endTime": "00:00",
-  "deal": "$12.95 sandwiches; $10 six wings w/ fries + 10oz draft",
+  "endTime": null,
+  "deal": "$12.95 sandwiches; $10 six wings w/ fries + 10oz draft (until close)",
   "type": "deal-night",
   "url": "https://historiansalehouse.com/specials",
   "lastVerified": "2026-12-28"
@@ -611,8 +611,8 @@
    "Tue"
   ],
   "startTime": "14:00",
-  "endTime": "00:00",
-  "deal": "$11.95 burger special with 10oz draft, margarita or well",
+  "endTime": null,
+  "deal": "$11.95 burger special with 10oz draft, margarita or well (until close)",
   "type": "deal-night",
   "url": "https://historiansalehouse.com/specials",
   "lastVerified": "2026-12-28"
@@ -625,8 +625,8 @@
    "Wed"
   ],
   "startTime": "15:00",
-  "endTime": "00:00",
-  "deal": "$14 chicken strips with fries and $5 wells",
+  "endTime": null,
+  "deal": "$14 chicken strips with fries and $5 wells (until close)",
   "type": "deal-night",
   "url": "https://historiansalehouse.com/specials",
   "lastVerified": "2026-12-28"
@@ -639,8 +639,8 @@
    "Thu"
   ],
   "startTime": "18:00",
-  "endTime": "00:00",
-  "deal": "3-slider plate with fries and $5 house margaritas",
+  "endTime": null,
+  "deal": "3-slider plate with fries and $5 house margaritas (until close)",
   "type": "deal-night",
   "url": "https://historiansalehouse.com/specials",
   "lastVerified": "2026-12-28"
@@ -653,8 +653,8 @@
    "Fri"
   ],
   "startTime": "11:00",
-  "endTime": "02:00",
-  "deal": "$15.95 fish and chips with 10oz draft, margarita or well",
+  "endTime": null,
+  "deal": "$15.95 fish and chips with 10oz draft, margarita or well (until close)",
   "type": "deal-night",
   "url": "https://historiansalehouse.com/specials",
   "lastVerified": "2026-12-28"
@@ -682,8 +682,8 @@
    "Sun"
   ],
   "startTime": "16:00",
-  "endTime": "00:00",
-  "deal": "BOGO drafts, wells and margaritas",
+  "endTime": null,
+  "deal": "BOGO drafts, wells and margaritas (until close)",
   "type": "happy-hour",
   "url": "https://historiansalehouse.com/specials",
   "lastVerified": "2026-12-28"
