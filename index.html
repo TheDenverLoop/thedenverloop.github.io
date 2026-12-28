@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Denver Loop · Denver's best events, every Thursday</title>
+<meta name="description" content="A free weekly newsletter with the best events in Denver and across Colorado: music, food, markets, outdoors and family days. Every Thursday.">
+<meta name="theme-color" content="#14161c">
+<link rel="canonical" href="https://thedenverloop.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Denver Loop">
+<meta property="og:title" content="The Denver Loop · Denver's best events, every Thursday">
+<meta property="og:description" content="One free email every Thursday with the events worth your weekend in Denver and Colorado.">
+<meta property="og:url" content="https://thedenverloop.com/">
+<meta property="og:image" content="https://thedenverloop.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- Art: all illustrations are original inline SVG/CSS. No third-party photos, so no credits needed. -->
+<style>
+:root{
+ --ink:#14161c;--ink-2:#2a2d36;--paper:#f7f4ee;--paper-2:#efeae1;--line:#e2dcd1;--mut:#5c5f68;--acc:#e8572a;--acc-d:#b3401a;--acc-dd:#9a3615;
+ --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s6:48px;--s8:64px;--s12:96px;--s16:128px;
+ --r:20px;--r-sm:12px;--sh:0 1px 2px rgba(20,22,28,.06),0 12px 32px -12px rgba(20,22,28,.18);
+ --display:"Inter Tight",system-ui,sans-serif;--text:"Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--s3)}
+.g{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s3)}
+h1,h2,h3{font-family:var(--display);font-weight:600;margin:0;letter-spacing:-.025em;line-height:1.05}
+h1{font-size:clamp(44px,7vw,88px);letter-spacing:-.04em}
+h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.03em}
+h3{font-size:20px;letter-spacing:-.01em;line-height:1.25}
+.lead{font-size:20px;color:var(--mut);line-height:1.5}
+.eyebrow{font:600 13px/1 var(--text);letter-spacing:.1em;text-transform:uppercase;color:var(--acc-d)}
+.mut{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:var(--s1);font:600 16px/1 var(--text);padding:16px 24px;border-radius:999px;text-decoration:none;border:1px solid transparent;transition:background .2s,transform .1s,box-shadow .2s;cursor:pointer}
+.btn-p{background:var(--acc-d);color:#fff}.btn-p:hover{background:var(--acc-dd);box-shadow:0 8px 20px -8px rgba(232,87,42,.6)}.btn:active{transform:translateY(1px) scale(.98)}
+.btn-s{border-color:var(--line);background:#fff}.btn-s:hover{border-color:var(--ink)}
+.btn-sm{padding:10px 18px;font-size:14px}
+.badge{display:inline-block;font:600 12px/1 var(--text);letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--paper-2);color:var(--ink-2)}
+/* nav */
+header.nav{position:sticky;top:0;z-index:20;background:rgba(247,244,238,.85);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.nav.sc{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 18px/1 var(--display);letter-spacing:-.02em}
+.nav ul{display:flex;gap:var(--s4);list-style:none;margin:0;padding:0;font-size:15px}.nav ul a{text-decoration:none;color:var(--mut)}.nav ul a:hover{color:var(--ink)}
+@media(max-width:900px){.nav ul{display:none}}
+/* hero */
+.hero{padding:var(--s12) 0 var(--s8)}
+.hero .copy{grid-column:1/8;align-self:center}
+.hero .art{grid-column:8/13}
+.hero .lead{margin:var(--s3) 0 var(--s4);max-width:520px}
+.hero .ctas{display:flex;gap:var(--s2);flex-wrap:wrap;align-items:center}
+.hero small{display:block;margin-top:var(--s2);color:var(--mut);font-size:14px}
+.scene{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);aspect-ratio:4/5}
+@media(max-width:900px){.hero .copy,.hero .art{grid-column:1/-1}.hero{padding-top:var(--s6)}.scene{aspect-ratio:4/3}}
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1);margin-top:var(--s3)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:15px;text-decoration:none;transition:border-color .2s}.chip:hover{border-color:var(--ink)}
+.chip svg{width:16px;height:16px}
+section{padding:var(--s12) 0}
+.sec-head{grid-column:1/-1;max-width:640px;margin-bottom:var(--s6)}.sec-head h2{margin:var(--s2) 0}
+/* steps */
+.step{grid-column:span 4;padding:var(--s4);background:#fff;border-radius:var(--r);box-shadow:var(--sh)}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--paper-2);display:grid;place-items:center;font:600 15px/1 var(--display);margin-bottom:var(--s3)}
+.step p{margin:var(--s1) 0 0;color:var(--mut)}
+@media(max-width:900px){.step{grid-column:1/-1}}
+/* picks */
+.pick{grid-column:span 3;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);transition:transform .3s,box-shadow .3s}
+.pick:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(20,22,28,.06),0 20px 40px -16px rgba(20,22,28,.25)}
+.pick .im{aspect-ratio:4/3}
+.pick .bd{padding:var(--s3)}
+.pick .meta{font-size:14px;color:var(--mut);margin-top:var(--s1)}
+@media(max-width:1000px){.pick{grid-column:span 6}}@media(max-width:560px){.pick{grid-column:1/-1}}
+/* issue */
+.dark{background:var(--ink);color:var(--paper)}.dark .mut,.dark .lead{color:#b4b2ad}.dark .eyebrow{color:#ff8a5c}
+.issue-copy{grid-column:1/6;align-self:center}
+.issue{grid-column:7/13;background:var(--paper);color:var(--ink);border-radius:var(--r);padding:var(--s4);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.issue .top{display:flex;justify-content:space-between;align-items:center;padding-bottom:var(--s2);border-bottom:1px solid var(--line)}
+.issue h3{margin:var(--s3) 0 var(--s1);font-size:24px}
+.issue .item{display:grid;grid-template-columns:56px 1fr;gap:var(--s2);padding:var(--s2) 0;border-bottom:1px solid var(--line)}.issue .item:last-child{border:0}
+.issue .d{font:600 13px/1.2 var(--display);text-align:center;background:var(--paper-2);border-radius:var(--r-sm);padding:10px 0}
+.issue .item p{margin:2px 0 0;font-size:14px;color:var(--mut)}
+@media(max-width:900px){.issue-copy,.issue{grid-column:1/-1}}
+/* tiers */
+.tier{grid-column:span 4;border:1px solid var(--line);border-radius:var(--r);padding:var(--s4);background:#fff;display:flex;flex-direction:column;gap:var(--s2)}
+.tier.f{border-color:var(--ink);box-shadow:var(--sh)}
+.tier ul{list-style:none;padding:0;margin:0;color:var(--mut);font-size:15px}.tier li{padding:6px 0 6px 24px;position:relative}.tier li:before{content:"";position:absolute;left:0;top:14px;width:12px;height:2px;background:var(--acc)}
+.tier .price{font:600 15px/1 var(--text);color:var(--mut)}
+.tier .btn{margin-top:auto;justify-content:center}
+@media(max-width:900px){.tier{grid-column:1/-1}}
+/* faq */
+.faq{grid-column:3/11}
+details{border-bottom:1px solid var(--line);padding:var(--s3) 0}
+summary{cursor:pointer;list-style:none;font:600 19px/1.3 var(--display);display:flex;justify-content:space-between;gap:var(--s2)}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";font-weight:400;color:var(--mut);transition:transform .2s}details[open] summary:after{transform:rotate(45deg)}
+details p{margin:var(--s2) 0 0;color:var(--mut);max-width:640px}
+@media(max-width:900px){.faq{grid-column:1/-1}}
+/* cta */
+.cta{text-align:center;padding:var(--s12) var(--s3);border-radius:28px;background:var(--acc);color:#fff;grid-column:1/-1}
+.cta h2{max-width:720px;margin:0 auto var(--s3)}.cta .btn{background:var(--ink);color:#fff}.cta .btn:hover{background:#000}
+/* footer */
+footer{padding:var(--s8) 0 var(--s4);border-top:1px solid var(--line);font-size:15px}
+footer .col{grid-column:span 3}footer .brand{grid-column:span 6}
+footer h4{font:600 13px/1 var(--text);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:0 0 var(--s2)}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:var(--s1) 0}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s8);padding-top:var(--s3);border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+@media(max-width:900px){footer .col{grid-column:span 6}footer .brand{grid-column:1/-1}}
+footer li{overflow-wrap:anywhere}@media(max-width:560px){footer .col{grid-column:1/-1}}
+/* motion */
+.fade{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}.fade.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}.pick,.btn{transition:none}html{scroll-behavior:auto}}
+
+/* data-driven */
+.ticker{background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;padding:14px 0;font-size:15px}
+.trow{display:inline-flex;gap:32px;padding-left:32px;animation:mq 50s linear infinite}.trow a{text-decoration:none;opacity:.9}.trow a:hover{opacity:1;text-decoration:underline}.trow b{color:#ff8a5c;font-weight:600}
+@keyframes mq{to{transform:translateX(-50%)}}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+.pick .ph{aspect-ratio:4/3;display:grid;place-items:center;color:#fff}.pick .ph svg{width:56px;height:56px;opacity:.9}
+.pick .src{font-size:13px;color:var(--mut);margin-top:var(--s2)}.pick h3 a{text-decoration:none}.pick h3 a:hover{text-decoration:underline}
+.day{margin-bottom:var(--s4)}.day h3{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding-bottom:var(--s1);border-bottom:1px solid var(--line)}
+.ev{display:grid;grid-template-columns:72px 1fr auto;gap:var(--s2);align-items:center;padding:var(--s2) 0;border-bottom:1px solid var(--line)}
+.ev .t{font:600 14px/1.2 var(--display);color:var(--mut)}.ev a.tt{font-weight:600;text-decoration:none}.ev a.tt:hover{text-decoration:underline}.ev .m{font-size:14px;color:var(--mut)}
+@media(max-width:560px){.ev{grid-template-columns:60px 1fr}.ev .badge{display:none}}
+.empty{padding:var(--s4);border:1px dashed var(--line);border-radius:var(--r);color:var(--mut);text-align:center}
+@media(prefers-reduced-motion:reduce){.trow{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="mark" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#14161c"/><path d="M6 21l5-6 3 3 4-7 4 6 4-4" fill="none" stroke="#f7f4ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16" r="10.5" fill="none" stroke="#e8572a" stroke-width="2" stroke-dasharray="52 14" transform="rotate(-40 16 16)"/></symbol>
+ <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 18a3 3 0 11-6 0 3 3 0 016 0zm11-2a3 3 0 11-6 0 3 3 0 016 0z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v8a2 2 0 002 2v8M11 3v8M3 3v8a2 2 0 002 2M17 21V3c2 0 4 2 4 6s-2 5-4 5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-mtn" viewBox="0 0 24 24"><path d="M3 20l6-10 4 6 3-4 5 8z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></symbol>
+ <symbol id="i-free" viewBox="0 0 24 24"><path d="M20 12l-8 8-9-9V3h8z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/></symbol>
+ <symbol id="i-fam" viewBox="0 0 24 24"><circle cx="8" cy="7" r="3" fill="none" stroke="currentColor" stroke-width="1.75"/><circle cx="17" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M2 21v-2a5 5 0 0110 0v2M14 21v-1.5a3.5 3.5 0 017 0V21" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.75"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.75"/></symbol>
+</svg>
+
+<header class="nav" id="nav"><div class="wrap">
+ <a class="logo" href="#" aria-label="The Denver Loop home"><svg width="32" height="32"><use href="#mark"/></svg>The Denver Loop</a>
+ <ul><li><a href="#how">How it works</a></li><li><a href="#picks">Picks</a></li><li><a href="#promoters">Promoters</a></li><li><a href="#faq">FAQ</a></li></ul>
+ <a class="btn btn-p btn-sm" href="https://thedenverloop.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the Loop</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap g">
+ <div class="copy fade">
+  <span class="eyebrow">Free weekly newsletter · Denver & Colorado</span>
+  <h1 style="margin-top:16px">Denver's best events, every Thursday.</h1>
+  <p class="lead">The shows, pop-ups, markets and mountain days worth your weekend, hand-picked and delivered in one five-minute read.</p>
+  <div class="ctas"><a class="btn btn-p" href="https://thedenverloop.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the Loop, free →</a><a class="btn btn-s" href="#issue">See a sample issue</a></div>
+  <small>Free forever. Unsubscribe anytime.</small>
+  <div class="chips" aria-label="Browse by category">
+   <a class="chip" href="#picks"><svg><use href="#i-music"/></svg>Music</a><a class="chip" href="#picks"><svg><use href="#i-food"/></svg>Food & drink</a><a class="chip" href="#picks"><svg><use href="#i-mtn"/></svg>Outdoors</a><a class="chip" href="#picks"><svg><use href="#i-free"/></svg>Free</a><a class="chip" href="#picks"><svg><use href="#i-fam"/></svg>Family</a>
+  </div>
+ </div>
+ <div class="art fade"><div class="scene">
+  <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" role="img" aria-label="Illustration of the Front Range at sunset above the Denver skyline">
+   <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2030"/><stop offset=".45" stop-color="#5a3440"/><stop offset=".75" stop-color="#d4643a"/><stop offset="1" stop-color="#f2a065"/></linearGradient>
+   <radialGradient id="sun"><stop offset="0" stop-color="#ffe2b8"/><stop offset="1" stop-color="#f08a4b"/></radialGradient></defs>
+   <rect width="400" height="500" fill="url(#sky)"/>
+   <circle cx="250" cy="300" r="70" fill="url(#sun)" opacity=".95"/>
+   <path d="M0 340l60-50 40 30 70-80 50 50 40-30 60 60 40-30 40 30v180H0z" fill="#8b4a48" opacity=".8"/>
+   <path d="M0 380l80-50 50 40 60-50 70 60 50-30 90 50v150H0z" fill="#4a2b38"/>
+   <path d="M0 430h30v-30h20v30h25v-55h18v-20h8v20h18v55h30v-40h26v40h22v-70h10v-18h6v18h10v70h30v-35h24v35h28v-50h20v50h25v-28h30v28h20v70H0z" fill="#1a1c26"/>
+   <g fill="#ffd9a8" opacity=".55"><rect x="98" y="390" width="3" height="3"/><rect x="104" y="400" width="3" height="3"/><rect x="214" y="380" width="3" height="3"/><rect x="214" y="400" width="3" height="3"/><rect x="290" y="410" width="3" height="3"/></g>
+  </svg>
+ </div></div>
+</div></section>
+
+<div class="ticker" aria-label="Upcoming events"><div class="trow" id="tk"></div></div>
+
+<section id="how" style="padding-top:var(--s8)"><div class="wrap g">
+ <div class="sec-head fade"><span class="eyebrow">How it works</span><h2>Your weekend, sorted in three steps.</h2></div>
+ <div class="step fade"><div class="n">1</div><h3>We scan the city</h3><p>Smart tools sweep hundreds of listings across Denver and the Front Range every week.</p></div>
+ <div class="step fade"><div class="n">2</div><h3>Locals pick the best</h3><p>Real people cut the list down to the handful actually worth your time.</p></div>
+ <div class="step fade"><div class="n">3</div><h3>You get one email</h3><p>Every Thursday morning, in time to make plans. Free, short, no clutter.</p></div>
+</div></section>
+
+<section id="picks" style="padding-top:0"><div class="wrap g">
+ <div class="sec-head fade"><span class="badge" id="dataBadge">Sample · placeholder events</span><h2>This weekend's picks</h2><p class="mut">Event info from venues and ticket sites. Check details before you go.</p></div>
+ <div id="picksGrid" style="display:contents"><p class="mut" style="grid-column:1/-1">Loading events…</p></div>
+</div></section>
+
+<section id="upcoming" style="padding-top:0"><div class="wrap g">
+ <div class="sec-head fade"><span class="eyebrow">Upcoming</span><h2>What's on in Denver</h2></div>
+ <div style="grid-column:1/-1">
+  <div class="chips" id="fCat" aria-label="Filter by category" style="margin:0 0 8px"></div>
+  <div class="chips" id="fHood" aria-label="Filter by neighborhood" style="margin:0 0 32px"></div>
+  <div id="upList" aria-live="polite"></div>
+ </div>
+</div></section>
+
+<section id="issue" class="dark"><div class="wrap g">
+ <div class="issue-copy fade"><span class="eyebrow">Inside the email</span><h2 style="margin:16px 0">Five minutes. Every plan you need.</h2><p class="lead">A short intro, the top picks by day, free things to do, and one mountain escape. Designed to read on your phone over coffee.</p><a class="btn btn-p" style="margin-top:24px" href="https://thedenverloop.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the Loop, free →</a></div>
+ <div class="issue fade" aria-label="Sample issue mockup">
+  <div class="top"><span class="logo" style="font-size:15px"><svg width="24" height="24"><use href="#mark"/></svg>The Denver Loop</span><span class="badge">Sample issue</span></div>
+  <h3>Your weekend in Denver</h3><p class="mut" style="margin:0 0 8px;font-size:15px">Example layout with placeholder events.</p>
+  <div class="item"><div class="d">FRI</div><div><b>Live music night</b><p>Sample venue · RiNo</p></div></div>
+  <div class="item"><div class="d">SAT</div><div><b>Farmers market morning</b><p>Sample neighborhood · Free entry</p></div></div>
+  <div class="item"><div class="d">SAT</div><div><b>Foothills sunset hike</b><p>Sample trailhead</p></div></div>
+  <div class="item"><div class="d">SUN</div><div><b>Brewery pop-up</b><p>Sample brewery · Family friendly</p></div></div>
+ </div>
+</div></section>
+
+<section><div class="wrap g">
+ <div class="sec-head fade"><span class="eyebrow">Browse by neighborhood</span><h2>All over the city.</h2></div>
+ <div class="chips fade" style="grid-column:1/-1;margin:0">
+  <a class="chip" href="#picks"><svg><use href="#i-pin"/></svg>RiNo</a><a class="chip" href="#picks"><svg><use href="#i-pin"/></svg>LoHi</a><a class="chip" href="#picks"><svg><use href="#i-pin"/></svg>Capitol Hill</a><a class="chip" href="#picks"><svg><use href="#i-pin"/></svg>South Broadway</a><a class="chip" href="#picks"><svg><use href="#i-pin"/></svg>LoDo</a><a class="chip" href="#picks"><svg><use href="#i-pin"/></svg>Highlands</a><a class="chip" href="#picks"><svg><use href="#i-pin"/></svg>Cherry Creek</a><a class="chip" href="#picks"><svg><use href="#i-pin"/></svg>Boulder & beyond</a>
+ </div>
+</div></section>
+
+<section id="promoters" style="background:var(--paper-2)"><div class="wrap g">
+ <div class="sec-head fade"><span class="eyebrow">For promoters & venues</span><h2>Reach locals who are planning their weekend.</h2><p class="mut">Pricing is coming soon. Email us and we'll be in touch.</p></div>
+ <div class="tier fade"><h3>Submit an event</h3><span class="price">Free</span><ul><li>Send us your details</li><li>Considered for the weekly picks</li><li>Editorial choice, no guarantee</li></ul><a class="btn btn-s" href="mailto:hello@thedenverloop.com?subject=Event%20submission">Submit an event</a></div>
+ <div class="tier f fade"><h3>Featured listing</h3><span class="price">Pricing coming soon</span><ul><li>Top spot in one issue</li><li>Clearly labeled as featured</li><li>Image and link</li></ul><a class="btn btn-p" href="mailto:hello@thedenverloop.com?subject=Featured%20listing">Ask about featuring</a></div>
+ <div class="tier fade"><h3>Sponsorship</h3><span class="price">Pricing coming soon</span><ul><li>Newsletter sponsor slot</li><li>Instagram & TikTok mentions</li><li>Multi-week packages</li></ul><a class="btn btn-s" href="mailto:hello@thedenverloop.com?subject=Sponsorship">Talk sponsorship</a></div>
+</div></section>
+
+<section id="faq"><div class="wrap g">
+ <div class="sec-head fade" style="grid-column:3/11"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
+ <div class="faq fade">
+  <details><summary>Is it really free?</summary><p>Yes. The newsletter is free to read. Some listings may be clearly labeled as featured or sponsored.</p></details>
+  <details><summary>When does it arrive?</summary><p>Every Thursday, so you have time to make weekend plans.</p></details>
+  <details><summary>What area do you cover?</summary><p>Denver first, plus the Front Range and mountain day trips around Colorado.</p></details>
+  <details><summary>How do you pick events?</summary><p>Smart tools gather listings, then real people choose the ones worth your time. Always check details with the organizer before you go.</p></details>
+  <details><summary>Can I submit my event?</summary><p>Yes. Email <a href="mailto:hello@thedenverloop.com">hello@thedenverloop.com</a> with the name, date, venue and link.</p></details>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap g"><div class="cta fade"><h2>Never miss a good weekend in Denver again.</h2><a class="btn" href="https://thedenverloop.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the Loop, free →</a></div></div></section>
+</main>
+
+<footer><div class="wrap g">
+ <div class="brand"><a class="logo" href="#"><svg width="32" height="32"><use href="#mark"/></svg>The Denver Loop</a><p class="mut" style="max-width:360px">Denver's best events, every Thursday. Made in Denver, Colorado.</p></div>
+ <div class="col"><h4>Explore</h4><ul><li><a href="#how">How it works</a></li><li><a href="#picks">This weekend</a></li><li><a href="#promoters">Promoters</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+ <div class="col"><h4>Connect</h4><ul><li><a href="https://instagram.com/thedenverloop" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@thedenverloop" rel="noopener">TikTok</a></li><li><a href="mailto:hello@thedenverloop.com">hello@thedenverloop.com</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
+ <div class="legal" style="grid-column:1/-1"><span>© 2026 The Denver Loop</span><span><a href="privacy.html">Privacy policy</a></span></div>
+</div></footer>
+
+<script>
+var n=document.getElementById('nav');addEventListener('scroll',function(){n.classList.toggle('sc',scrollY>8)},{passive:true});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
+
+(function(){
+var TZ='America/Denver',SUB='https://thedenverloop.beehiiv.com/subscribe';
+var ICON={Music:'i-music',Food:'i-food',Outdoors:'i-mtn',Free:'i-free',Family:'i-fam',Markets:'i-food',Sports:'i-pin',Arts:'i-pin'};
+var COL={Music:'#2a2d3a',Food:'#c9441b',Outdoors:'#5a3440',Free:'#1f3b36',Family:'#7a5a2a',Markets:'#4f6a3a',Sports:'#24364d',Arts:'#5b3a5e'};
+function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function safeUrl(u){return /^https?:\/\//i.test(u||'')?u:'#'}
+function f(d,o){return new Intl.DateTimeFormat('en-US',Object.assign({timeZone:TZ},o)).format(d)}
+function dayKey(d){return f(d,{year:'numeric',month:'2-digit',day:'2-digit'})}
+var picks=document.getElementById('picksGrid'),list=document.getElementById('upList'),tk=document.getElementById('tk'),badge=document.getElementById('dataBadge');
+var all=[],cat='All',hood='All';
+function meta(e){var d=new Date(e.start);return f(d,{weekday:'short'})+' · '+f(d,{hour:'numeric',minute:'2-digit'})+' · '+esc(e.venue)+(e.neighborhood?' · '+esc(e.neighborhood):'')}
+function card(e){var c=COL[e.category]||'#2a2d3a',i=ICON[e.category]||'i-pin';
+ return '<article class="pick"><div class="ph" style="background:'+c+'"><svg><use href="#'+i+'"/></svg></div><div class="bd"><span class="badge">'+esc(e.category)+(e.price?' · '+esc(e.price):'')+'</span><h3 style="margin-top:12px"><a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.title)+'</a></h3><div class="meta">'+meta(e)+'</div><div class="src">Source: <a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.source||'link')+'</a></div></div></article>'}
+function empty(msg){return '<div class="empty" style="grid-column:1/-1">'+msg+' <a href="'+SUB+'" target="_blank" rel="noopener">Get the Loop</a> for this week\'s picks.</div>'}
+function chips(el,vals,cur,set){el.innerHTML=['All'].concat(vals).map(function(v){return '<button class="chip" type="button" aria-pressed="'+(v===cur)+'" data-v="'+esc(v)+'">'+esc(v)+'</button>'}).join('');
+ el.onclick=function(ev){var b=ev.target.closest('button');if(!b)return;set(b.dataset.v);renderList()}}
+function renderList(){
+ var cats=[...new Set(all.map(function(e){return e.category}).filter(Boolean))].sort(),hoods=[...new Set(all.map(function(e){return e.neighborhood}).filter(Boolean))].sort();
+ chips(document.getElementById('fCat'),cats,cat,function(v){cat=v});chips(document.getElementById('fHood'),hoods,hood,function(v){hood=v});
+ var ev=all.filter(function(e){return(cat==='All'||e.category===cat)&&(hood==='All'||e.neighborhood===hood)});
+ if(!ev.length){list.innerHTML=empty(all.length?'No events match those filters.':'No upcoming events listed right now.');return}
+ var groups={},order=[];ev.forEach(function(e){var k=dayKey(new Date(e.start));if(!groups[k]){groups[k]=[];order.push(k)}groups[k].push(e)});
+ list.innerHTML=order.map(function(k){var d=new Date(groups[k][0].start);return '<div class="day"><h3>'+f(d,{weekday:'long',month:'long',day:'numeric'})+'</h3>'+groups[k].map(function(e){
+  return '<div class="ev"><div class="t">'+f(new Date(e.start),{hour:'numeric',minute:'2-digit'})+'</div><div><a class="tt" href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.title)+'</a><div class="m">'+esc(e.venue)+(e.neighborhood?' · '+esc(e.neighborhood):'')+(e.price?' · '+esc(e.price):'')+' · <a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.source||'source')+'</a></div></div><span class="badge">'+esc(e.category)+'</span></div>'}).join('')+'</div>'}).join('')}
+function render(data){
+ var now=Date.now();
+ all=(Array.isArray(data)?data:[]).filter(function(e){if(!e||!e.title||!e.start)return false;var s=Date.parse(e.start),en=e.end?Date.parse(e.end):s+3*36e5;return !isNaN(s)&&en>=now}).sort(function(a,b){return Date.parse(a.start)-Date.parse(b.start)});
+ var real=all.some(function(e){return !/^TEST\b/.test(e.title)});
+ badge.textContent=!all.length?'No events yet':real?'Updated weekly':'Test data · not real events';
+ var fe=all.filter(function(e){return e.featured});if(!fe.length)fe=all;fe=fe.slice(0,4);
+ picks.innerHTML=fe.length?fe.map(card).join(''):empty('No picks this weekend yet.');
+ var t=all.slice(0,12).map(function(e){return '<a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener"><b>'+f(new Date(e.start),{weekday:'short'})+'</b> '+esc(e.title)+'</a>'}).join('');
+ if(t){tk.innerHTML=t+t;tk.parentNode.hidden=false}else tk.parentNode.hidden=true;
+ renderList()}
+fetch('events.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(render).catch(function(){render([])});
+})();
+</script>
+</body>
+</html>
