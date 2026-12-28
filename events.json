@@ -10,7 +10,15 @@
   "url": "https://www.botanicgardens.org/events/public-events/blossoms-light",
   "source": "Denver Botanic Gardens",
   "featured": true,
-  "end": "2027-01-10T21:00:00-07:00"
+  "end": "2027-01-10T21:00:00-07:00",
+  "image": {
+   "src": "img/venues/denver-botanic-gardens.webp",
+   "alt": "Rock garden and the Succulent House at Denver Botanic Gardens on York Street, in daytime",
+   "credit": "Photo: Daderot, Wikimedia Commons, public domain",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Botanic_Gardens_-_DSC01022.jpg"
+  }
  },
  {
   "id": "evt-056",
@@ -23,7 +31,15 @@
   "url": "https://denverzoo.org/events/zoo-lights/",
   "source": "Denver Zoo",
   "featured": true,
-  "end": "2027-01-03T21:00:00-07:00"
+  "end": "2027-01-03T21:00:00-07:00",
+  "image": {
+   "src": "img/venues/denver-zoo.webp",
+   "alt": "Entrance plaza of the Denver Zoo on a sunny day",
+   "credit": "Photo: Sarbjit Bahga, CC BY-SA 4.0, via Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Zoo._Entrance_plaza.jpg"
+  }
  },
  {
   "id": "evt-001",
@@ -61,7 +77,15 @@
   "url": "https://www.denverartmuseum.org/en/calendar",
   "source": "Denver Art Museum",
   "featured": true,
-  "end": "2026-12-29T19:30:00-07:00"
+  "end": "2026-12-29T19:30:00-07:00",
+  "image": {
+   "src": "img/venues/denver-art-museum.webp",
+   "alt": "The angular Hamilton Building of the Denver Art Museum",
+   "credit": "Photo: Daniel Hartwig, CC BY 4.0, via Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
+  }
  },
  {
   "id": "evt-058",
@@ -109,7 +133,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-059",
@@ -135,7 +167,15 @@
   "source": "Children's Museum of Denver",
   "featured": true,
   "end": "2026-12-31T15:00:00-07:00",
-  "kids": true
+  "kids": true,
+  "image": {
+   "src": "img/venues/childrens-museum-denver.webp",
+   "alt": "Outdoor play area and building of the Children's Museum of Denver at Marsico Campus",
+   "credit": "Photo: ZoeO, CC BY-SA 4.0, via Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150804_childrens-museum_120.jpg"
+  }
  },
  {
   "id": "evt-241",
@@ -164,7 +204,15 @@
   "source": "Denver Zoo",
   "featured": false,
   "end": "2026-12-31T21:00:00-07:00",
-  "kids": true
+  "kids": true,
+  "image": {
+   "src": "img/venues/denver-zoo.webp",
+   "alt": "Entrance plaza of the Denver Zoo on a sunny day",
+   "credit": "Photo: Sarbjit Bahga, CC BY-SA 4.0, via Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Zoo._Entrance_plaza.jpg"
+  }
  },
  {
   "id": "evt-065",
@@ -225,7 +273,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": true
+  "featured": true,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-060",
@@ -371,7 +427,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-088",
@@ -433,7 +497,15 @@
   "url": "https://www.denverartmuseum.org/en/calendar",
   "source": "Denver Art Museum",
   "featured": true,
-  "end": "2027-01-02T15:30:00-07:00"
+  "end": "2027-01-02T15:30:00-07:00",
+  "image": {
+   "src": "img/venues/denver-art-museum.webp",
+   "alt": "The angular Hamilton Building of the Denver Art Museum",
+   "credit": "Photo: Daniel Hartwig, CC BY 4.0, via Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
+  }
  },
  {
   "id": "evt-139",
@@ -662,7 +734,15 @@
   "url": "https://www.denverartmuseum.org/en/calendar",
   "source": "Denver Art Museum",
   "featured": false,
-  "end": "2027-01-05T15:00:00-07:00"
+  "end": "2027-01-05T15:00:00-07:00",
+  "image": {
+   "src": "img/venues/denver-art-museum.webp",
+   "alt": "The angular Hamilton Building of the Denver Art Museum",
+   "credit": "Photo: Daniel Hartwig, CC BY 4.0, via Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
+  }
  },
  {
   "id": "evt-011",
@@ -675,7 +755,15 @@
   "url": "https://www.denverartmuseum.org/en/calendar",
   "source": "Denver Art Museum",
   "featured": true,
-  "end": "2027-01-05T19:30:00-07:00"
+  "end": "2027-01-05T19:30:00-07:00",
+  "image": {
+   "src": "img/venues/denver-art-museum.webp",
+   "alt": "The angular Hamilton Building of the Denver Art Museum",
+   "credit": "Photo: Daniel Hartwig, CC BY 4.0, via Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
+  }
  },
  {
   "id": "evt-063",
@@ -806,7 +894,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-085",
@@ -845,7 +941,15 @@
   "featured": false,
   "end": "2027-01-08T00:00:00-07:00",
   "allDay": true,
-  "freeDay": true
+  "freeDay": true,
+  "image": {
+   "src": "img/venues/denver-zoo.webp",
+   "alt": "Entrance plaza of the Denver Zoo on a sunny day",
+   "credit": "Photo: Sarbjit Bahga, CC BY-SA 4.0, via Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Zoo._Entrance_plaza.jpg"
+  }
  },
  {
   "id": "evt-049",
@@ -936,7 +1040,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-064",
@@ -1011,7 +1123,15 @@
   "url": "https://www.botanicgardens.org/events/seasonal-plant-displays/orchid-showcase",
   "source": "Denver Botanic Gardens",
   "featured": false,
-  "end": "2027-02-15T17:00:00-07:00"
+  "end": "2027-02-15T17:00:00-07:00",
+  "image": {
+   "src": "img/venues/denver-botanic-gardens.webp",
+   "alt": "Rock garden and the Succulent House at Denver Botanic Gardens on York Street, in daytime",
+   "credit": "Photo: Daderot, Wikimedia Commons, public domain",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Botanic_Gardens_-_DSC01022.jpg"
+  }
  },
  {
   "id": "evt-050",
@@ -1073,7 +1193,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-135",
@@ -1181,7 +1309,15 @@
   "source": "SCFD",
   "featured": false,
   "end": "2027-01-12T20:00:00-07:00",
-  "freeDay": true
+  "freeDay": true,
+  "image": {
+   "src": "img/venues/denver-art-museum.webp",
+   "alt": "The angular Hamilton Building of the Denver Art Museum",
+   "credit": "Photo: Daniel Hartwig, CC BY 4.0, via Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
+  }
  },
  {
   "id": "evt-251",
@@ -1376,7 +1512,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-037",
@@ -1424,7 +1568,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-194",
@@ -1460,7 +1612,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-207",
@@ -1475,7 +1635,15 @@
   "featured": false,
   "end": "2027-01-18T00:00:00-07:00",
   "allDay": true,
-  "freeDay": true
+  "freeDay": true,
+  "image": {
+   "src": "img/venues/denver-zoo.webp",
+   "alt": "Entrance plaza of the Denver Zoo on a sunny day",
+   "credit": "Photo: Sarbjit Bahga, CC BY-SA 4.0, via Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Zoo._Entrance_plaza.jpg"
+  }
  },
  {
   "id": "evt-209",
@@ -1773,7 +1941,15 @@
   "source": "Children's Museum of Denver",
   "featured": false,
   "end": "2027-01-26T19:30:00-07:00",
-  "kids": true
+  "kids": true,
+  "image": {
+   "src": "img/venues/childrens-museum-denver.webp",
+   "alt": "Outdoor play area and building of the Children's Museum of Denver at Marsico Campus",
+   "credit": "Photo: ZoeO, CC BY-SA 4.0, via Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150804_childrens-museum_120.jpg"
+  }
  },
  {
   "id": "evt-093",
@@ -1848,7 +2024,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-141",
@@ -1958,7 +2142,15 @@
   "source": "Children's Museum of Denver",
   "featured": false,
   "end": "2027-02-02T19:00:00-07:00",
-  "kids": true
+  "kids": true,
+  "image": {
+   "src": "img/venues/childrens-museum-denver.webp",
+   "alt": "Outdoor play area and building of the Children's Museum of Denver at Marsico Campus",
+   "credit": "Photo: ZoeO, CC BY-SA 4.0, via Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150804_childrens-museum_120.jpg"
+  }
  },
  {
   "id": "evt-108",
@@ -2159,7 +2351,15 @@
   "source": "SCFD / Denver Art Museum",
   "featured": false,
   "end": "2027-02-09T20:00:00-07:00",
-  "freeDay": true
+  "freeDay": true,
+  "image": {
+   "src": "img/venues/denver-art-museum.webp",
+   "alt": "The angular Hamilton Building of the Denver Art Museum",
+   "credit": "Photo: Daniel Hartwig, CC BY 4.0, via Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
+  }
  },
  {
   "id": "evt-261",
@@ -2248,7 +2448,15 @@
   "url": "https://www.botanicgardens.org/events/public-events/lunar-new-year",
   "source": "Denver Botanic Gardens",
   "featured": true,
-  "end": "2027-02-13T16:00:00-07:00"
+  "end": "2027-02-13T16:00:00-07:00",
+  "image": {
+   "src": "img/venues/denver-botanic-gardens.webp",
+   "alt": "Rock garden and the Succulent House at Denver Botanic Gardens on York Street, in daytime",
+   "credit": "Photo: Daderot, Wikimedia Commons, public domain",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Botanic_Gardens_-_DSC01022.jpg"
+  }
  },
  {
   "id": "evt-214",
@@ -2273,7 +2481,15 @@
   "url": "https://www.botanicgardens.org/events/public-events/lunar-new-year",
   "source": "Denver Botanic Gardens",
   "featured": false,
-  "end": "2027-02-14T16:00:00-07:00"
+  "end": "2027-02-14T16:00:00-07:00",
+  "image": {
+   "src": "img/venues/denver-botanic-gardens.webp",
+   "alt": "Rock garden and the Succulent House at Denver Botanic Gardens on York Street, in daytime",
+   "credit": "Photo: Daderot, Wikimedia Commons, public domain",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Botanic_Gardens_-_DSC01022.jpg"
+  }
  },
  {
   "id": "evt-215",
@@ -2410,7 +2626,15 @@
   "featured": false,
   "end": "2027-02-21T00:00:00-07:00",
   "allDay": true,
-  "freeDay": true
+  "freeDay": true,
+  "image": {
+   "src": "img/venues/denver-zoo.webp",
+   "alt": "Entrance plaza of the Denver Zoo on a sunny day",
+   "credit": "Photo: Sarbjit Bahga, CC BY-SA 4.0, via Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Zoo._Entrance_plaza.jpg"
+  }
  },
  {
   "id": "evt-096",
@@ -2701,7 +2925,15 @@
   "price": null,
   "url": "https://www.ogdentheatre.com/events",
   "source": "Ogden Theatre",
-  "featured": false
+  "featured": false,
+  "image": {
+   "src": "img/venues/ogden-theatre.webp",
+   "alt": "The Ogden Theatre's facade and marquee on Colfax Avenue",
+   "credit": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
+  }
  },
  {
   "id": "evt-130",
@@ -2831,7 +3063,15 @@
   "featured": false,
   "end": "2027-03-09T00:00:00-07:00",
   "allDay": true,
-  "freeDay": true
+  "freeDay": true,
+  "image": {
+   "src": "img/venues/denver-art-museum.webp",
+   "alt": "The angular Hamilton Building of the Denver Art Museum",
+   "credit": "Photo: Daniel Hartwig, CC BY 4.0, via Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
+  }
  },
  {
   "id": "evt-099",
@@ -3284,7 +3524,15 @@
   "source": "Children's Museum of Denver",
   "featured": false,
   "end": "2027-03-30T19:30:00-06:00",
-  "kids": true
+  "kids": true,
+  "image": {
+   "src": "img/venues/childrens-museum-denver.webp",
+   "alt": "Outdoor play area and building of the Children's Museum of Denver at Marsico Campus",
+   "credit": "Photo: ZoeO, CC BY-SA 4.0, via Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150804_childrens-museum_120.jpg"
+  }
  },
  {
   "id": "evt-022",
