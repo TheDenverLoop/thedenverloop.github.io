@@ -80,15 +80,28 @@
   "allDay": true
  },
  {
-  "id": "evt-1032",
-  "title": "Joseph and the Amazing Technicolor Dreamcoat (runs through 2027-01-03)",
+  "id": "evt-1305",
+  "title": "Art Exhibit: Colorado in Pictures (runs through 2026-12-31)",
   "start": "2026-12-29T00:00:00-07:00",
-  "venue": "Arvada Center",
-  "neighborhood": "Arvada",
-  "category": "Outdoors",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
   "price": null,
-  "url": "https://arvadacenter.org/",
-  "source": "Arvada Center",
+  "url": "https://parkerarts.org/event/art-exhibit-colorado-in-pictures/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false,
+  "allDay": true
+ },
+ {
+  "id": "evt-1306",
+  "title": "PAG Art Exhibit: Under a Benjamin (runs through 2027-01-09)",
+  "start": "2026-12-29T00:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/pag-art-exhibit-under-a-benjamin/",
+  "source": "Parker Arts (PACE Center)",
   "featured": false,
   "allDay": true
  },
@@ -174,6 +187,18 @@
   "price": null,
   "url": "https://www.redrocksonline.com/events/christmas-in-color-2-1/",
   "source": "Red Rocks Amphitheatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1532",
+  "title": "Hudson Holidays | Pokémon GO Holiday Adventure",
+  "start": "2026-12-29T17:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$15 – $20",
+  "url": "https://hudsongardens.org/event/hudson-holidays-10/",
+  "source": "Hudson Gardens",
   "featured": false
  },
  {
@@ -368,6 +393,18 @@
   "featured": false
  },
  {
+  "id": "evt-1451",
+  "title": "Joseph and the Amazing Technicolor Dreamcoat",
+  "start": "2026-12-29T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$62-$92",
+  "url": "https://arvadacenter.org/events/joseph-and-the-amazing-technicolor-dreamcoat",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-907",
   "title": "New Talent Night",
   "start": "2026-12-29T19:30:00-07:00",
@@ -537,6 +574,18 @@
   "featured": false
  },
  {
+  "id": "evt-1452",
+  "title": "Joseph and the Amazing Technicolor Dreamcoat",
+  "start": "2026-12-30T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$62-$92",
+  "url": "https://arvadacenter.org/events/joseph-and-the-amazing-technicolor-dreamcoat",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-521",
   "title": "Magic Ultimates",
   "start": "2026-12-30T14:00:00-07:00",
@@ -618,6 +667,18 @@
   "price": null,
   "url": "https://tickets.venuepilot.com/e/otis-taylor-one-of-these-nights-2026-12-30-dazzle-the-arts-complex-denver-419d87",
   "source": "Dazzle",
+  "featured": false
+ },
+ {
+  "id": "evt-1533",
+  "title": "Hudson Holidays | Storytellers",
+  "start": "2026-12-30T17:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$15 – $20",
+  "url": "https://hudsongardens.org/event/hudson-holidays-storytellers-2/",
+  "source": "Hudson Gardens",
   "featured": false
  },
  {
@@ -739,6 +800,18 @@
   "price": null,
   "url": "https://www.odellbrewing.com/events",
   "source": "Odell Brewing Sloan's Lake Brewhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1453",
+  "title": "Joseph and the Amazing Technicolor Dreamcoat",
+  "start": "2026-12-30T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$62-$92",
+  "url": "https://arvadacenter.org/events/joseph-and-the-amazing-technicolor-dreamcoat",
+  "source": "Arvada Center",
   "featured": false
  },
  {
@@ -957,6 +1030,18 @@
   "kids": true
  },
  {
+  "id": "evt-1454",
+  "title": "Joseph and the Amazing Technicolor Dreamcoat",
+  "start": "2026-12-31T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$62-$92",
+  "url": "https://arvadacenter.org/events/joseph-and-the-amazing-technicolor-dreamcoat",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-1043",
   "title": "Denver Pioneers vs. Santa Clara (women's basketball)",
   "start": "2026-12-31T14:00:00-07:00",
@@ -1066,6 +1151,19 @@
   "featured": false
  },
  {
+  "id": "evt-1534",
+  "title": "Hudson Holidays | Family-Friendly NYE Celebration",
+  "start": "2026-12-31T17:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$15 – $20",
+  "url": "https://hudsongardens.org/event/hudson-holidays-family-friendly-nye-celebration/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "kids": true
+ },
+ {
   "id": "evt-065",
   "title": "New Year's Eve Celebration with Derek Banach (jazz + dinner)",
   "start": "2026-12-31T17:45:00-07:00",
@@ -1113,6 +1211,19 @@
   "url": "https://www.visitgolden.com/event/music-by-the-mesa-new-terrain-brewing-co/2026-12-31/",
   "source": "New Terrain Brewing",
   "featured": false
+ },
+ {
+  "id": "evt-1535",
+  "title": "Photography Workshop: Painting with Light",
+  "start": "2026-12-31T18:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://hudsongardens.org/event/photography-workshop-painting-with-light/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
  },
  {
   "id": "evt-181",
@@ -1514,6 +1625,18 @@
   "comedy": true
  },
  {
+  "id": "evt-1557",
+  "title": "Kick Off the New Year with Qigong and Yoga",
+  "start": "2027-01-01T08:00:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Outdoors",
+  "price": "$15",
+  "url": "https://www.chautauqua.com/event/new-year-qigong-and-yoga/2027-01-01/",
+  "source": "Chautauqua Auditorium",
+  "featured": false
+ },
+ {
   "id": "evt-837",
   "title": "New Year's Day Lunch Bunch with the Five Points Ambassadors",
   "start": "2027-01-01T11:00:00-07:00",
@@ -1826,6 +1949,18 @@
   "freeDay": true
  },
  {
+  "id": "evt-1536",
+  "title": "Sound Bath",
+  "start": "2027-01-02T10:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$25 – $30",
+  "url": "https://hudsongardens.org/event/sound-bath-5/",
+  "source": "Hudson Gardens",
+  "featured": false
+ },
+ {
   "id": "evt-242",
   "title": "Family Time (Jeffco Library)",
   "start": "2027-01-02T10:15:00-07:00",
@@ -1898,6 +2033,18 @@
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
   }
+ },
+ {
+  "id": "evt-1455",
+  "title": "Joseph and the Amazing Technicolor Dreamcoat",
+  "start": "2027-01-02T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$72-$110",
+  "url": "https://arvadacenter.org/events/joseph-and-the-amazing-technicolor-dreamcoat",
+  "source": "Arvada Center",
+  "featured": false
  },
  {
   "id": "evt-048",
@@ -2023,6 +2170,18 @@
   "featured": true
  },
  {
+  "id": "evt-1537",
+  "title": "Hudson Holidays",
+  "start": "2027-01-02T17:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$15 – $20",
+  "url": "https://hudsongardens.org/event/hudson-holidays-9/",
+  "source": "Hudson Gardens",
+  "featured": false
+ },
+ {
   "id": "evt-842",
   "title": "Ty Morris and H.O.W",
   "start": "2027-01-02T18:00:00-07:00",
@@ -2119,6 +2278,18 @@
   "price": null,
   "url": "https://theorientaltheater.com/",
   "source": "The Oriental Theater",
+  "featured": false
+ },
+ {
+  "id": "evt-1456",
+  "title": "Joseph and the Amazing Technicolor Dreamcoat",
+  "start": "2027-01-02T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$72-$110",
+  "url": "https://arvadacenter.org/events/joseph-and-the-amazing-technicolor-dreamcoat",
+  "source": "Arvada Center",
   "featured": false
  },
  {
@@ -2342,6 +2513,18 @@
   "featured": false
  },
  {
+  "id": "evt-1457",
+  "title": "Joseph and the Amazing Technicolor Dreamcoat",
+  "start": "2027-01-03T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$72-$110",
+  "url": "https://arvadacenter.org/events/joseph-and-the-amazing-technicolor-dreamcoat",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-282",
   "title": "Family Day Out: Sushi Time!",
   "start": "2027-01-03T14:00:00-07:00",
@@ -2470,6 +2653,18 @@
   "featured": false
  },
  {
+  "id": "evt-1538",
+  "title": "Hudson Holidays",
+  "start": "2027-01-03T17:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$15 – $20",
+  "url": "https://hudsongardens.org/event/hudson-holidays-8/",
+  "source": "Hudson Gardens",
+  "featured": false
+ },
+ {
   "id": "evt-1169",
   "title": "Best in Show",
   "start": "2027-01-03T17:15:00-07:00",
@@ -2568,6 +2763,19 @@
   "source": "East Boulder Community Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1539",
+  "title": "All Ages Watercolor Painting – Level 1",
+  "start": "2027-01-04T08:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$60 – $64",
+  "url": "https://hudsongardens.org/event/all-ages-watercolor-painting-level-1-2/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
  },
  {
   "id": "evt-244",
@@ -2680,6 +2888,18 @@
   }
  },
  {
+  "id": "evt-1572",
+  "title": "Auditorium Open House",
+  "start": "2027-01-05T16:00:00-07:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Arts",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/auditorium-open-house-61578",
+  "source": "Broomfield Auditorium",
+  "featured": false
+ },
+ {
   "id": "evt-011",
   "title": "DIVA After Dark with Opera Colorado",
   "start": "2027-01-05T17:30:00-07:00",
@@ -2764,6 +2984,19 @@
   "ages": "Babies, Preschoolers, Toddlers"
  },
  {
+  "id": "evt-1540",
+  "title": "Line Dance | January Series",
+  "start": "2027-01-05T18:15:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$60 – $70",
+  "url": "https://hudsongardens.org/event/line-dance-september-sries/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
+ },
+ {
   "id": "evt-848",
   "title": "Claude Sim with Spacefly All-Stars",
   "start": "2027-01-05T18:30:00-07:00",
@@ -2799,6 +3032,19 @@
   "url": "https://www.odellbrewing.com/events",
   "source": "Odell Brewing Five Points Brewhouse",
   "featured": false
+ },
+ {
+  "id": "evt-1541",
+  "title": "Partner Dance – Country Western 2-Step | January Series",
+  "start": "2027-01-05T19:20:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$60 – $70",
+  "url": "https://hudsongardens.org/event/partner-dance-country-western-2-step/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
  },
  {
   "id": "evt-914",
@@ -2967,6 +3213,19 @@
   "featured": false
  },
  {
+  "id": "evt-1542",
+  "title": "Herbal Mocktails",
+  "start": "2027-01-06T18:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$55 – $60",
+  "url": "https://hudsongardens.org/event/herbal-mocktails/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
+ },
+ {
   "id": "evt-283",
   "title": "Gluten Free Winter Table",
   "start": "2027-01-06T18:30:00-07:00",
@@ -2978,6 +3237,18 @@
   "source": "Uncorked Kitchen",
   "featured": false,
   "class": true
+ },
+ {
+  "id": "evt-1307",
+  "title": "Parker Arts Lecture: Weight Loss Medications and What You Should Know",
+  "start": "2027-01-06T18:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/parker-arts-lecture-weight-loss-medications-and-what-you-should-know/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
  },
  {
   "id": "evt-1019",
@@ -3115,6 +3386,19 @@
   "source": "Colorado Convention Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1543",
+  "title": "Parent-Tot Art at Hudson Gardens | January Series",
+  "start": "2027-01-07T10:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$60 – $64",
+  "url": "https://hudsongardens.org/event/parent-tot-art-at-hudson-gardens-january-series-2/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
  },
  {
   "id": "evt-133",
@@ -3717,6 +4001,18 @@
   "featured": false
  },
  {
+  "id": "evt-1419",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-08T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$56",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
   "id": "evt-013",
   "title": "The Disco Biscuits with Taper's Choice",
   "start": "2027-01-08T20:00:00-07:00",
@@ -4099,6 +4395,18 @@
   "featured": false
  },
  {
+  "id": "evt-1558",
+  "title": "Winter Wildlife: Surviving the Season",
+  "start": "2027-01-09T13:00:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Arts",
+  "price": "$5",
+  "url": "https://www.chautauqua.com/event/winter-wildlife-surviving-the-season/",
+  "source": "Chautauqua Auditorium",
+  "featured": false
+ },
+ {
   "id": "evt-326",
   "title": "PAINT POUR! + Add Glitter!",
   "start": "2027-01-09T14:00:00-07:00",
@@ -4110,6 +4418,30 @@
   "source": "Painting with a Twist Lakewood",
   "featured": false,
   "class": true
+ },
+ {
+  "id": "evt-1335",
+  "title": "The Yale Whiffenpoofs",
+  "start": "2027-01-09T14:00:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22494-the-yale-whiffenpoofs",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1420",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-09T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$66",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
  },
  {
   "id": "evt-286",
@@ -4223,6 +4555,18 @@
   "price": null,
   "url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/38",
   "source": "CU Events Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1573",
+  "title": "Obsidian Performing Arts Collective - The Human Mosaic",
+  "start": "2027-01-09T18:00:00-07:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Arts",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/obsidian-performing-arts-collective-human-mosaic-obsidian-performing-arts-collective-67006",
+  "source": "Broomfield Auditorium",
   "featured": false
  },
  {
@@ -4383,6 +4727,30 @@
   "price": null,
   "url": "https://hi-dive.com/listing/necropanther-victim-of-fire-insipidus/",
   "source": "Hi-Dive",
+  "featured": false
+ },
+ {
+  "id": "evt-1336",
+  "title": "The Yale Whiffenpoofs",
+  "start": "2027-01-09T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22493-the-yale-whiffenpoofs",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1421",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-09T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$56",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
   "featured": false
  },
  {
@@ -4701,6 +5069,30 @@
   "featured": false
  },
  {
+  "id": "evt-1308",
+  "title": "Mile High Dance Center's Snowcase",
+  "start": "2027-01-10T14:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/mile-high-dance-centers-snowcase/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1422",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-10T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$66",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
   "id": "evt-249",
   "title": "Cuentacuentos / Spanish Story Time (Jeffco Library)",
   "start": "2027-01-10T14:15:00-07:00",
@@ -4773,6 +5165,18 @@
   "price": null,
   "url": "https://lost-lake.com/event/suffer-in-truth-w-hopebound-jesusloveyouhc-absynth-minded/lost-lake/denver-colorado/",
   "source": "Lost Lake Lounge",
+  "featured": false
+ },
+ {
+  "id": "evt-1309",
+  "title": "Mile High Dance Center's Snowcase",
+  "start": "2027-01-10T16:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/mile-high-dance-centers-snowcase/",
+  "source": "Parker Arts (PACE Center)",
   "featured": false
  },
  {
@@ -4929,6 +5333,18 @@
   "source": "Comedy Works Downtown",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1337",
+  "title": "Denver Post Pen & Podium: VIRGINIA EVANS",
+  "start": "2027-01-11T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22492-denver-post-pen-podium-virginia-evans",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
  },
  {
   "id": "evt-1181",
@@ -5307,6 +5723,45 @@
   "featured": false
  },
  {
+  "id": "evt-1458",
+  "title": "HOME: States of Belonging (runs through 2027-03-28)",
+  "start": "2027-01-14T00:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "Free",
+  "url": "https://arvadacenter.org/events/home-states-of-belonging",
+  "source": "Arvada Center",
+  "featured": false,
+  "allDay": true
+ },
+ {
+  "id": "evt-1459",
+  "title": "BAYER | HAVEY: Denver (runs through 2027-03-28)",
+  "start": "2027-01-14T00:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "Free",
+  "url": "https://arvadacenter.org/events/bayer-havey-denver",
+  "source": "Arvada Center",
+  "featured": false,
+  "allDay": true
+ },
+ {
+  "id": "evt-1460",
+  "title": "Welcome: Inside the Home (runs through 2027-03-28)",
+  "start": "2027-01-14T00:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "Free",
+  "url": "https://arvadacenter.org/events/welcome-inside-the-home",
+  "source": "Arvada Center",
+  "featured": false,
+  "allDay": true
+ },
+ {
   "id": "evt-1137",
   "title": "Art & About",
   "start": "2027-01-14T13:00:00-07:00",
@@ -5339,18 +5794,6 @@
   "featured": false
  },
  {
-  "id": "evt-169",
-  "title": "2027 Winter Exhibitions Opening Reception",
-  "start": "2027-01-14T18:00:00-07:00",
-  "venue": "Arvada Center",
-  "neighborhood": "Arvada",
-  "category": "Arts",
-  "price": null,
-  "url": "https://arvadacenter.org/events/2027-winter-exhibitions-opening-reception",
-  "source": "Arvada Center",
-  "featured": false
- },
- {
   "id": "evt-558",
   "title": "Nurse Georgie Carroll",
   "start": "2027-01-14T18:00:00-07:00",
@@ -5372,6 +5815,31 @@
   "price": null,
   "url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/2172",
   "source": "Hamilton Gymnasium",
+  "featured": false
+ },
+ {
+  "id": "evt-1310",
+  "title": "Member Event: Strum & Play Ukulele",
+  "start": "2027-01-14T18:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/member-event-strum-play-ukulele/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false,
+  "class": true
+ },
+ {
+  "id": "evt-1461",
+  "title": "2027 Winter Exhibitions Opening Reception",
+  "start": "2027-01-14T18:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$0",
+  "url": "https://arvadacenter.org/events/2027-winter-exhibitions-opening-reception",
+  "source": "Arvada Center",
   "featured": false
  },
  {
@@ -5522,6 +5990,18 @@
   "featured": false
  },
  {
+  "id": "evt-1493",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-14T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-178",
   "title": "Hairball",
   "start": "2027-01-14T20:00:00-07:00",
@@ -5646,17 +6126,18 @@
   "allDay": true
  },
  {
-  "id": "evt-1012",
-  "title": "Diasporic Movie Night",
+  "id": "evt-1311",
+  "title": "Annie (runs through 2027-02-07)",
   "start": "2027-01-15T00:00:00-07:00",
-  "venue": "Aurora Fox Arts Center",
-  "neighborhood": "Aurora",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
   "category": "Arts",
   "price": null,
-  "url": "https://www.aurorafoxartscenter.org/",
-  "source": "Aurora Fox Arts Center",
+  "url": "https://parkerarts.org/event/annie/",
+  "source": "Parker Arts (PACE Center)",
   "featured": false,
-  "allDay": true
+  "allDay": true,
+  "kids": true
  },
  {
   "id": "evt-288",
@@ -5738,6 +6219,18 @@
   "ages": "Babies, Preschoolers, Toddlers"
  },
  {
+  "id": "evt-1338",
+  "title": "Universal Ballet Competition",
+  "start": "2027-01-15T14:00:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22701-universal-ballet-competition",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
   "id": "evt-1276",
   "title": "Ski Tune Ups with Nick's Garage",
   "start": "2027-01-15T16:00:00-07:00",
@@ -5809,6 +6302,18 @@
   "price": null,
   "url": "https://www.tatteredcover.com/pages/event-calendar-page",
   "source": "Tattered Cover",
+  "featured": false
+ },
+ {
+  "id": "evt-1400",
+  "title": "DIASPORIC MOVIE NIGHT: boys2MEN: Three Lives. One System. And the Fight for Freedom",
+  "start": "2027-01-15T18:30:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/274312",
+  "source": "Aurora Fox Arts Center",
   "featured": false
  },
  {
@@ -6010,6 +6515,30 @@
   "featured": false
  },
  {
+  "id": "evt-1423",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-15T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$51",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1494",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-15T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-015",
   "title": "Motifv & Saturna",
   "start": "2027-01-15T20:00:00-07:00",
@@ -6155,19 +6684,6 @@
   "comedy": true
  },
  {
-  "id": "evt-1010",
-  "title": "Ordinary Days (runs through 2027-02-14)",
-  "start": "2027-01-16T00:00:00-07:00",
-  "venue": "Vintage Theatre",
-  "neighborhood": "Aurora",
-  "category": "Outdoors",
-  "price": null,
-  "url": "https://www.vintagetheatre.org/",
-  "source": "Vintage Theatre",
-  "featured": false,
-  "allDay": true
- },
- {
   "id": "evt-1212",
   "title": "2027 Cheer & Dance Competition (Jan 16-17)",
   "start": "2027-01-16T00:00:00-07:00",
@@ -6179,6 +6695,18 @@
   "source": "Colorado Convention Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1339",
+  "title": "Universal Ballet Competition",
+  "start": "2027-01-16T08:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22700-universal-ballet-competition",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
  },
  {
   "id": "evt-1139",
@@ -6273,6 +6801,19 @@
   "featured": false
  },
  {
+  "id": "evt-1544",
+  "title": "Gongfu Tea Ceremony",
+  "start": "2027-01-16T13:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$25 – $30",
+  "url": "https://hudsongardens.org/event/gongfu-tea-ceremony-2/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
+ },
+ {
   "id": "evt-1109",
   "title": "Beyond the Canvas Tour",
   "start": "2027-01-16T14:00:00-07:00",
@@ -6294,6 +6835,18 @@
   "price": null,
   "url": "https://cerebralbrewing.com/events",
   "source": "Cerebral Brewing - Multiple taprooms",
+  "featured": false
+ },
+ {
+  "id": "evt-1424",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-16T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$66",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
   "featured": false
  },
  {
@@ -6555,6 +7108,42 @@
   "featured": false
  },
  {
+  "id": "evt-1401",
+  "title": "Ordinary Days",
+  "start": "2027-01-16T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1425",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-16T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$51",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1495",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-16T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-016",
   "title": "Fruition",
   "start": "2027-01-16T20:00:00-07:00",
@@ -6711,6 +7300,18 @@
   "comedy": true
  },
  {
+  "id": "evt-1340",
+  "title": "Universal Ballet Competition",
+  "start": "2027-01-17T07:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22699-universal-ballet-competition",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
   "id": "evt-276",
   "title": "Picture Frames Class",
   "start": "2027-01-17T09:00:00-07:00",
@@ -6723,6 +7324,19 @@
   "featured": false,
   "class": true,
   "end": "2027-01-17T12:00:00-07:00"
+ },
+ {
+  "id": "evt-1545",
+  "title": "Weaving Workshop: Small Scale Tapestry",
+  "start": "2027-01-17T10:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$50 – $55",
+  "url": "https://hudsongardens.org/event/weaving-workshop-small-scale-tapestry/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
  },
  {
   "id": "evt-796",
@@ -6813,6 +7427,42 @@
   "source": "Comedy Works South",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1426",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-17T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$61",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1496",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-17T14:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1402",
+  "title": "Ordinary Days",
+  "start": "2027-01-17T14:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
  },
  {
   "id": "evt-618",
@@ -7279,6 +7929,18 @@
   "featured": false
  },
  {
+  "id": "evt-1312",
+  "title": "Moms Unhinged Standup Comedy Show",
+  "start": "2027-01-19T19:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/moms-unhinged-standup-comedy-show/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
   "id": "evt-932",
   "title": "New Talent Night",
   "start": "2027-01-19T19:30:00-07:00",
@@ -7340,6 +8002,19 @@
   "source": "Colorado Convention Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1546",
+  "title": "Nature Book Club-Nature Obscura: A City’s Hidden Natural World by Kelly Brenner",
+  "start": "2027-01-20T10:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$5 – $8",
+  "url": "https://hudsongardens.org/event/nature-book-club-nature-obscura-a-citys-hidden-natural-world-by-kelly-brenner/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
  },
  {
   "id": "evt-255",
@@ -7750,6 +8425,42 @@
   "comedy": true
  },
  {
+  "id": "evt-1313",
+  "title": "David Nihill: Taking Tangents Tour",
+  "start": "2027-01-21T19:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/david-nihill-taking-tangents-tour/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1427",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-21T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$51",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1497",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-21T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-676",
   "title": "SHIFT Ft. Adam Deitch x Borahm Lee x Very Special Guest TBA w/ ProleteR, Eliptek, BUTTONZ, Acorns",
   "start": "2027-01-21T20:00:00-07:00",
@@ -7811,6 +8522,18 @@
   "featured": false,
   "class": true,
   "end": "2027-01-22T11:30:00-07:00"
+ },
+ {
+  "id": "evt-1559",
+  "title": "Wolf Moon Hike",
+  "start": "2027-01-22T17:30:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Outdoors",
+  "price": "$5",
+  "url": "https://www.chautauqua.com/event/wolf-moon-hike/",
+  "source": "Chautauqua Auditorium",
+  "featured": false
  },
  {
   "id": "evt-301",
@@ -8009,6 +8732,42 @@
   "comedy": true
  },
  {
+  "id": "evt-1403",
+  "title": "Ordinary Days",
+  "start": "2027-01-22T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1428",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-22T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$53",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1498",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-22T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-357",
   "title": "The Lone Bellow",
   "start": "2027-01-22T20:00:00-07:00",
@@ -8178,6 +8937,18 @@
   "end": "2027-01-23T11:30:00-07:00"
  },
  {
+  "id": "evt-1560",
+  "title": "Meadow Loop Hike",
+  "start": "2027-01-23T10:00:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Outdoors",
+  "price": "$5",
+  "url": "https://www.chautauqua.com/event/meadow-loop-hike/2027-01-23/",
+  "source": "Chautauqua Auditorium",
+  "featured": false
+ },
+ {
   "id": "evt-1145",
   "title": "Drawing: Mark-Making as Meditative Practice",
   "start": "2027-01-23T10:30:00-07:00",
@@ -8273,6 +9044,31 @@
   "url": "https://denverlibrary.libcal.com/event/18242750",
   "source": "Denver Public Library - Park Hill",
   "featured": false
+ },
+ {
+  "id": "evt-1429",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-23T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$61",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1547",
+  "title": "Tracks & Traces: Wildlife Footprint Detectives",
+  "start": "2027-01-23T14:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$25 – $30",
+  "url": "https://hudsongardens.org/event/tracks-traces-wildlife-footprint-detectives/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
  },
  {
   "id": "evt-606",
@@ -8453,6 +9249,42 @@
   "featured": false
  },
  {
+  "id": "evt-1404",
+  "title": "Ordinary Days",
+  "start": "2027-01-23T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1430",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-23T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$51",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1499",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-23T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-359",
   "title": "A Brother's Fountain w/ The Copper Children",
   "start": "2027-01-23T20:00:00-07:00",
@@ -8565,6 +9397,42 @@
   "featured": false
  },
  {
+  "id": "evt-1431",
+  "title": "Performance Now Theatre Company presents Rodgers & Hammerstein's Cinderella",
+  "start": "2027-01-24T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$66",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1040",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1500",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-24T14:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1405",
+  "title": "Ordinary Days",
+  "start": "2027-01-24T14:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
   "id": "evt-032",
   "title": "Colorado Avalanche vs. Dallas Stars",
   "start": "2027-01-24T15:00:00-07:00",
@@ -8610,6 +9478,30 @@
   "price": null,
   "url": "https://lost-lake.com/event/ariuna-w-sorrowful-bliss-elisha-jeered-my-beloved/lost-lake/denver-colorado/",
   "source": "Lost Lake Lounge",
+  "featured": false
+ },
+ {
+  "id": "evt-1341",
+  "title": "Friends of Chamber Music: Nikolai Lugansky, piano",
+  "start": "2027-01-24T16:00:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22491-friends-of-chamber-music-nikolai-lugansky-piano",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1501",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-24T18:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
   "featured": false
  },
  {
@@ -8682,6 +9574,18 @@
   "featured": false
  },
  {
+  "id": "evt-1561",
+  "title": "History Tours",
+  "start": "2027-01-25T10:00:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Arts",
+  "price": "$5",
+  "url": "https://www.chautauqua.com/event/history-tours/2027-01-25/",
+  "source": "Chautauqua Auditorium",
+  "featured": false
+ },
+ {
   "id": "evt-072",
   "title": "Mindful Movement Mondays: Free Yoga",
   "start": "2027-01-25T16:00:00-07:00",
@@ -8722,6 +9626,18 @@
   "featured": false
  },
  {
+  "id": "evt-1585",
+  "title": "St. Vrain Valley Schools High School Honor Choir",
+  "start": "2027-01-25T19:00:00-07:00",
+  "venue": "Vance Brand Civic Auditorium",
+  "neighborhood": "Longmont",
+  "category": "Music",
+  "price": null,
+  "url": "https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-arts/performing-arts/district-wide-fine-arts-events/",
+  "source": "Vance Brand Civic Auditorium",
+  "featured": false
+ },
+ {
   "id": "evt-042",
   "title": "Denver Nuggets vs. Sacramento Kings",
   "start": "2027-01-25T19:30:00-07:00",
@@ -8734,18 +9650,16 @@
   "featured": false
  },
  {
-  "id": "evt-1033",
-  "title": "Pete the Cat (opening performance)",
-  "start": "2027-01-26T00:00:00-07:00",
-  "venue": "Arvada Center",
-  "neighborhood": "Arvada",
+  "id": "evt-1406",
+  "title": "Ordinary Days",
+  "start": "2027-01-25T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
   "category": "Arts",
   "price": null,
-  "url": "https://arvadacenter.org/",
-  "source": "Arvada Center",
-  "featured": false,
-  "allDay": true,
-  "kids": true
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
  },
  {
   "id": "evt-258",
@@ -8964,6 +9878,19 @@
   "featured": false
  },
  {
+  "id": "evt-1502",
+  "title": "Winter Education 2027: Acting Class (Ages 9-13)",
+  "start": "2027-01-27T16:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-winter-act-tween",
+  "source": "Town Hall Arts Center",
+  "featured": false,
+  "class": true
+ },
+ {
   "id": "evt-308",
   "title": "Exploring Cheeses with So Damn Gouda",
   "start": "2027-01-27T17:00:00-07:00",
@@ -9068,14 +9995,14 @@
   "comedy": true
  },
  {
-  "id": "evt-1011",
+  "id": "evt-1416",
   "title": "Leonard E. Barrett Jr: An Evening Of Vince Gill",
   "start": "2027-01-27T19:30:00-07:00",
   "venue": "Vintage Theatre",
   "neighborhood": "Aurora",
   "category": "Arts",
   "price": null,
-  "url": "https://www.vintagetheatre.org/",
+  "url": "https://app.arts-people.com/index.php?show=389240",
   "source": "Vintage Theatre",
   "featured": false
  },
@@ -9116,6 +10043,18 @@
   "source": "Curious Theatre Company",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1562",
+  "title": "History Tours",
+  "start": "2027-01-28T10:00:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Arts",
+  "price": "$5",
+  "url": "https://www.chautauqua.com/event/history-tours/2027-01-28/",
+  "source": "Chautauqua Auditorium",
+  "featured": false
  },
  {
   "id": "evt-609",
@@ -9263,6 +10202,18 @@
   "comedy": true
  },
  {
+  "id": "evt-1503",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-28T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-682",
   "title": "SHIFT Ft. Black Wolf & Oomah w/ wes, EMPRESS",
   "start": "2027-01-28T20:00:00-07:00",
@@ -9298,6 +10249,44 @@
   "source": "ReelWorks Denver",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1586",
+  "title": "NYT Jr.: The Lion, The Witch and the Wardrobe Jr. (showtimes 2 PM & 6:30 PM)",
+  "start": "2027-01-29T00:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false,
+  "allDay": true,
+  "kids": true
+ },
+ {
+  "id": "evt-1563",
+  "title": "Meadow Loop Hike",
+  "start": "2027-01-29T10:00:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Outdoors",
+  "price": "$5",
+  "url": "https://www.chautauqua.com/event/meadow-loop-hike/2027-01-29/",
+  "source": "Chautauqua Auditorium",
+  "featured": false
+ },
+ {
+  "id": "evt-1432",
+  "title": "CASA of Jefferson & Gilpin Counties presents Comedy for CASA",
+  "start": "2027-01-29T18:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$100-$125",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1102",
+  "source": "Lakewood Cultural Center",
+  "featured": false
  },
  {
   "id": "evt-124",
@@ -9435,6 +10424,54 @@
   "featured": false
  },
  {
+  "id": "evt-1342",
+  "title": "Rhiannon Giddens",
+  "start": "2027-01-29T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22439-rhiannon-giddens",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1358",
+  "title": "Pickleball",
+  "start": "2027-01-29T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1407",
+  "title": "Ordinary Days",
+  "start": "2027-01-29T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1504",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-29T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-360",
   "title": "Shabazz Palaces",
   "start": "2027-01-29T20:00:00-07:00",
@@ -9553,6 +10590,45 @@
   "allDay": true
  },
  {
+  "id": "evt-1587",
+  "title": "NYT Jr.: The Lion, The Witch and the Wardrobe Jr. (showtimes 2 PM & 6:30 PM)",
+  "start": "2027-01-30T00:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false,
+  "allDay": true,
+  "kids": true
+ },
+ {
+  "id": "evt-1505",
+  "title": "Winter Education 2027: Audition Intensive for Teens",
+  "start": "2027-01-30T09:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-winter-aud-teens",
+  "source": "Town Hall Arts Center",
+  "featured": false,
+  "class": true
+ },
+ {
+  "id": "evt-1548",
+  "title": "Qigong Movement and Sound Bath with Judy Thurman",
+  "start": "2027-01-30T10:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$20 – $25",
+  "url": "https://hudsongardens.org/event/qigong-movement-and-sound-bath-with-judy-thurman-4/",
+  "source": "Hudson Gardens",
+  "featured": false
+ },
+ {
   "id": "evt-1112",
   "title": "Art Crawl: Baby Rave",
   "start": "2027-01-30T10:30:00-07:00",
@@ -9575,6 +10651,19 @@
   "url": "https://mcadenver.org/events/faces-of-transformation-workshop",
   "source": "MCA Denver",
   "featured": false
+ },
+ {
+  "id": "evt-1433",
+  "title": "Lakewood Symphony presents Family Concert - Meet the Orchestra!",
+  "start": "2027-01-30T11:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Music",
+  "price": "$20",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1076",
+  "source": "Lakewood Cultural Center",
+  "featured": false,
+  "kids": true
  },
  {
   "id": "evt-1067",
@@ -9651,18 +10740,6 @@
   "comedy": true
  },
  {
-  "id": "evt-162",
-  "title": "Big Band Royalty: Quincy Jones",
-  "start": "2027-01-30T19:00:00-07:00",
-  "venue": "Arvada Center",
-  "neighborhood": "Arvada",
-  "category": "Music",
-  "price": null,
-  "url": "https://arvadacenter.org/events/big-band-royalty-quincy-jones",
-  "source": "Arvada Center",
-  "featured": false
- },
- {
   "id": "evt-624",
   "title": "Five Minutes Out w/ Hippy Crypt",
   "start": "2027-01-30T19:00:00-07:00",
@@ -9712,6 +10789,18 @@
   "featured": false
  },
  {
+  "id": "evt-1462",
+  "title": "Big Band Royalty: Quincy Jones",
+  "start": "2027-01-30T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Music",
+  "price": "$28-$57",
+  "url": "https://arvadacenter.org/events/big-band-royalty-quincy-jones",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-142",
   "title": "Colorado Ballet: Romeo and Juliet",
   "start": "2027-01-30T19:30:00-07:00",
@@ -9745,6 +10834,54 @@
   "price": null,
   "url": "https://www.ticketmaster.com/professor-brian-cox-emergence-denver-colorado-01-30-2027/event/1E0063379D652122",
   "source": "Paramount Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1343",
+  "title": "Rhiannon Giddens",
+  "start": "2027-01-30T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18826-rhiannon-giddens",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1359",
+  "title": "Pickleball",
+  "start": "2027-01-30T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1408",
+  "title": "Ordinary Days",
+  "start": "2027-01-30T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1506",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-30T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
   "featured": false
  },
  {
@@ -9879,6 +11016,20 @@
   "comedy": true
  },
  {
+  "id": "evt-1588",
+  "title": "NYT Jr.: The Lion, The Witch and the Wardrobe Jr. (showtimes 2 PM & 6:30 PM)",
+  "start": "2027-01-31T00:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false,
+  "allDay": true,
+  "kids": true
+ },
+ {
   "id": "evt-200",
   "title": "Colorado Symphony: Rachmaninoff's 3rd Symphony & Stewart Goodyear",
   "start": "2027-01-31T13:00:00-07:00",
@@ -9912,6 +11063,54 @@
   "price": null,
   "url": "https://tickets.coloradoballet.org/overview/10178",
   "source": "Colorado Ballet",
+  "featured": false
+ },
+ {
+  "id": "evt-1360",
+  "title": "Pickleball",
+  "start": "2027-01-31T14:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1507",
+  "title": "Once Upon A One More Time",
+  "start": "2027-01-31T14:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1574",
+  "title": "Lisa Waleki Vocal Studio - A Winter Vocal Showcase",
+  "start": "2027-01-31T14:00:00-07:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Arts",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/lisa-waleki-vocal-studio-winter-vocal-showcase-66187",
+  "source": "Broomfield Auditorium",
+  "featured": false
+ },
+ {
+  "id": "evt-1409",
+  "title": "Ordinary Days",
+  "start": "2027-01-31T14:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
   "featured": false
  },
  {
@@ -9987,6 +11186,19 @@
   "featured": false
  },
  {
+  "id": "evt-1549",
+  "title": "All Ages Watercolor Painting – Level 1",
+  "start": "2027-02-01T16:30:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$60 – $64",
+  "url": "https://hudsongardens.org/event/all-ages-watercolor-painting-level-1-3/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
+ },
+ {
   "id": "evt-1196",
   "title": "Spicy Lit Society Book Club",
   "start": "2027-02-01T18:00:00-07:00",
@@ -10008,6 +11220,18 @@
   "price": null,
   "url": "https://cerebralbrewing.com/events",
   "source": "Cerebral Brewing - Congress Park",
+  "featured": false
+ },
+ {
+  "id": "evt-1508",
+  "title": "DAF Performance- Once Upon A One More Time",
+  "start": "2027-02-01T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=26-ms3-daf",
+  "source": "Town Hall Arts Center",
   "featured": false
  },
  {
@@ -10081,6 +11305,32 @@
   "featured": false
  },
  {
+  "id": "evt-1550",
+  "title": "Line Dance | February Series",
+  "start": "2027-02-02T19:20:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$60 – $70",
+  "url": "https://hudsongardens.org/event/line-dance-february-series/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
+ },
+ {
+  "id": "evt-1551",
+  "title": "Partner Dance – Valentine’s Rumba | February Series",
+  "start": "2027-02-02T19:20:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$60 – $70",
+  "url": "https://hudsongardens.org/event/partner-dance-valentines-rumba-february-series/",
+  "source": "Hudson Gardens",
+  "featured": false,
+  "class": true
+ },
+ {
   "id": "evt-1069",
   "title": "Colorado Buffaloes vs. Texas Tech (men's basketball)",
   "start": "2027-02-02T21:00:00-07:00",
@@ -10090,6 +11340,18 @@
   "price": null,
   "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/38",
   "source": "CU Events Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1552",
+  "title": "Lions, Coyotes & Bears, Oh My!",
+  "start": "2027-02-03T08:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$15 – $20",
+  "url": "https://hudsongardens.org/event/lions-coyotes-bears-oh-my/",
+  "source": "Hudson Gardens",
   "featured": false
  },
  {
@@ -10169,6 +11431,18 @@
   "featured": false
  },
  {
+  "id": "evt-1314",
+  "title": "Parker Arts Lecture: The Devil I Knew – Unmasking a Serial Killer",
+  "start": "2027-02-03T18:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/parker-arts-lecture-the-devil-i-knew-unmasking-a-serial-killer/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
   "id": "evt-626",
   "title": "Nat & Alex Wolff",
   "start": "2027-02-03T19:00:00-07:00",
@@ -10241,17 +11515,17 @@
   "featured": false
  },
  {
-  "id": "evt-1013",
-  "title": "August Wilson's Two Trains Running (runs through 2027-02-21)",
-  "start": "2027-02-04T00:00:00-07:00",
-  "venue": "Aurora Fox Arts Center",
-  "neighborhood": "Aurora",
-  "category": "Outdoors",
-  "price": null,
-  "url": "https://www.aurorafoxartscenter.org/",
-  "source": "Aurora Fox Arts Center",
+  "id": "evt-1553",
+  "title": "Parent-Tot Art at Hudson Gardens | February Series",
+  "start": "2027-02-04T10:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$60 – $64",
+  "url": "https://hudsongardens.org/event/parent-tot-art-at-hudson-gardens-february-series/",
+  "source": "Hudson Gardens",
   "featured": false,
-  "allDay": true
+  "class": true
  },
  {
   "id": "evt-1202",
@@ -10302,6 +11576,18 @@
   "featured": false
  },
  {
+  "id": "evt-1434",
+  "title": "CCU School of Music and Theatre presents Anastasia",
+  "start": "2027-02-04T19:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$29",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1087",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
   "id": "evt-530",
   "title": "MANIA: The ABBA Tribute",
   "start": "2027-02-04T19:30:00-07:00",
@@ -10311,6 +11597,54 @@
   "price": null,
   "url": "https://www.ticketmaster.com/mania-the-abba-tribute-denver-colorado-02-04-2027/event/1E00654C651B15B1",
   "source": "Paramount Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1361",
+  "title": "Pickleball",
+  "start": "2027-02-04T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1388",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-04T19:30:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1509",
+  "title": "Once Upon A One More Time",
+  "start": "2027-02-04T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1568",
+  "title": "CU Boulder Symphony Orchestra: Spring 2027 Concert",
+  "start": "2027-02-04T19:30:00-07:00",
+  "venue": "Macky Auditorium (CU Boulder)",
+  "neighborhood": "Boulder",
+  "category": "Music",
+  "price": null,
+  "url": "https://cupresents.org/show-details/cu-boulder-symphony-orchestra-spring-2027-concert",
+  "source": "Macky Auditorium (CU Boulder)",
   "featured": false
  },
  {
@@ -10412,6 +11746,20 @@
   "source": "Colorado Convention Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1589",
+  "title": "Northglenn Youth Theatre: Romeo and Juliet (showtimes 2 PM & 6:30 PM)",
+  "start": "2027-02-05T00:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false,
+  "allDay": true,
+  "kids": true
  },
  {
   "id": "evt-1113",
@@ -10523,6 +11871,18 @@
   "featured": false
  },
  {
+  "id": "evt-1435",
+  "title": "CCU School of Music and Theatre presents Anastasia",
+  "start": "2027-02-05T19:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$29",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1087",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
   "id": "evt-144",
   "title": "Colorado Ballet: Romeo and Juliet",
   "start": "2027-02-05T19:30:00-07:00",
@@ -10544,6 +11904,54 @@
   "price": null,
   "url": "https://www.bouldertheater.com/events/detail/charlie-starr-2027-bt",
   "source": "Boulder Theater",
+  "featured": false
+ },
+ {
+  "id": "evt-1362",
+  "title": "Pickleball",
+  "start": "2027-02-05T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1389",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-05T19:30:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1410",
+  "title": "Ordinary Days",
+  "start": "2027-02-05T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1510",
+  "title": "Once Upon A One More Time",
+  "start": "2027-02-05T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
   "featured": false
  },
  {
@@ -10615,6 +12023,18 @@
   "featured": false
  },
  {
+  "id": "evt-1344",
+  "title": "MAXIM GALKIN: CELEBRATING 50",
+  "start": "2027-02-05T20:00:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22520-maxim-galkin-celebrating-50",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
   "id": "evt-363",
   "title": "Tobiahs",
   "start": "2027-02-05T20:30:00-07:00",
@@ -10666,6 +12086,20 @@
   "allDay": true
  },
  {
+  "id": "evt-1590",
+  "title": "Northglenn Youth Theatre: Romeo and Juliet (showtimes 2 PM & 6:30 PM)",
+  "start": "2027-02-06T00:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false,
+  "allDay": true,
+  "kids": true
+ },
+ {
   "id": "evt-1114",
   "title": "STILLness: Meditation in the Galleries",
   "start": "2027-02-06T09:00:00-07:00",
@@ -10676,6 +12110,70 @@
   "url": "https://clyffordstillmuseum.org/events/",
   "source": "Clyfford Still Museum",
   "featured": false
+ },
+ {
+  "id": "evt-1554",
+  "title": "Lunar New Year Celebration",
+  "start": "2027-02-06T09:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$165 – $170",
+  "url": "https://hudsongardens.org/event/lunar-new-year-celebration/",
+  "source": "Hudson Gardens",
+  "featured": false
+ },
+ {
+  "id": "evt-1315",
+  "title": "Family Discovery Series: MAD LIBrarians",
+  "start": "2027-02-06T10:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/family-discovery-series-mad-librarians/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false,
+  "kids": true
+ },
+ {
+  "id": "evt-1511",
+  "title": "Spring Education: Improv for Everyday Life",
+  "start": "2027-02-06T10:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/api/v3/instances",
+  "source": "Town Hall Arts Center",
+  "featured": false,
+  "class": true
+ },
+ {
+  "id": "evt-1512",
+  "title": "Winter Education: Improv for Everyday Life",
+  "start": "2027-02-06T10:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-winter-improv",
+  "source": "Town Hall Arts Center",
+  "featured": false,
+  "class": true
+ },
+ {
+  "id": "evt-1513",
+  "title": "Winter Education: Introduction to Acting",
+  "start": "2027-02-06T10:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-winter-intro-act",
+  "source": "Town Hall Arts Center",
+  "featured": false,
+  "class": true
  },
  {
   "id": "evt-145",
@@ -10711,6 +12209,30 @@
   "price": null,
   "url": "https://clyffordstillmuseum.org/events/",
   "source": "Clyfford Still Museum",
+  "featured": false
+ },
+ {
+  "id": "evt-1436",
+  "title": "CCU School of Music and Theatre presents Anastasia",
+  "start": "2027-02-06T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$29",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1087",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1514",
+  "title": "Once Upon A One More Time",
+  "start": "2027-02-06T14:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
   "featured": false
  },
  {
@@ -10871,6 +12393,18 @@
   "featured": false
  },
  {
+  "id": "evt-1437",
+  "title": "CCU School of Music and Theatre presents Anastasia",
+  "start": "2027-02-06T19:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$29",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1087",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
   "id": "evt-146",
   "title": "Colorado Ballet: Romeo and Juliet",
   "start": "2027-02-06T19:30:00-07:00",
@@ -10883,18 +12417,6 @@
   "featured": false
  },
  {
-  "id": "evt-163",
-  "title": "El Javi",
-  "start": "2027-02-06T19:30:00-07:00",
-  "venue": "Arvada Center",
-  "neighborhood": "Arvada",
-  "category": "Music",
-  "price": null,
-  "url": "https://arvadacenter.org/events/el-javi",
-  "source": "Arvada Center",
-  "featured": false
- },
- {
   "id": "evt-470",
   "title": "The Hip Abduction w/ Ripe, KBong & Johnny Cosmic",
   "start": "2027-02-06T19:30:00-07:00",
@@ -10904,6 +12426,66 @@
   "price": null,
   "url": "https://www.axs.com/events/1433023/the-hip-abduction-tickets",
   "source": "Mission Ballroom",
+  "featured": false
+ },
+ {
+  "id": "evt-1363",
+  "title": "Pickleball",
+  "start": "2027-02-06T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1390",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-06T19:30:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1411",
+  "title": "Ordinary Days",
+  "start": "2027-02-06T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1463",
+  "title": "El Javi",
+  "start": "2027-02-06T19:30:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$30",
+  "url": "https://arvadacenter.org/events/el-javi",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1515",
+  "title": "Once Upon A One More Time",
+  "start": "2027-02-06T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
   "featured": false
  },
  {
@@ -11023,6 +12605,20 @@
   "featured": false
  },
  {
+  "id": "evt-1591",
+  "title": "Northglenn Youth Theatre: Romeo and Juliet (showtimes 2 PM & 6:30 PM)",
+  "start": "2027-02-07T00:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false,
+  "allDay": true,
+  "kids": true
+ },
+ {
   "id": "evt-229",
   "title": "Free Day at Denver Museum of Nature & Science (SCFD)",
   "start": "2027-02-07T09:00:00-07:00",
@@ -11073,6 +12669,78 @@
   "featured": false
  },
  {
+  "id": "evt-1345",
+  "title": "123 Andrés",
+  "start": "2027-02-07T14:00:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18825-123-andres",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1364",
+  "title": "Pickleball",
+  "start": "2027-02-07T14:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1391",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-07T14:00:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1438",
+  "title": "CCU School of Music and Theatre presents Anastasia",
+  "start": "2027-02-07T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$29",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1087",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1516",
+  "title": "Once Upon A One More Time",
+  "start": "2027-02-07T14:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1412",
+  "title": "Ordinary Days",
+  "start": "2027-02-07T14:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
   "id": "evt-859",
   "title": "Burlesque Roulette",
   "start": "2027-02-07T18:00:00-07:00",
@@ -11097,6 +12765,18 @@
   "featured": false
  },
  {
+  "id": "evt-1564",
+  "title": "Mountains of the Moon: A Film Screening with Live Score",
+  "start": "2027-02-07T19:00:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Arts",
+  "price": "$53.50 – $65.25",
+  "url": "https://www.chautauqua.com/event/mountains-of-the-moon/",
+  "source": "Chautauqua Auditorium",
+  "featured": false
+ },
+ {
   "id": "evt-769",
   "title": "MERKULES with Toussaint, White Moms, Freedom Movement - MERICA TOUR",
   "start": "2027-02-07T20:00:00-07:00",
@@ -11109,14 +12789,14 @@
   "featured": false
  },
  {
-  "id": "evt-1034",
-  "title": "Front Range Youth Symphony Winter Concerts",
+  "id": "evt-1464",
+  "title": "FRYS Winter Concert",
   "start": "2027-02-08T00:00:00-07:00",
   "venue": "Arvada Center",
   "neighborhood": "Arvada",
-  "category": "Arts",
-  "price": null,
-  "url": "https://arvadacenter.org/",
+  "category": "Music",
+  "price": "Free",
+  "url": "https://arvadacenter.org/events/frys-winter-concert",
   "source": "Arvada Center",
   "featured": false,
   "allDay": true
@@ -11207,6 +12887,18 @@
   "featured": false
  },
  {
+  "id": "evt-1392",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-09T19:00:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-532",
   "title": "Bianca Del Rio: It Gets Bitter - World Comedy Tour",
   "start": "2027-02-09T20:00:00-07:00",
@@ -11218,19 +12910,6 @@
   "source": "Paramount Theatre",
   "featured": false,
   "comedy": true
- },
- {
-  "id": "evt-1014",
-  "title": "Littleton Arts Fundraiser Performance - Once Upon A One More Time",
-  "start": "2027-02-10T00:00:00-07:00",
-  "venue": "Town Hall Arts Center",
-  "neighborhood": "Littleton",
-  "category": "Arts",
-  "price": null,
-  "url": "https://townhallartscenter.org/",
-  "source": "Town Hall Arts Center",
-  "featured": false,
-  "allDay": true
  },
  {
   "id": "evt-261",
@@ -11298,15 +12977,15 @@
   "featured": false
  },
  {
-  "id": "evt-164",
-  "title": "Doubt: A Parable",
-  "start": "2027-02-10T19:00:00-07:00",
-  "venue": "Arvada Center",
-  "neighborhood": "Arvada",
+  "id": "evt-1316",
+  "title": "Dr. Seuss's The Cat in the Hat – Live on Stage!",
+  "start": "2027-02-10T18:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
   "category": "Arts",
   "price": null,
-  "url": "https://arvadacenter.org/events/doubt-a-parable",
-  "source": "Arvada Center",
+  "url": "https://parkerarts.org/event/the-cat-in-the-hat-live-on-stage/",
+  "source": "Parker Arts (PACE Center)",
   "featured": false
  },
  {
@@ -11322,6 +13001,18 @@
   "featured": false
  },
  {
+  "id": "evt-1465",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-10T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$37",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-738",
   "title": "A Night with Robert Earl Keen - An Evening of Music and Storytelling",
   "start": "2027-02-10T19:30:00-07:00",
@@ -11331,6 +13022,18 @@
   "price": null,
   "url": "https://www.bouldertheater.com/events/detail/robert-earl-keen-2027-bt",
   "source": "Boulder Theater",
+  "featured": false
+ },
+ {
+  "id": "evt-1517",
+  "title": "Western Welcome Week and Littleton Arts Fundraiser Performance- Once Upon A One More Time",
+  "start": "2027-02-10T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=26-www-ouaomt",
+  "source": "Town Hall Arts Center",
   "featured": false
  },
  {
@@ -11384,6 +13087,18 @@
   "drag": true
  },
  {
+  "id": "evt-1555",
+  "title": "Heart & Thorn: A Galantine’s Herbal Gathering",
+  "start": "2027-02-11T18:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$55 – $60",
+  "url": "https://hudsongardens.org/event/heart-thorn-a-galantines-herbal-gathering/",
+  "source": "Hudson Gardens",
+  "featured": false
+ },
+ {
   "id": "evt-111",
   "title": "Denver Nuggets vs. Chicago Bulls",
   "start": "2027-02-11T19:00:00-07:00",
@@ -11419,6 +13134,42 @@
   "source": "Meow Wolf Convergence Station",
   "featured": false,
   "kids": true
+ },
+ {
+  "id": "evt-1466",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-11T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$37",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1365",
+  "title": "Pickleball",
+  "start": "2027-02-11T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1518",
+  "title": "Once Upon A One More Time",
+  "start": "2027-02-11T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
  },
  {
   "id": "evt-185",
@@ -11498,26 +13249,27 @@
   "drag": true
  },
  {
-  "id": "evt-1035",
-  "title": "Doubt: A Parable (opening night)",
+  "id": "evt-1467",
+  "title": "Pete the Cat - Sensory Friendly",
   "start": "2027-02-12T00:00:00-07:00",
-  "venue": "Arvada Center - Black Box Theatre",
+  "venue": "Arvada Center",
   "neighborhood": "Arvada",
   "category": "Arts",
-  "price": null,
-  "url": "https://arvadacenter.org/",
-  "source": "Arvada Center - Black Box Theatre",
+  "price": "Free",
+  "url": "https://arvadacenter.org/events/pete-the-cat-sensory-friendly",
+  "source": "Arvada Center",
   "featured": false,
-  "allDay": true
+  "allDay": true,
+  "kids": true
  },
  {
-  "id": "evt-165",
+  "id": "evt-1468",
   "title": "Pete the Cat",
   "start": "2027-02-12T13:00:00-07:00",
   "venue": "Arvada Center",
   "neighborhood": "Arvada",
-  "category": "Family",
-  "price": null,
+  "category": "Arts",
+  "price": "$20",
   "url": "https://arvadacenter.org/events/pete-the-cat",
   "source": "Arvada Center",
   "featured": false,
@@ -11585,6 +13337,30 @@
   "featured": false
  },
  {
+  "id": "evt-1317",
+  "title": "Member Concert: Day-O: A Night of Caribbean and American Music with the CJRO",
+  "start": "2027-02-12T19:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Music",
+  "price": null,
+  "url": "https://parkerarts.org/event/member-concert-day-o-a-night-of-caribbean-and-american-music/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1469",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-12T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$58",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-213",
   "title": "Colorado Symphony: Tchaikovsky 5 & Saint-Saëns Violin 3",
   "start": "2027-02-12T19:30:00-07:00",
@@ -11606,6 +13382,78 @@
   "price": null,
   "url": "https://www.bugtheatre.org/",
   "source": "Bug Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1346",
+  "title": "Kodo One Earth Tour 2027: Luminance",
+  "start": "2027-02-12T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18824-kodo-one-earth-tour-2027-luminance",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1366",
+  "title": "Pickleball",
+  "start": "2027-02-12T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1393",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-12T19:30:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1413",
+  "title": "Ordinary Days",
+  "start": "2027-02-12T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1519",
+  "title": "Once Upon A One More Time",
+  "start": "2027-02-12T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1592",
+  "title": "The Comedy Studio: Headliner Nora Lynch",
+  "start": "2027-02-12T19:30:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": "from $20.00",
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
   "featured": false
  },
  {
@@ -11772,6 +13620,18 @@
   }
  },
  {
+  "id": "evt-1556",
+  "title": "Sound Bath",
+  "start": "2027-02-13T10:00:00-07:00",
+  "venue": "Hudson Gardens",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": "$25 – $30",
+  "url": "https://hudsongardens.org/event/sound-bath-6/",
+  "source": "Hudson Gardens",
+  "featured": false
+ },
+ {
   "id": "evt-1120",
   "title": "Maker Mornings: Love Notes",
   "start": "2027-02-13T10:30:00-07:00",
@@ -11782,6 +13642,19 @@
   "url": "https://clyffordstillmuseum.org/events/",
   "source": "Clyfford Still Museum",
   "featured": false
+ },
+ {
+  "id": "evt-1470",
+  "title": "Pete the Cat",
+  "start": "2027-02-13T11:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20",
+  "url": "https://arvadacenter.org/events/pete-the-cat",
+  "source": "Arvada Center",
+  "featured": false,
+  "kids": true
  },
  {
   "id": "evt-333",
@@ -11821,6 +13694,57 @@
   "featured": false
  },
  {
+  "id": "evt-1367",
+  "title": "The Snow Queen",
+  "start": "2027-02-13T13:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/snow-queen/",
+  "source": "Miners Alley Playhouse",
+  "featured": false,
+  "kids": true
+ },
+ {
+  "id": "evt-1439",
+  "title": "LCC Presents Missoula Children's Theatre: The Tortoise and the Hare",
+  "start": "2027-02-13T13:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$17",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1103",
+  "source": "Lakewood Cultural Center",
+  "featured": false,
+  "kids": true
+ },
+ {
+  "id": "evt-1471",
+  "title": "Pete the Cat",
+  "start": "2027-02-13T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20",
+  "url": "https://arvadacenter.org/events/pete-the-cat",
+  "source": "Arvada Center",
+  "featured": false,
+  "kids": true
+ },
+ {
+  "id": "evt-1472",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-13T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$58",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-1079",
   "title": "Denver Pioneers vs. San Francisco (women's basketball)",
   "start": "2027-02-13T14:00:00-07:00",
@@ -11831,6 +13755,31 @@
   "url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/2172",
   "source": "Hamilton Gymnasium",
   "featured": false
+ },
+ {
+  "id": "evt-1394",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-13T14:00:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1440",
+  "title": "LCC Presents Missoula Children's Theatre: The Tortoise and the Hare",
+  "start": "2027-02-13T15:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$17",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1103",
+  "source": "Lakewood Cultural Center",
+  "featured": false,
+  "kids": true
  },
  {
   "id": "evt-862",
@@ -11905,6 +13854,30 @@
   "featured": false
  },
  {
+  "id": "evt-1473",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-13T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$58",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1593",
+  "title": "512: The Selena Experience",
+  "start": "2027-02-13T19:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false
+ },
+ {
   "id": "evt-214",
   "title": "Colorado Symphony: Tchaikovsky 5 & Saint-Saëns Violin 3",
   "start": "2027-02-13T19:30:00-07:00",
@@ -11914,6 +13887,66 @@
   "price": null,
   "url": "https://tickets.coloradosymphony.org/7782",
   "source": "Colorado Symphony",
+  "featured": false
+ },
+ {
+  "id": "evt-1347",
+  "title": "Kodo One Earth Tour 2027: Luminance",
+  "start": "2027-02-13T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18823-kodo-one-earth-tour-2027-luminance-copy",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1368",
+  "title": "Pickleball",
+  "start": "2027-02-13T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1414",
+  "title": "Ordinary Days",
+  "start": "2027-02-13T19:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1520",
+  "title": "Once Upon A One More Time",
+  "start": "2027-02-13T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1569",
+  "title": "Artist Series: J.S. Bach's The Art of Fugue by Circa",
+  "start": "2027-02-13T19:30:00-07:00",
+  "venue": "Macky Auditorium (CU Boulder)",
+  "neighborhood": "Boulder",
+  "category": "Arts",
+  "price": "$33-$116",
+  "url": "https://cupresents.org/show-details/js-bachs-the-art-of-fugue",
+  "source": "Macky Auditorium (CU Boulder)",
   "featured": false
  },
  {
@@ -12103,6 +14136,66 @@
   "featured": false
  },
  {
+  "id": "evt-1474",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-14T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$58",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1369",
+  "title": "Pickleball",
+  "start": "2027-02-14T14:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1395",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-14T14:00:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1441",
+  "title": "Parasol Arts and Atlas Tango Project present Tango Love Stories",
+  "start": "2027-02-14T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$46",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1101",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1415",
+  "title": "Ordinary Days",
+  "start": "2027-02-14T14:30:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://app.arts-people.com/index.php?show=370376",
+  "source": "Vintage Theatre",
+  "featured": false
+ },
+ {
   "id": "evt-1246",
   "title": "EXHIBITORLIVE 2027",
   "start": "2027-02-15T00:00:00-07:00",
@@ -12203,6 +14296,18 @@
   "featured": false
  },
  {
+  "id": "evt-1475",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-17T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$51",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-112",
   "title": "Denver Nuggets vs. Utah Jazz",
   "start": "2027-02-17T19:00:00-07:00",
@@ -12251,6 +14356,30 @@
   "featured": false
  },
  {
+  "id": "evt-1476",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-17T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$51",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1348",
+  "title": "Matthew Whitaker",
+  "start": "2027-02-17T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18822-matthew-whitaker",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
   "id": "evt-235",
   "title": "SCFD Free Day at Wings Over the Rockies (free ticket required)",
   "start": "2027-02-18T10:00:00-07:00",
@@ -12263,6 +14392,18 @@
   "featured": false,
   "end": "2027-02-18T17:00:00-07:00",
   "freeDay": true
+ },
+ {
+  "id": "evt-1396",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-18T14:00:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
  },
  {
   "id": "evt-1204",
@@ -12314,6 +14455,18 @@
   "featured": false
  },
  {
+  "id": "evt-1477",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-18T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$51",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-535",
   "title": "Anthony Jeselnik: Wrath of Man",
   "start": "2027-02-18T19:30:00-07:00",
@@ -12323,6 +14476,18 @@
   "price": null,
   "url": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-denver-colorado-02-18-2027/event/1E00654EBC6B8BE3",
   "source": "Paramount Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1370",
+  "title": "Pickleball",
+  "start": "2027-02-18T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
   "featured": false
  },
  {
@@ -12398,19 +14563,6 @@
   "featured": false
  },
  {
-  "id": "evt-1015",
-  "title": "On The Far End (runs through 2027-02-20)",
-  "start": "2027-02-19T00:00:00-07:00",
-  "venue": "Town Hall Arts Center",
-  "neighborhood": "Littleton",
-  "category": "Outdoors",
-  "price": null,
-  "url": "https://townhallartscenter.org/",
-  "source": "Town Hall Arts Center",
-  "featured": false,
-  "allDay": true
- },
- {
   "id": "evt-1247",
   "title": "CO Middle School All State Choir 2027",
   "start": "2027-02-19T00:00:00-07:00",
@@ -12422,6 +14574,32 @@
   "source": "Colorado Convention Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1575",
+  "title": "One Book One Broomfield Junior: Tae Keller and \"When You Trap a Tiger\"",
+  "start": "2027-02-19T10:00:00-07:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Arts",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/copy-one-book-one-broomfield-junior-59471",
+  "source": "Broomfield Auditorium",
+  "featured": false,
+  "kids": true
+ },
+ {
+  "id": "evt-1576",
+  "title": "One Book One Broomfield Junior: Tae Keller and \"When You Trap a Tiger\"",
+  "start": "2027-02-19T11:30:00-07:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Arts",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/copy-one-book-one-broomfield-junior-59472",
+  "source": "Broomfield Auditorium",
+  "featured": false,
+  "kids": true
  },
  {
   "id": "evt-263",
@@ -12489,6 +14667,18 @@
   "featured": false
  },
  {
+  "id": "evt-1478",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-19T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$58",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-443",
   "title": "Cloud Nothings",
   "start": "2027-02-19T19:30:00-07:00",
@@ -12510,6 +14700,66 @@
   "price": null,
   "url": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-denver-colorado-02-19-2027/event/1E00654EBC918C27",
   "source": "Paramount Theatre",
+  "featured": false
+ },
+ {
+  "id": "evt-1318",
+  "title": "Parker Symphony Orchestra: Sweet Suites",
+  "start": "2027-02-19T19:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Music",
+  "price": null,
+  "url": "https://parkerarts.org/event/parker-symphony-orchestra-sweet-suites/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1371",
+  "title": "Pickleball",
+  "start": "2027-02-19T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1397",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-19T19:30:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1442",
+  "title": "LCC Presents Giordano Dance Chicago",
+  "start": "2027-02-19T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$36-$56",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1053",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1521",
+  "title": "Limited Engagement- On The Far End",
+  "start": "2027-02-19T19:30:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-l-on-the-far-end",
+  "source": "Town Hall Arts Center",
   "featured": false
  },
  {
@@ -12602,6 +14852,44 @@
   "allDay": true
  },
  {
+  "id": "evt-1417",
+  "title": "Come From Away (runs through 2027-03-21)",
+  "start": "2027-02-20T00:00:00-07:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.vintagetheatre.org/2026-27season",
+  "source": "Vintage Theatre",
+  "featured": false,
+  "allDay": true
+ },
+ {
+  "id": "evt-1319",
+  "title": "Lunar New Year",
+  "start": "2027-02-20T10:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/lunar-new-year/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1479",
+  "title": "Pete the Cat",
+  "start": "2027-02-20T11:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20",
+  "url": "https://arvadacenter.org/events/pete-the-cat",
+  "source": "Arvada Center",
+  "featured": false,
+  "kids": true
+ },
+ {
   "id": "evt-264",
   "title": "LEAP Into Science: Crystal Structures (Jeffco Library)",
   "start": "2027-02-20T13:00:00-07:00",
@@ -12626,6 +14914,80 @@
   "price": null,
   "url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/38",
   "source": "CU Events Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1372",
+  "title": "The Snow Queen",
+  "start": "2027-02-20T13:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/snow-queen/",
+  "source": "Miners Alley Playhouse",
+  "featured": false,
+  "kids": true
+ },
+ {
+  "id": "evt-1480",
+  "title": "Pete the Cat",
+  "start": "2027-02-20T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20",
+  "url": "https://arvadacenter.org/events/pete-the-cat",
+  "source": "Arvada Center",
+  "featured": false,
+  "kids": true
+ },
+ {
+  "id": "evt-1481",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-20T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$58",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1398",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-20T14:00:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1522",
+  "title": "Limited Engagement- On The Far End",
+  "start": "2027-02-20T14:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-l-on-the-far-end",
+  "source": "Town Hall Arts Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1565",
+  "title": "February Full Moon Hike: The Snow Moon",
+  "start": "2027-02-20T17:30:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Outdoors",
+  "price": "$5",
+  "url": "https://www.chautauqua.com/event/february-full-moon-hike-the-snow-moon/",
+  "source": "Chautauqua Auditorium",
   "featured": false
  },
  {
@@ -12677,6 +15039,18 @@
   "featured": false
  },
  {
+  "id": "evt-1482",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-20T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$58",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-216",
   "title": "Colorado Symphony: Rick Steves' Europe: A Symphonic Journey",
   "start": "2027-02-20T19:30:00-07:00",
@@ -12686,6 +15060,42 @@
   "price": null,
   "url": "https://tickets.coloradosymphony.org/7902",
   "source": "Colorado Symphony",
+  "featured": false
+ },
+ {
+  "id": "evt-1320",
+  "title": "Julian McCullough",
+  "start": "2027-02-20T19:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/julian-mccullough/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1373",
+  "title": "Pickleball",
+  "start": "2027-02-20T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1577",
+  "title": "Broomfield Symphony Orchestra - Music From England",
+  "start": "2027-02-20T19:30:00-07:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Music",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/broomfield-symphony-orchestra-music-england-67019",
+  "source": "Broomfield Auditorium",
   "featured": false
  },
  {
@@ -12817,6 +15227,42 @@
   "allDay": true
  },
  {
+  "id": "evt-1483",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-21T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$58",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1374",
+  "title": "Pickleball",
+  "start": "2027-02-21T14:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1399",
+  "title": "August Wilson's Two Trains Running",
+  "start": "2027-02-21T14:00:00-07:00",
+  "venue": "Aurora Fox Arts Center",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": "$15 - 47",
+  "url": "https://aurorafoxartscenter1.thundertix.com/events/272724/performances",
+  "source": "Aurora Fox Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-573",
   "title": "James Marriott World Tour",
   "start": "2027-02-21T18:30:00-07:00",
@@ -12826,6 +15272,18 @@
   "price": null,
   "url": "https://www.ticketmaster.com/james-marriott-world-tour-denver-colorado-02-21-2027/event/1E0065328F9860E3",
   "source": "Summit",
+  "featured": false
+ },
+ {
+  "id": "evt-1321",
+  "title": "Cirque Kalabanté: WOW (World of Words)",
+  "start": "2027-02-21T18:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/cirque-kalabante-wow-world-of-words/",
+  "source": "Parker Arts (PACE Center)",
   "featured": false
  },
  {
@@ -12923,6 +15381,18 @@
   "featured": false
  },
  {
+  "id": "evt-1443",
+  "title": "Colorado Film and Video Association presents CFVA State of the State",
+  "start": "2027-02-23T18:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$12",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1099",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
   "id": "evt-574",
   "title": "Caskets",
   "start": "2027-02-23T18:30:00-07:00",
@@ -12972,6 +15442,18 @@
   "allDay": true
  },
  {
+  "id": "evt-1484",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-24T13:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$51",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-864",
   "title": "Max Davidson",
   "start": "2027-02-24T18:30:00-07:00",
@@ -12996,6 +15478,18 @@
   "featured": false
  },
  {
+  "id": "evt-1485",
+  "title": "Doubt: A Parable",
+  "start": "2027-02-24T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$51",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-373",
   "title": "Kami Kehoe",
   "start": "2027-02-24T20:00:00-07:00",
@@ -13006,6 +15500,19 @@
   "url": "https://www.axs.com/events/1736770/kami-kehoe-tickets",
   "source": "Bluebird Theater",
   "featured": false
+ },
+ {
+  "id": "evt-1486",
+  "title": "Doubt: A Parable (remaining performances; runs through 2027-03-11)",
+  "start": "2027-02-25T00:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$51",
+  "url": "https://arvadacenter.org/events/doubt-a-parable",
+  "source": "Arvada Center",
+  "featured": false,
+  "allDay": true
  },
  {
   "id": "evt-158",
@@ -13078,6 +15585,30 @@
   "price": null,
   "url": "https://cervantesmasterpiece.com/event/for-the-good-times-a-tribute-to-elvis-ft-robby-peoples-neal-evans-matt-flaherty-eric-luba-more-w-special-guest-bloodkin/cervantes-other-side/denver-colorado/",
   "source": "Cervantes' Other Side",
+  "featured": false
+ },
+ {
+  "id": "evt-1444",
+  "title": "Colorado Jazz Repertory Orchestra presents A Celebration of Quincy Jones with the CJRO Big Band",
+  "start": "2027-02-25T19:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Music",
+  "price": "$31-$33",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1063",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1375",
+  "title": "Pickleball",
+  "start": "2027-02-25T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
   "featured": false
  },
  {
@@ -13204,6 +15735,18 @@
   "featured": false
  },
  {
+  "id": "evt-1594",
+  "title": "Cleo Parker Robinson Dance: One Dream",
+  "start": "2027-02-26T19:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false
+ },
+ {
   "id": "evt-217",
   "title": "Colorado Symphony: Prokofiev 5 & Barber with Leonard Slatkin",
   "start": "2027-02-26T19:30:00-07:00",
@@ -13213,6 +15756,18 @@
   "price": null,
   "url": "https://tickets.coloradosymphony.org/7783",
   "source": "Colorado Symphony",
+  "featured": false
+ },
+ {
+  "id": "evt-1376",
+  "title": "Pickleball",
+  "start": "2027-02-26T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
   "featured": false
  },
  {
@@ -13350,6 +15905,19 @@
   "featured": false
  },
  {
+  "id": "evt-1377",
+  "title": "The Snow Queen",
+  "start": "2027-02-27T13:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/snow-queen/",
+  "source": "Miners Alley Playhouse",
+  "featured": false,
+  "kids": true
+ },
+ {
   "id": "evt-129",
   "title": "Colorado Rapids vs. LA Galaxy",
   "start": "2027-02-27T14:00:00-07:00",
@@ -13413,18 +15981,6 @@
   "featured": false
  },
  {
-  "id": "evt-166",
-  "title": "Reveries de Jazz",
-  "start": "2027-02-27T19:00:00-07:00",
-  "venue": "Arvada Center",
-  "neighborhood": "Arvada",
-  "category": "Music",
-  "price": null,
-  "url": "https://arvadacenter.org/events/reveries-de-jazz",
-  "source": "Arvada Center",
-  "featured": false
- },
- {
   "id": "evt-512",
   "title": "Pigeons Playing Ping Pong w/ 65 North Pickers",
   "start": "2027-02-27T19:00:00-07:00",
@@ -13469,6 +16025,18 @@
   "featured": false
  },
  {
+  "id": "evt-1487",
+  "title": "Reveries de Jazz",
+  "start": "2027-02-27T19:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Music",
+  "price": "$28-$57",
+  "url": "https://arvadacenter.org/events/reveries-de-jazz",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-218",
   "title": "Colorado Symphony: Prokofiev 5 & Barber with Leonard Slatkin",
   "start": "2027-02-27T19:30:00-07:00",
@@ -13490,6 +16058,54 @@
   "price": null,
   "url": "https://www.axs.com/events/1687727/clay-street-unit-49-winchester-present-tickets",
   "source": "Mission Ballroom",
+  "featured": false
+ },
+ {
+  "id": "evt-1322",
+  "title": "An Evening with Los Lobos",
+  "start": "2027-02-27T19:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/an-evening-with-los-lobos/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1349",
+  "title": "Compagnie Hervé Koubi: Sol Invictus",
+  "start": "2027-02-27T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18821-compagnie-herve-koubi-sol-invictus",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1378",
+  "title": "Pickleball",
+  "start": "2027-02-27T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1578",
+  "title": "Colorado Repertory Singers - Downbeat To Bar Line: Music Through Our Lives",
+  "start": "2027-02-27T19:30:00-07:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Arts",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/colorado-repertory-singers-downbeat-bar-line-music-through-our-lives-66188",
+  "source": "Broomfield Auditorium",
   "featured": false
  },
  {
@@ -13626,6 +16242,54 @@
   "price": null,
   "url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/38",
   "source": "CU Events Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1350",
+  "title": "Compagnie Hervé Koubi: Sol Invictus",
+  "start": "2027-02-28T14:00:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18820-compagnie-herve-koubi-sol-invictus",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1379",
+  "title": "Pickleball",
+  "start": "2027-02-28T14:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1595",
+  "title": "International Guitar Night",
+  "start": "2027-02-28T14:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false
+ },
+ {
+  "id": "evt-1579",
+  "title": "Baroque Chamber Orchestra - Folias & Fandengos",
+  "start": "2027-02-28T15:00:00-07:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Music",
+  "price": "Adult $38; Community Access $15",
+  "url": "https://compass.broomfield.org/event/baroque-chamber-orchestra-folias-fandengos-67004",
+  "source": "Broomfield Auditorium",
   "featured": false
  },
  {
@@ -13787,6 +16451,18 @@
   "featured": false
  },
  {
+  "id": "evt-1380",
+  "title": "Pickleball",
+  "start": "2027-03-03T14:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
   "id": "evt-403",
   "title": "Ashe - Ashlyn Rae Willson",
   "start": "2027-03-03T18:00:00-07:00",
@@ -13808,6 +16484,18 @@
   "price": null,
   "url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/36",
   "source": "Moby Arena",
+  "featured": false
+ },
+ {
+  "id": "evt-1323",
+  "title": "Parker Arts Lecture: Finding Humanity in an AI World",
+  "start": "2027-03-03T18:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/parker-arts-lecture-finding-humanity-in-an-ai-world/",
+  "source": "Parker Arts (PACE Center)",
   "featured": false
  },
  {
@@ -13895,6 +16583,18 @@
   "featured": false
  },
  {
+  "id": "evt-1488",
+  "title": "HOME Walk + Talk Tour",
+  "start": "2027-03-04T18:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Outdoors",
+  "price": "$0",
+  "url": "https://arvadacenter.org/events/home-walk-talk-tour",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
   "id": "evt-020",
   "title": "2027 Fly Fishing Film Tour",
   "start": "2027-03-04T19:00:00-07:00",
@@ -13940,6 +16640,30 @@
   "price": null,
   "url": "https://tickets.coloradosymphony.org/7916",
   "source": "Colorado Symphony",
+  "featured": false
+ },
+ {
+  "id": "evt-1381",
+  "title": "Pickleball",
+  "start": "2027-03-04T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1445",
+  "title": "Lakewood Symphony presents Lives Interrupted",
+  "start": "2027-03-04T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Music",
+  "price": "$23-$37",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1073",
+  "source": "Lakewood Cultural Center",
   "featured": false
  },
  {
@@ -14006,6 +16730,19 @@
   "allDay": true
  },
  {
+  "id": "evt-1325",
+  "title": "Lutheran High School Presents Disney's Frozen (runs through 2027-03-14)",
+  "start": "2027-03-05T00:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/lutheran-high-school-presents-disneys-frozen/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false,
+  "allDay": true
+ },
+ {
   "id": "evt-1122",
   "title": "March Pay-What-You-Wish Day",
   "start": "2027-03-05T10:00:00-07:00",
@@ -14055,6 +16792,54 @@
   "price": null,
   "url": "https://www.bouldertheater.com/events/detail/jessica-kirson-2027-bt",
   "source": "Boulder Theater",
+  "featured": false
+ },
+ {
+  "id": "evt-1324",
+  "title": "Friday Night Jazz: Funky and Soulful 70's with Tatiana LadyMay Mayfield",
+  "start": "2027-03-05T19:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Music",
+  "price": null,
+  "url": "https://parkerarts.org/event/friday-night-jazz-funky-and-soulful-70s/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1351",
+  "title": "Jazz at Lincoln Center Orchestra with Wynton Marsalis",
+  "start": "2027-03-05T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Music",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18819-jazz-at-lincoln-center-orchestra-with-wynton",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1382",
+  "title": "Pickleball",
+  "start": "2027-03-05T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1570",
+  "title": "Eklund Opera: The Marriage of Figaro",
+  "start": "2027-03-05T19:30:00-07:00",
+  "venue": "Macky Auditorium (CU Boulder)",
+  "neighborhood": "Boulder",
+  "category": "Arts",
+  "price": "$19-$62",
+  "url": "https://cupresents.org/show-details/the-marriage-of-figaro-1777878370",
+  "source": "Macky Auditorium (CU Boulder)",
   "featured": false
  },
  {
@@ -14138,6 +16923,19 @@
   "featured": false
  },
  {
+  "id": "evt-1326",
+  "title": "Family Discovery Series: Rhythm – A Multicultural Music Experience",
+  "start": "2027-03-06T10:00:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/family-discovery-series-rhythm-a-multicultural-music-experience/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false,
+  "kids": true
+ },
+ {
   "id": "evt-1097",
   "title": "Colorado State Rams vs. Oregon State (women's basketball)",
   "start": "2027-03-06T13:00:00-07:00",
@@ -14160,6 +16958,19 @@
   "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/38",
   "source": "CU Events Center",
   "featured": false
+ },
+ {
+  "id": "evt-1383",
+  "title": "The Snow Queen",
+  "start": "2027-03-06T13:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/snow-queen/",
+  "source": "Miners Alley Playhouse",
+  "featured": false,
+  "kids": true
  },
  {
   "id": "evt-130",
@@ -14196,6 +17007,18 @@
   "price": null,
   "url": "https://clyffordstillmuseum.org/events/",
   "source": "Clyfford Still Museum",
+  "featured": false
+ },
+ {
+  "id": "evt-1580",
+  "title": "Rocky Mountain Brass Works - Sea Stone and Song: A Celtic Celebration of Brass, Pipes and Drums",
+  "start": "2027-03-06T16:00:00-07:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Arts",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/rocky-mountain-brass-works-sea-stone-and-song-celtic-celebration-brass-pipes-and-drums-66189",
+  "source": "Broomfield Auditorium",
   "featured": false
  },
  {
@@ -14247,6 +17070,18 @@
   "featured": false
  },
  {
+  "id": "evt-1596",
+  "title": "Both Sides Now: The Music and Lives of Joni Mitchell and Leonard Cohen (with Swallow Hill)",
+  "start": "2027-03-06T19:00:00-07:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false
+ },
+ {
   "id": "evt-150",
   "title": "Colorado Ballet: The Wizard of Oz",
   "start": "2027-03-06T19:30:00-07:00",
@@ -14269,6 +17104,66 @@
   "price": null,
   "url": "https://tickets.coloradosymphony.org/7917",
   "source": "Colorado Symphony",
+  "featured": false
+ },
+ {
+  "id": "evt-1327",
+  "title": "The Comedy Zone March",
+  "start": "2027-03-06T19:30:00-07:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/the-comedy-zone-march/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1352",
+  "title": "Jazz at Lincoln Center Orchestra with Wynton Marsalis",
+  "start": "2027-03-06T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Music",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18818-jazz-at-lincoln-center-orchestra-with-wynton",
+  "source": "Newman Center for the Performing Arts (DU)",
+  "featured": false
+ },
+ {
+  "id": "evt-1384",
+  "title": "Pickleball",
+  "start": "2027-03-06T19:30:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1446",
+  "title": "LCC Presents Henschel Quartet with Andreas Klein",
+  "start": "2027-03-06T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$36-$56",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1054",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1566",
+  "title": "Swan Lake Reimagined",
+  "start": "2027-03-06T19:30:00-07:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Arts",
+  "price": "$37 – $72",
+  "url": "https://www.chautauqua.com/event/swan-lake-reimagined/",
+  "source": "Chautauqua Auditorium",
   "featured": false
  },
  {
@@ -14351,6 +17246,30 @@
   "source": "Colorado Ballet",
   "featured": false,
   "kids": true
+ },
+ {
+  "id": "evt-1385",
+  "title": "Pickleball",
+  "start": "2027-03-07T14:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/pickleball/",
+  "source": "Miners Alley Playhouse",
+  "featured": false
+ },
+ {
+  "id": "evt-1571",
+  "title": "Eklund Opera: The Marriage of Figaro",
+  "start": "2027-03-07T14:00:00-07:00",
+  "venue": "Macky Auditorium (CU Boulder)",
+  "neighborhood": "Boulder",
+  "category": "Arts",
+  "price": "$19-$62",
+  "url": "https://cupresents.org/show-details/the-marriage-of-figaro-1777878370",
+  "source": "Macky Auditorium (CU Boulder)",
+  "featured": false
  },
  {
   "id": "evt-152",
@@ -14462,6 +17381,30 @@
   "price": null,
   "url": "https://www.ticketmaster.com/northlane-the-anemoia-tour-denver-colorado-03-09-2027/event/1E00653093264C27",
   "source": "Summit",
+  "featured": false
+ },
+ {
+  "id": "evt-1489",
+  "title": "BAYER | HAVEY: Denver Walk + Talk Tour",
+  "start": "2027-03-09T18:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Outdoors",
+  "price": "$0",
+  "url": "https://arvadacenter.org/events/bayer-havey-denver-walk-talk-tour",
+  "source": "Arvada Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1490",
+  "title": "Welcome: Inside the Home Walk + Talk Tour",
+  "start": "2027-03-09T18:00:00-07:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Outdoors",
+  "price": "$0",
+  "url": "https://arvadacenter.org/events/welcome-inside-the-home-walk-talk-tour",
+  "source": "Arvada Center",
   "featured": false
  },
  {
@@ -14581,20 +17524,6 @@
   "featured": false
  },
  {
-  "id": "evt-1016",
-  "title": "The Addams Family (runs through 2027-04-11)",
-  "start": "2027-03-11T00:00:00-07:00",
-  "venue": "Town Hall Arts Center",
-  "neighborhood": "Littleton",
-  "category": "Outdoors",
-  "price": null,
-  "url": "https://townhallartscenter.org/",
-  "source": "Town Hall Arts Center",
-  "featured": false,
-  "allDay": true,
-  "kids": true
- },
- {
   "id": "evt-1251",
   "title": "Real Deal RV Show 2027",
   "start": "2027-03-11T00:00:00-07:00",
@@ -14606,6 +17535,33 @@
   "source": "Colorado Convention Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1357",
+  "title": "Zyanya: Always & Forever (runs through 2027-03-27)",
+  "start": "2027-03-11T00:00:00-07:00",
+  "venue": "Su Teatro",
+  "neighborhood": "Denver (Santa Fe Arts District)",
+  "category": "Arts",
+  "price": null,
+  "url": "http://suteatro.org/season-2026-2027/",
+  "source": "Su Teatro",
+  "featured": false,
+  "allDay": true
+ },
+ {
+  "id": "evt-1523",
+  "title": "The Addams Family (runs through 2027-03-28)",
+  "start": "2027-03-11T00:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-addams-family",
+  "source": "Town Hall Arts Center",
+  "featured": false,
+  "allDay": true,
+  "kids": true
  },
  {
   "id": "evt-100",
@@ -14641,6 +17597,18 @@
   "price": null,
   "url": "https://www.bouldertheater.com/events/detail/joey-diaz-2027-bt",
   "source": "Boulder Theater",
+  "featured": false
+ },
+ {
+  "id": "evt-1353",
+  "title": "Ballet Folklórico de México de Amalia Hernández",
+  "start": "2027-03-11T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18817-ballet-folklorico-de-mexico-de-amalia-hernandez",
+  "source": "Newman Center for the Performing Arts (DU)",
   "featured": false
  },
  {
@@ -14726,6 +17694,18 @@
   "price": null,
   "url": "https://tickets.coloradosymphony.org/7784",
   "source": "Colorado Symphony",
+  "featured": false
+ },
+ {
+  "id": "evt-1354",
+  "title": "Ballet Folklórico de México de Amalia Hernández",
+  "start": "2027-03-12T19:30:00-07:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/18816-ballet-folklorico-de-mexico-de-amalia-hernandez",
+  "source": "Newman Center for the Performing Arts (DU)",
   "featured": false
  },
  {
@@ -14830,6 +17810,32 @@
   "allDay": true
  },
  {
+  "id": "evt-1524",
+  "title": "Spring Education: Teen Acting- Bringing a Play to Life",
+  "start": "2027-03-13T10:00:00-07:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-spring-teen-act",
+  "source": "Town Hall Arts Center",
+  "featured": false,
+  "class": true
+ },
+ {
+  "id": "evt-1386",
+  "title": "The Snow Queen",
+  "start": "2027-03-13T11:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/snow-queen/",
+  "source": "Miners Alley Playhouse",
+  "featured": false,
+  "kids": true
+ },
+ {
   "id": "evt-1208",
   "title": "Woodbury Film Club",
   "start": "2027-03-13T13:00:00-07:00",
@@ -14840,6 +17846,19 @@
   "url": "https://denverlibrary.libcal.com/event/17953714",
   "source": "Denver Public Library - Woodbury",
   "featured": false
+ },
+ {
+  "id": "evt-1387",
+  "title": "The Snow Queen",
+  "start": "2027-03-13T13:00:00-07:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/snow-queen/",
+  "source": "Miners Alley Playhouse",
+  "featured": false,
+  "kids": true
  },
  {
   "id": "evt-154",
@@ -14853,6 +17872,18 @@
   "source": "Colorado Ballet",
   "featured": false,
   "kids": true
+ },
+ {
+  "id": "evt-1447",
+  "title": "LCC Presents Socks in the Frying Pan",
+  "start": "2027-03-13T14:00:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$36-$61",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1055",
+  "source": "Lakewood Cultural Center",
+  "featured": false
  },
  {
   "id": "evt-101",
@@ -14916,6 +17947,18 @@
   "featured": false
  },
  {
+  "id": "evt-1448",
+  "title": "LCC Presents Socks in the Frying Pan",
+  "start": "2027-03-13T19:30:00-07:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$36-$56",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1055",
+  "source": "Lakewood Cultural Center",
+  "featured": false
+ },
+ {
   "id": "evt-420",
   "title": "Rayland Baxter w/ John-Robert",
   "start": "2027-03-13T20:00:00-07:00",
@@ -14964,19 +18007,6 @@
   "featured": false
  },
  {
-  "id": "evt-1017",
-  "title": "Dixie Krystals Drag Me to Broadway (runs through 2027-04-04)",
-  "start": "2027-03-14T00:00:00-07:00",
-  "venue": "Town Hall Arts Center",
-  "neighborhood": "Littleton",
-  "category": "Outdoors",
-  "price": null,
-  "url": "https://townhallartscenter.org/",
-  "source": "Town Hall Arts Center",
-  "featured": false,
-  "allDay": true
- },
- {
   "id": "evt-225",
   "title": "Colorado Symphony: Beethoven 5 & Emperor Concerto with Kahane",
   "start": "2027-03-14T13:00:00-06:00",
@@ -15000,6 +18030,18 @@
   "source": "Colorado Ballet",
   "featured": false,
   "kids": true
+ },
+ {
+  "id": "evt-1449",
+  "title": "Colorado Jazz Repertory Orchestra presents Jazz, Funk & Soul: The Sound of the '70s",
+  "start": "2027-03-14T15:00:00-06:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Music",
+  "price": "$31-$33",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1064",
+  "source": "Lakewood Cultural Center",
+  "featured": false
  },
  {
   "id": "evt-753",
@@ -15060,6 +18102,18 @@
   "price": null,
   "url": "https://tickets.meowwolf.com/events/denver/",
   "source": "Meow Wolf Convergence Station",
+  "featured": false
+ },
+ {
+  "id": "evt-1525",
+  "title": "Dixie Krystals Drag Me to Broadway",
+  "start": "2027-03-14T19:00:00-06:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-dixie-drag-broad",
+  "source": "Town Hall Arts Center",
   "featured": false
  },
  {
@@ -15170,6 +18224,30 @@
   "price": null,
   "url": "https://www.axs.com/events/1672941/the-plot-in-you-tickets",
   "source": "Mission Ballroom",
+  "featured": false
+ },
+ {
+  "id": "evt-1567",
+  "title": "Aron Ralston – No Way Out: Turning Adversity into Advantage",
+  "start": "2027-03-16T19:00:00-06:00",
+  "venue": "Chautauqua Auditorium",
+  "neighborhood": "Boulder",
+  "category": "Arts",
+  "price": "$35.50 – $37.50",
+  "url": "https://www.chautauqua.com/event/aron-ralston/",
+  "source": "Chautauqua Auditorium",
+  "featured": false
+ },
+ {
+  "id": "evt-1581",
+  "title": "Ledger Art: Panel Discussion",
+  "start": "2027-03-16T19:00:00-06:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Arts",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/ledger-art-panel-discussion-61826",
+  "source": "Broomfield Auditorium",
   "featured": false
  },
  {
@@ -15367,6 +18445,18 @@
   "featured": false
  },
  {
+  "id": "evt-1328",
+  "title": "Grand Kyiv Ballet Presents Swan Lake: Symphony of Lights",
+  "start": "2027-03-18T19:00:00-06:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Music",
+  "price": null,
+  "url": "https://parkerarts.org/event/grand-kyiv-ballet-presents-swan-lake-symphony-of-lights/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
   "id": "evt-388",
   "title": "The Casualties w/ Zipperz",
   "start": "2027-03-18T20:00:00-06:00",
@@ -15426,6 +18516,19 @@
   "price": null,
   "url": "https://denverautoshow.com/",
   "source": "Colorado Convention Center",
+  "featured": false,
+  "allDay": true
+ },
+ {
+  "id": "evt-1450",
+  "title": "LCC Presents and Performance Now Theatre Company presents The Hunchback of Notre Dame (runs through 2027-03-28)",
+  "start": "2027-03-19T00:00:00-06:00",
+  "venue": "Lakewood Cultural Center",
+  "neighborhood": "Lakewood",
+  "category": "Arts",
+  "price": "$34-$66",
+  "url": "https://lakewood.showare.com/eventperformances.asp?evt=1041",
+  "source": "Lakewood Cultural Center",
   "featured": false,
   "allDay": true
  },
@@ -15516,6 +18619,83 @@
   "allDay": true
  },
  {
+  "id": "evt-1418",
+  "title": "Dinner With Friends (runs through 2027-04-18)",
+  "start": "2027-03-20T00:00:00-06:00",
+  "venue": "Vintage Theatre",
+  "neighborhood": "Aurora",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.vintagetheatre.org/2026-27season",
+  "source": "Vintage Theatre",
+  "featured": false,
+  "allDay": true
+ },
+ {
+  "id": "evt-1597",
+  "title": "Phamaly Theatre Company: Godspell (runs through 2027-04-04)",
+  "start": "2027-03-20T00:00:00-06:00",
+  "venue": "Northglenn Arts (Parsons Theatre)",
+  "neighborhood": "Northglenn",
+  "category": "Arts",
+  "price": null,
+  "url": "https://northglennarts.org/upcoming-events/",
+  "source": "Northglenn Arts (Parsons Theatre)",
+  "featured": false,
+  "allDay": true
+ },
+ {
+  "id": "evt-1530",
+  "title": "The Snow Queen",
+  "start": "2027-03-20T11:00:00-06:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/snow-queen/",
+  "source": "Miners Alley Playhouse",
+  "featured": false,
+  "kids": true
+ },
+ {
+  "id": "evt-1531",
+  "title": "The Snow Queen",
+  "start": "2027-03-20T13:00:00-06:00",
+  "venue": "Miners Alley Playhouse",
+  "neighborhood": "Golden",
+  "category": "Arts",
+  "price": null,
+  "url": "https://minersalley.com/shows/snow-queen/",
+  "source": "Miners Alley Playhouse",
+  "featured": false,
+  "kids": true
+ },
+ {
+  "id": "evt-1329",
+  "title": "Parker Chorale: Standards, Swing & All That Jazz",
+  "start": "2027-03-20T14:00:00-06:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Music",
+  "price": null,
+  "url": "https://parkerarts.org/event/parker-chorale-standards-swing-all-that-jazz/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1526",
+  "title": "Spring Education: Improv III",
+  "start": "2027-03-20T14:00:00-06:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-spring-improv-iii",
+  "source": "Town Hall Arts Center",
+  "featured": false,
+  "class": true
+ },
+ {
   "id": "evt-275",
   "title": "Dovetail Plant Stand Class",
   "start": "2027-03-20T16:00:00-06:00",
@@ -15566,18 +18746,6 @@
   "featured": false
  },
  {
-  "id": "evt-167",
-  "title": "Jenny Shawhan",
-  "start": "2027-03-20T19:30:00-06:00",
-  "venue": "Arvada Center",
-  "neighborhood": "Arvada",
-  "category": "Music",
-  "price": null,
-  "url": "https://arvadacenter.org/events/jenny-shawhan",
-  "source": "Arvada Center",
-  "featured": false
- },
- {
   "id": "evt-227",
   "title": "Colorado Symphony: How to Train Your Dragon in Concert",
   "start": "2027-03-20T19:30:00-06:00",
@@ -15587,6 +18755,18 @@
   "price": null,
   "url": "https://tickets.coloradosymphony.org/7866",
   "source": "Colorado Symphony",
+  "featured": false
+ },
+ {
+  "id": "evt-1491",
+  "title": "Jenny Shawhan",
+  "start": "2027-03-20T19:30:00-06:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$30",
+  "url": "https://arvadacenter.org/events/jenny-shawhan",
+  "source": "Arvada Center",
   "featured": false
  },
  {
@@ -15644,6 +18824,18 @@
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogden_Theater_(23444437664).jpg"
   }
+ },
+ {
+  "id": "evt-1330",
+  "title": "Candlelight Celtic",
+  "start": "2027-03-21T14:00:00-06:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/candlelight-celtic/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
  },
  {
   "id": "evt-228",
@@ -15744,6 +18936,18 @@
   "featured": false
  },
  {
+  "id": "evt-1331",
+  "title": "Freckleface Strawberry The Musical",
+  "start": "2027-03-22T18:30:00-06:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/freckleface-strawberry-the-musical/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
   "id": "evt-1009",
   "title": "Riverdance 30 - The New Generation (runs through 2027-03-28)",
   "start": "2027-03-23T00:00:00-06:00",
@@ -15768,6 +18972,18 @@
   "source": "Colorado Convention Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1527",
+  "title": "Discover the World with Viking at Town Hall Arts Center",
+  "start": "2027-03-23T17:30:00-06:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-discover-viking",
+  "source": "Town Hall Arts Center",
+  "featured": false
  },
  {
   "id": "evt-589",
@@ -15818,6 +19034,19 @@
   "featured": false
  },
  {
+  "id": "evt-1492",
+  "title": "Dear Evan Hansen (remaining performances; runs through 2027-03-31)",
+  "start": "2027-03-24T00:00:00-06:00",
+  "venue": "Arvada Center",
+  "neighborhood": "Arvada",
+  "category": "Arts",
+  "price": "$20-$68",
+  "url": "https://arvadacenter.org/events/dear-evan-hansen",
+  "source": "Arvada Center",
+  "featured": false,
+  "allDay": true
+ },
+ {
   "id": "evt-021",
   "title": "Porter Robinson b2b Ninajirachi",
   "start": "2027-03-24T18:00:00-06:00",
@@ -15830,18 +19059,6 @@
   "featured": false
  },
  {
-  "id": "evt-168",
-  "title": "Dear Evan Hansen",
-  "start": "2027-03-24T19:00:00-06:00",
-  "venue": "Arvada Center",
-  "neighborhood": "Arvada",
-  "category": "Arts",
-  "price": null,
-  "url": "https://arvadacenter.org/events/dear-evan-hansen",
-  "source": "Arvada Center",
-  "featured": false
- },
- {
   "id": "evt-823",
   "title": "Alex Cameron + Josh Da Costa",
   "start": "2027-03-24T19:00:00-06:00",
@@ -15851,6 +19068,30 @@
   "price": null,
   "url": "https://hi-dive.com/listing/alex-cameron/",
   "source": "Hi-Dive",
+  "featured": false
+ },
+ {
+  "id": "evt-1332",
+  "title": "Boxing Banjo",
+  "start": "2027-03-24T19:30:00-06:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/boxing-banjo/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
+  "id": "evt-1355",
+  "title": "MODI: THE OUTSTANDING TOUR",
+  "start": "2027-03-24T19:30:00-06:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Arts",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22178-modi-the-outstanding-tour",
+  "source": "Newman Center for the Performing Arts (DU)",
   "featured": false
  },
  {
@@ -15914,6 +19155,18 @@
   "featured": false
  },
  {
+  "id": "evt-1333",
+  "title": "Masters of Illusion",
+  "start": "2027-03-25T19:30:00-06:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/masters-of-illusion/",
+  "source": "Parker Arts (PACE Center)",
+  "featured": false
+ },
+ {
   "id": "evt-491",
   "title": "Noga Erez",
   "start": "2027-03-25T20:00:00-06:00",
@@ -15923,6 +19176,18 @@
   "price": null,
   "url": "https://www.axs.com/events/1681855/noga-erez-tickets",
   "source": "Mission Ballroom",
+  "featured": false
+ },
+ {
+  "id": "evt-1334",
+  "title": "Portfolio Day",
+  "start": "2027-03-26T08:30:00-06:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Arts",
+  "price": null,
+  "url": "https://parkerarts.org/event/portfolioday/",
+  "source": "Parker Arts (PACE Center)",
   "featured": false
  },
  {
@@ -15959,6 +19224,18 @@
   "price": null,
   "url": "https://www.redrocksonline.com/events/kai-wachi-1695051/",
   "source": "Red Rocks",
+  "featured": false
+ },
+ {
+  "id": "evt-1356",
+  "title": "Symphony of the Rockies presents Ode to Joy: Beethoven’s Ninth Symphony",
+  "start": "2027-03-26T19:30:00-06:00",
+  "venue": "Newman Center for the Performing Arts (DU)",
+  "neighborhood": "Denver (University of Denver)",
+  "category": "Music",
+  "price": null,
+  "url": "https://calendar.du.edu/newman/event/22365-symphony-of-the-rockies-presents-ode-to-joy",
+  "source": "Newman Center for the Performing Arts (DU)",
   "featured": false
  },
  {
@@ -16054,6 +19331,18 @@
   "featured": false
  },
  {
+  "id": "evt-1584",
+  "title": "Dave Matthews Tribute Band",
+  "start": "2027-03-27T19:00:00-06:00",
+  "venue": "Brighton Armory Performing Arts Center",
+  "neighborhood": "Brighton",
+  "category": "Music",
+  "price": null,
+  "url": "https://www.brightonarmory.org/events/dave-matthews-tribute-band",
+  "source": "Brighton Armory Performing Arts Center",
+  "featured": false
+ },
+ {
   "id": "evt-453",
   "title": "Moon Walker",
   "start": "2027-03-27T19:30:00-06:00",
@@ -16063,6 +19352,18 @@
   "price": null,
   "url": "https://www.axs.com/events/1742340/moon-walker-tickets",
   "source": "Marquis Theater",
+  "featured": false
+ },
+ {
+  "id": "evt-1529",
+  "title": "Super Diamond – The Neil Diamond Tribute",
+  "start": "2027-03-27T19:30:00-06:00",
+  "venue": "Parker Arts (PACE Center)",
+  "neighborhood": "Parker",
+  "category": "Music",
+  "price": null,
+  "url": "https://parkerarts.org/event/super-diamond-neil-diamond-tribute/",
+  "source": "Parker Arts (PACE Center)",
   "featured": false
  },
  {
@@ -16215,6 +19516,30 @@
   "allDay": true
  },
  {
+  "id": "evt-1582",
+  "title": "Colorado Symphony's Mini Musica presents \"Buzz, Wiggle, Sing!\"",
+  "start": "2027-03-30T10:00:00-06:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Music",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/colorado-symphonys-mini-musica-presents-buzz-wingle-sing-61584",
+  "source": "Broomfield Auditorium",
+  "featured": false
+ },
+ {
+  "id": "evt-1583",
+  "title": "School showing: Colorado Symphony's Mini Musica presents \"Buzz, Wiggle, Sing!\"",
+  "start": "2027-03-30T11:30:00-06:00",
+  "venue": "Broomfield Auditorium",
+  "neighborhood": "Broomfield",
+  "category": "Music",
+  "price": null,
+  "url": "https://compass.broomfield.org/event/school-showing-colorado-symphonys-mini-musica-presents-buzz-wiggle-sing-61585",
+  "source": "Broomfield Auditorium",
+  "featured": false
+ },
+ {
   "id": "evt-239",
   "title": "Low-Sensory Evening at the Children's Museum (reservation)",
   "start": "2027-03-30T16:30:00-06:00",
@@ -16305,20 +19630,6 @@
   }
  },
  {
-  "id": "evt-1018",
-  "title": "Littleton Rotary Fundraiser Performance - The Addams Family",
-  "start": "2027-03-31T00:00:00-06:00",
-  "venue": "Town Hall Arts Center",
-  "neighborhood": "Littleton",
-  "category": "Arts",
-  "price": null,
-  "url": "https://townhallartscenter.org/",
-  "source": "Town Hall Arts Center",
-  "featured": false,
-  "allDay": true,
-  "kids": true
- },
- {
   "id": "evt-457",
   "title": "Lady Radiator",
   "start": "2027-03-31T19:00:00-06:00",
@@ -16329,6 +19640,19 @@
   "url": "https://www.axs.com/events/1750979/lady-radiator-tickets",
   "source": "Marquis Theater",
   "featured": false
+ },
+ {
+  "id": "evt-1528",
+  "title": "Littleton Rotary Fundraiser Performance- The Addams Family",
+  "start": "2027-03-31T19:30:00-06:00",
+  "venue": "Town Hall Arts Center",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=27-ms4-rotary-addams",
+  "source": "Town Hall Arts Center",
+  "featured": false,
+  "kids": true
  },
  {
   "id": "evt-341",

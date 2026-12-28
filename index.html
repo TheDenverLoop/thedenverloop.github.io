@@ -51,7 +51,7 @@ h3{font-size:20px;letter-spacing:-.01em;line-height:1.25}
 header.nav{position:sticky;top:0;z-index:20;background:rgba(247,244,238,.85);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
 header.nav.sc{border-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 18px/1 var(--display);letter-spacing:-.02em}.logo img{flex-shrink:0;object-fit:contain;max-width:none}@media(max-width:430px){#nav .logo img{height:36px!important}}@media(max-width:390px){#nav .logo img{height:28px!important}}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 18px/1 var(--display);letter-spacing:-.02em}.logo img{flex-shrink:0;object-fit:contain;max-width:none}@media(max-width:430px){#nav .logo img{height:36px!important}}@media(max-width:390px){#nav .logo img{height:28px!important}}.nav .btn-sm,.navlist{white-space:nowrap;flex-shrink:0}.navlist svg{flex-shrink:0}.nav .bs{display:none}@media(max-width:430px){.nav .btn-sm{padding:9px 12px;font-size:13.5px}.navlist{padding:8px 10px;gap:6px;margin-right:8px}}@media(max-width:359px){.nav .bl{display:none}.nav .bs{display:inline}}
 .nav ul{display:flex;gap:var(--s4);list-style:none;margin:0;padding:0;font-size:15px}.nav ul a{text-decoration:none;color:var(--mut)}.nav ul a:hover{color:var(--ink)}
 @media(max-width:900px){.nav ul{display:none}}
 /* hero */
@@ -226,7 +226,7 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 <header class="nav" id="nav"><div class="wrap">
  <a class="logo" href="#" aria-label="The Denver Loop home"><img src="logo.svg" alt="" width="177" height="44" style="display:block;height:44px;width:auto"></a>
  <ul style="margin-left:auto;margin-right:24px"><li><a href="#how">How it works</a></li><li><a href="#picks">Picks</a></li><li><a href="#promoters">Promoters</a></li><li><a href="#specials">Specials</a></li><li><a href="#kids">Kids</a></li><li><a href="#faq">FAQ</a></li></ul>
- <a class="navlist" href="#mylist"><svg aria-hidden="true"><use href="#i-heart"/></svg><span class="lbl">My List</span><span class="cnt" id="mlCount" aria-label="saved events">0</span></a><a class="btn btn-p btn-sm" href="https://thedenverloop.beehiiv.com/subscribe" target="_blank" rel="noopener">Get in the Loop</a>
+ <a class="navlist" href="#mylist"><svg aria-hidden="true"><use href="#i-heart"/></svg><span class="lbl">My List</span><span class="cnt" id="mlCount" aria-label="saved events">0</span></a><a class="btn btn-p btn-sm" href="https://thedenverloop.beehiiv.com/subscribe" target="_blank" rel="noopener" aria-label="Get in the Loop, free newsletter"><span class="bl">Get in the Loop</span><span class="bs" aria-hidden="true">Join</span></a>
 </div></header>
 
 <main>
