@@ -387,5 +387,6 @@ var e=p*p*(3-2*p);var tf='translate(0 '+(e*100).toFixed(1)+')';g.setAttribute('t
 function on(){if(!tick){tick=true;requestAnimationFrame(draw)}}
 measure();draw();addEventListener('scroll',on,{passive:true});addEventListener('resize',function(){measure();on()});addEventListener('load',function(){measure();on()})})();</script>
 <script>(function(){var d=document.querySelector('.mnav');if(!d)return;var c1=document.getElementById('mlCount'),c2=document.getElementById('mlCount2');function sy(){if(c1&&c2)c2.textContent='('+c1.textContent+')'}sy();if(c1)new MutationObserver(sy).observe(c1,{childList:true,characterData:true,subtree:true});d.addEventListener('click',function(e){if(e.target.closest('.mnav-p a'))d.open=false});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0df370dfa1c741008db189b53b798a6b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
