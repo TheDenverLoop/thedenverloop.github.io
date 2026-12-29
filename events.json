@@ -154,6 +154,30 @@
   "featured": false
  },
  {
+  "id": "evt-1763",
+  "title": "Great Solar System Adventure",
+  "start": "2026-12-29T10:00:00-07:00",
+  "venue": "Denver Museum of Nature & Science - Gates Planetarium",
+  "neighborhood": "City Park",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.dmns.org/purchase/tickets/?category=planetarium",
+  "source": "dmns.org",
+  "featured": false
+ },
+ {
+  "id": "evt-1764",
+  "title": "Encounters in the Milky Way",
+  "start": "2026-12-29T11:15:00-07:00",
+  "venue": "Denver Museum of Nature & Science - Gates Planetarium",
+  "neighborhood": "City Park",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.dmns.org/purchase/tickets/?category=planetarium",
+  "source": "dmns.org",
+  "featured": false
+ },
+ {
   "id": "evt-1221",
   "title": "State 38 Distilling Cocktails & Tour",
   "start": "2026-12-29T16:00:00-07:00",
@@ -175,6 +199,18 @@
   "price": null,
   "url": "https://www.visitgolden.com/event/miracle-at-the-eddy-a-christmas-cocktail-pop-up-bar/2026-12-29/",
   "source": "The Eddy Taproom & Hotel",
+  "featured": false
+ },
+ {
+  "id": "evt-1766",
+  "title": "Museum Wrapped: A Laser Mixtape",
+  "start": "2026-12-29T16:00:00-07:00",
+  "venue": "Denver Museum of Nature & Science - Gates Planetarium",
+  "neighborhood": "City Park",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.dmns.org/purchase/tickets/?category=laser-shows",
+  "source": "dmns.org",
   "featured": false
  },
  {
@@ -318,6 +354,19 @@
   "url": "https://www.visitgolden.com/event/trivia-night/2026-12-29/",
   "source": "Bivy Beer Bar",
   "featured": false
+ },
+ {
+  "id": "evt-1712",
+  "title": "The Shining",
+  "start": "2026-12-29T18:30:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-shining",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1153",
@@ -646,6 +695,18 @@
   "featured": false
  },
  {
+  "id": "evt-1767",
+  "title": "Laser Movie Magic",
+  "start": "2026-12-30T16:00:00-07:00",
+  "venue": "Denver Museum of Nature & Science - Gates Planetarium",
+  "neighborhood": "City Park",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.dmns.org/purchase/tickets/?category=laser-shows",
+  "source": "dmns.org",
+  "featured": false
+ },
+ {
   "id": "evt-003",
   "title": "Christmas in Color (drive-through lights)",
   "start": "2026-12-30T17:00:00-07:00",
@@ -815,6 +876,19 @@
   "featured": false
  },
  {
+  "id": "evt-1723",
+  "title": "When Harry Met Sally...",
+  "start": "2026-12-30T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/when-harry-met-sally",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-004",
   "title": "Umphrey's McGee with Chris Karns",
   "start": "2026-12-30T19:15:00-07:00",
@@ -942,6 +1016,19 @@
   "price": null,
   "url": "https://denverconvention.com/events",
   "source": "Colorado Convention Center",
+  "featured": false,
+  "allDay": true
+ },
+ {
+  "id": "evt-1783",
+  "title": "New Year's Eve Dinner Igloo - Igloos with a View",
+  "start": "2026-12-31T00:00:00-07:00",
+  "venue": "La Vie's Penthouse",
+  "neighborhood": "",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.exploretock.com/lavie/faq",
+  "source": "exploretock.com (official booking)",
   "featured": false,
   "allDay": true
  },
@@ -1103,6 +1190,31 @@
   "url": "https://www.odellbrewing.com/events",
   "source": "Odell Brewing Sloan's Lake Brewhouse",
   "featured": false
+ },
+ {
+  "id": "evt-1768",
+  "title": "Taylor Swift Laser Experience: New Songs Edition",
+  "start": "2026-12-31T16:00:00-07:00",
+  "venue": "Denver Museum of Nature & Science - Gates Planetarium",
+  "neighborhood": "City Park",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.dmns.org/purchase/tickets/?category=laser-shows",
+  "source": "dmns.org",
+  "featured": false
+ },
+ {
+  "id": "evt-1652",
+  "title": "Mars Attacks!",
+  "start": "2026-12-31T16:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/mars-attacks",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-057",
@@ -1736,6 +1848,18 @@
   "featured": false
  },
  {
+  "id": "evt-1769",
+  "title": "Laser 2000s",
+  "start": "2027-01-01T18:00:00-07:00",
+  "venue": "Denver Museum of Nature & Science - Gates Planetarium",
+  "neighborhood": "City Park",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.dmns.org/purchase/tickets/?category=laser-shows",
+  "source": "dmns.org",
+  "featured": false
+ },
+ {
   "id": "evt-121",
   "title": "Colorado Mammoth vs. Georgia Swarm",
   "start": "2027-01-01T19:00:00-07:00",
@@ -1841,6 +1965,18 @@
   "featured": false
  },
  {
+  "id": "evt-1770",
+  "title": "Laser Pink Floyd (The Dark Side of the Moon)",
+  "start": "2027-01-01T20:00:00-07:00",
+  "venue": "Denver Museum of Nature & Science - Gates Planetarium",
+  "neighborhood": "City Park",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.dmns.org/purchase/tickets/?category=laser-shows",
+  "source": "dmns.org",
+  "featured": false
+ },
+ {
   "id": "evt-078",
   "title": "Open House feat. Housewife with james grebb + outlier",
   "start": "2027-01-01T21:00:00-07:00",
@@ -1887,6 +2023,19 @@
   "url": "https://drafthouse.com/denver/show/the-warriors",
   "source": "Alamo Drafthouse Littleton",
   "featured": false
+ },
+ {
+  "id": "evt-1713",
+  "title": "The Warriors",
+  "start": "2027-01-01T21:45:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-warriors",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1163",
@@ -2035,6 +2184,19 @@
   }
  },
  {
+  "id": "evt-1748",
+  "title": "Sie/Saw: Goldfinger",
+  "start": "2027-01-02T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25949f3b544522c6c9f7e5",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1455",
   "title": "Joseph and the Amazing Technicolor Dreamcoat",
   "start": "2027-01-02T13:00:00-07:00",
@@ -2044,6 +2206,18 @@
   "price": "$72-$110",
   "url": "https://arvadacenter.org/events/joseph-and-the-amazing-technicolor-dreamcoat",
   "source": "Arvada Center",
+  "featured": false
+ },
+ {
+  "id": "evt-1765",
+  "title": "Encounters in the Milky Way (en español)",
+  "start": "2027-01-02T13:30:00-07:00",
+  "venue": "Denver Museum of Nature & Science - Gates Planetarium",
+  "neighborhood": "City Park",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.dmns.org/purchase/tickets/?category=planetarium",
+  "source": "dmns.org",
   "featured": false
  },
  {
@@ -2513,6 +2687,19 @@
   "featured": false
  },
  {
+  "id": "evt-1752",
+  "title": "Sie/Saw: On Her Majesty's Secret Service",
+  "start": "2027-01-03T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b2595fb3dd09764e5aab4d5",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1457",
   "title": "Joseph and the Amazing Technicolor Dreamcoat",
   "start": "2027-01-03T13:00:00-07:00",
@@ -2653,6 +2840,19 @@
   "featured": false
  },
  {
+  "id": "evt-1616",
+  "title": "Best in Show",
+  "start": "2027-01-03T16:30:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/best-in-show",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1538",
   "title": "Hudson Holidays",
   "start": "2027-01-03T17:00:00-07:00",
@@ -2725,6 +2925,19 @@
   "url": "https://drafthouse.com/denver/show/perfect-blue",
   "source": "Alamo Drafthouse Littleton",
   "featured": false
+ },
+ {
+  "id": "evt-1664",
+  "title": "Perfect Blue (Subtitled)",
+  "start": "2027-01-03T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/perfect-blue",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-878",
@@ -2829,6 +3042,19 @@
   "featured": false
  },
  {
+  "id": "evt-1651",
+  "title": "Artificial",
+  "start": "2027-01-04T18:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/livestream-q-a-artificial",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-026",
   "title": "Colorado Avalanche vs. Vegas Golden Knights",
   "start": "2027-01-04T19:00:00-07:00",
@@ -2839,6 +3065,32 @@
   "url": "https://www.nhl.com/avalanche/schedule",
   "source": "NHL",
   "featured": false
+ },
+ {
+  "id": "evt-1714",
+  "title": "The Warriors",
+  "start": "2027-01-04T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-warriors",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1715",
+  "title": "The Warriors",
+  "start": "2027-01-04T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-warriors",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-913",
@@ -2854,6 +3106,19 @@
   "comedy": true
  },
  {
+  "id": "evt-1716",
+  "title": "The Warriors",
+  "start": "2027-01-04T20:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-warriors",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1000",
   "title": "The Book of Mormon (runs through 2027-01-17)",
   "start": "2027-01-05T00:00:00-07:00",
@@ -2865,6 +3130,19 @@
   "source": "Denver Center - Buell Theatre",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1759",
+  "title": "Retro Replay: 2001: A Space Odyssey",
+  "start": "2027-01-05T12:45:00-07:00",
+  "venue": "Landmark Mayan Theatre",
+  "neighborhood": "Baker",
+  "category": "Arts",
+  "price": "$13 ($8 paid loyalty members)",
+  "url": "https://www.landmarktheatres.com/events/38129-retro-replay-stanley-kubrick-classics/",
+  "source": "landmarktheatres.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-010",
@@ -3034,6 +3312,19 @@
   "featured": false
  },
  {
+  "id": "evt-1743",
+  "title": "Sie/Saw: Bitter Rice",
+  "start": "2027-01-05T19:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b259c95c9a17694030f489f",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1541",
   "title": "Partner Dance – Country Western 2-Step | January Series",
   "start": "2027-01-05T19:20:00-07:00",
@@ -3070,6 +3361,19 @@
   "url": "https://www.nba.com/nuggets/schedule",
   "source": "NBA (via ESPN schedule)",
   "featured": false
+ },
+ {
+  "id": "evt-1699",
+  "title": "Sisters (1973)",
+  "start": "2027-01-05T20:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/terror-tuesday-sisters-1973",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1047",
@@ -3251,6 +3555,19 @@
   "featured": false
  },
  {
+  "id": "evt-1694",
+  "title": "Streets of Fire",
+  "start": "2027-01-06T18:45:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/streets-of-fire",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1019",
   "title": "Second Chance Comedy presents - My Therapist Says I'm Special",
   "start": "2027-01-06T19:00:00-07:00",
@@ -3285,6 +3602,19 @@
   "url": "https://www.odellbrewing.com/events",
   "source": "Odell Brewing Sloan's Lake Brewhouse",
   "featured": false
+ },
+ {
+  "id": "evt-1695",
+  "title": "Streets of Fire",
+  "start": "2027-01-06T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/streets-of-fire",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-027",
@@ -3348,6 +3678,19 @@
   "source": "RISE Comedy",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1721",
+  "title": "Fascination",
+  "start": "2027-01-06T20:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/weird-wednesday-fascination",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-788",
@@ -3963,6 +4306,18 @@
   "featured": false
  },
  {
+  "id": "evt-1772",
+  "title": "Stars & Galaxies",
+  "start": "2027-01-08T19:00:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/showography/star-shows/stars-galaxies",
+  "source": "colorado.edu/fiske",
+  "featured": false
+ },
+ {
   "id": "evt-917",
   "title": "Natalie Cuomo",
   "start": "2027-01-08T19:15:00-07:00",
@@ -4155,6 +4510,18 @@
   "comedy": true
  },
  {
+  "id": "evt-1773",
+  "title": "The Dark Side of the Moon Laser Spectacular",
+  "start": "2027-01-08T20:30:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/shows/music-shows/dark-side-moon-laser-spectacular",
+  "source": "colorado.edu/fiske",
+  "featured": false
+ },
+ {
   "id": "evt-086",
   "title": "CMC House Takeover feat. Enjin b2b Krate (free show)",
   "start": "2027-01-08T21:00:00-07:00",
@@ -4242,6 +4609,32 @@
   "source": "Comedy Works Downtown",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1754",
+  "title": "Sie/Saw: Roar",
+  "start": "2027-01-08T21:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25a045bfc2365b1f046a80",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1660",
+  "title": "Murder Party",
+  "start": "2027-01-08T22:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/murder-party",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-638",
@@ -4357,6 +4750,19 @@
   }
  },
  {
+  "id": "evt-1707",
+  "title": "The Getaway (1972)",
+  "start": "2027-01-09T11:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-getaway-1972",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-285",
   "title": "Family Day Out: Winter Brunch",
   "start": "2027-01-09T11:30:00-07:00",
@@ -4369,6 +4775,32 @@
   "featured": false,
   "class": true,
   "kids": true
+ },
+ {
+  "id": "evt-1750",
+  "title": "Sie/Saw: Live and Let Die",
+  "start": "2027-01-09T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25a1785567978f8bd6631f",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1708",
+  "title": "The Getaway (1972)",
+  "start": "2027-01-09T12:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-getaway-1972",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1051",
@@ -4404,6 +4836,18 @@
   "price": "$5",
   "url": "https://www.chautauqua.com/event/winter-wildlife-surviving-the-season/",
   "source": "Chautauqua Auditorium",
+  "featured": false
+ },
+ {
+  "id": "evt-1774",
+  "title": "Stars & Planets",
+  "start": "2027-01-09T13:00:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/showography/star-shows/stars-planets",
+  "source": "colorado.edu/fiske",
   "featured": false
  },
  {
@@ -4457,6 +4901,31 @@
   "class": true
  },
  {
+  "id": "evt-1626",
+  "title": "Extreme Prejudice",
+  "start": "2027-01-09T14:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/extreme-prejudice",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1775",
+  "title": "Drifting North: The Arctic Pulse",
+  "start": "2027-01-09T14:30:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/shows/fulldome-films/drifting-north-arctic-pulse",
+  "source": "colorado.edu/fiske",
+  "featured": false
+ },
+ {
   "id": "evt-593",
   "title": "3XcHARM w/ Supernova, Pinetree Janitorial Service + The Lonely Mts",
   "start": "2027-01-09T15:00:00-07:00",
@@ -4467,6 +4936,19 @@
   "url": "https://larimerlounge.com/event/3xcharm-w-supernova-pinetree-janitorial-service-the-lonely-mts/larimer-lounge/denver-colorado/",
   "source": "Larimer Lounge",
   "featured": false
+ },
+ {
+  "id": "evt-1627",
+  "title": "Extreme Prejudice",
+  "start": "2027-01-09T15:30:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/extreme-prejudice",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-267",
@@ -4694,6 +5176,57 @@
   "comedy": true
  },
  {
+  "id": "evt-1607",
+  "title": "The Beekeeper 2",
+  "start": "2027-01-09T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/advance-screening-the-beekeeper-2-hdr-by-barco-early-access",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1608",
+  "title": "The Beekeeper 2",
+  "start": "2027-01-09T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/advance-screening-the-beekeeper-2-the-big-show-early-access",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1726",
+  "title": "January Giallo: All the Colors of the Dark",
+  "start": "2027-01-09T19:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b107a5dfcb44155bc7c9010",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1776",
+  "title": "Stars & Aurora of Winter",
+  "start": "2027-01-09T19:00:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/shows/star-shows/stars-aurora-winter",
+  "source": "colorado.edu/fiske",
+  "featured": false
+ },
+ {
   "id": "evt-461",
   "title": "YDG w/ Stvsh b2b OkayJake, Warlord b2b Claybrook, 2DY4, ZEALR",
   "start": "2027-01-09T19:15:00-07:00",
@@ -4897,6 +5430,18 @@
   "comedy": true
  },
  {
+  "id": "evt-1777",
+  "title": "Classic Rock: Dome of Legends",
+  "start": "2027-01-09T20:30:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/shows/music-shows/classic-rock-dome-legends-laser-liquid-sky-show",
+  "source": "colorado.edu/fiske",
+  "featured": false
+ },
+ {
   "id": "evt-920",
   "title": "Natalie Cuomo",
   "start": "2027-01-09T20:45:00-07:00",
@@ -5057,6 +5602,19 @@
   "featured": false
  },
  {
+  "id": "evt-1757",
+  "title": "Sie/Saw: The Living Daylights",
+  "start": "2027-01-10T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25a361ee580f2a17960bb6",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1275",
   "title": "Dungeons and Drafts",
   "start": "2027-01-10T13:00:00-07:00",
@@ -5066,6 +5624,18 @@
   "price": null,
   "url": "https://cerebralbrewing.com/events",
   "source": "Cerebral Brewing - Aurora Arts",
+  "featured": false
+ },
+ {
+  "id": "evt-1778",
+  "title": "Hazelnuts: In search of the perfect planet",
+  "start": "2027-01-10T13:00:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/shows/fulldome-films/hazelnuts-search-perfect-planet",
+  "source": "colorado.edu/fiske",
   "featured": false
  },
  {
@@ -5117,6 +5687,18 @@
   "price": "$20-$124",
   "url": "https://tickets.coloradosymphony.org/7864/7880",
   "source": "Colorado Symphony",
+  "featured": false
+ },
+ {
+  "id": "evt-1779",
+  "title": "Stars & Planets",
+  "start": "2027-01-10T14:30:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/showography/star-shows/stars-planets",
+  "source": "colorado.edu/fiske",
   "featured": false
  },
  {
@@ -5256,6 +5838,45 @@
   "comedy": true
  },
  {
+  "id": "evt-1623",
+  "title": "Nirvanna The Band The Show The Movie",
+  "start": "2027-01-10T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1624",
+  "title": "Nirvanna The Band The Show The Movie",
+  "start": "2027-01-10T19:30:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1625",
+  "title": "Nirvanna The Band The Show The Movie",
+  "start": "2027-01-10T19:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-899",
   "title": "Anecdotal Storytelling Open Mic",
   "start": "2027-01-10T20:00:00-07:00",
@@ -5322,6 +5943,32 @@
   "end": "2027-01-11T21:00:00-07:00"
  },
  {
+  "id": "evt-1679",
+  "title": "Southern Comfort",
+  "start": "2027-01-11T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/southern-comfort",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1680",
+  "title": "Southern Comfort",
+  "start": "2027-01-11T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/southern-comfort",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-922",
   "title": "Thick Skin",
   "start": "2027-01-11T19:30:00-07:00",
@@ -5345,6 +5992,19 @@
   "url": "https://calendar.du.edu/newman/event/22492-denver-post-pen-podium-virginia-evans",
   "source": "Newman Center for the Performing Arts (DU)",
   "featured": false
+ },
+ {
+  "id": "evt-1681",
+  "title": "Southern Comfort",
+  "start": "2027-01-11T19:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/southern-comfort",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1181",
@@ -5394,6 +6054,19 @@
   "end": "2027-01-12T10:45:00-07:00",
   "kids": true,
   "ages": "Preschoolers"
+ },
+ {
+  "id": "evt-1760",
+  "title": "Retro Replay: Barry Lyndon",
+  "start": "2027-01-12T12:30:00-07:00",
+  "venue": "Landmark Mayan Theatre",
+  "neighborhood": "Baker",
+  "category": "Arts",
+  "price": "$13 ($8 paid loyalty members)",
+  "url": "https://www.landmarktheatres.com/events/38129-retro-replay-stanley-kubrick-classics/",
+  "source": "landmarktheatres.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1135",
@@ -5472,6 +6145,19 @@
   "featured": false
  },
  {
+  "id": "evt-1753",
+  "title": "Sie/Saw: PlayTime",
+  "start": "2027-01-12T18:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25a4f4e7893b5646f4d072",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-191",
   "title": "Colorado Symphony: Dr. Martin Luther King, Jr. Tribute",
   "start": "2027-01-12T19:00:00-07:00",
@@ -5494,6 +6180,19 @@
   "url": "https://www.odellbrewing.com/events",
   "source": "Odell Brewing Five Points Brewhouse",
   "featured": false
+ },
+ {
+  "id": "evt-1697",
+  "title": "Pulse (2001)",
+  "start": "2027-01-12T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/terror-tuesday-pulse-2001",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-923",
@@ -5520,6 +6219,19 @@
   "source": "Comedy Works South",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1698",
+  "title": "Pulse (2001)",
+  "start": "2027-01-12T20:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/terror-tuesday-pulse-2001",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-792",
@@ -5661,6 +6373,19 @@
   "featured": false
  },
  {
+  "id": "evt-1677",
+  "title": "Society",
+  "start": "2027-01-13T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/society",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-177",
   "title": "The Temptations",
   "start": "2027-01-13T19:30:00-07:00",
@@ -5709,6 +6434,19 @@
   "source": "RISE Comedy",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1722",
+  "title": "Spookies",
+  "start": "2027-01-13T20:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/weird-wednesday-spookies",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-793",
@@ -5760,6 +6498,19 @@
   "source": "Arvada Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1602",
+  "title": "Ballerina",
+  "start": "2027-01-14T10:55:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/a24-x-alamo-cinema-club-mandatory-bundle-ballerina",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1137",
@@ -5939,6 +6690,32 @@
   "featured": false
  },
  {
+  "id": "evt-1637",
+  "title": "Get Carter (1971)",
+  "start": "2027-01-14T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/get-carter-1971",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1638",
+  "title": "Get Carter (1971)",
+  "start": "2027-01-14T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/get-carter-1971",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-901",
   "title": "Community Improv Jam",
   "start": "2027-01-14T19:30:00-07:00",
@@ -6000,6 +6777,19 @@
   "url": "https://tickets.townhallartscenter.org/littletontownhall/website/EventDetails.aspx?WebEventId=44-once-upon",
   "source": "Town Hall Arts Center",
   "featured": false
+ },
+ {
+  "id": "evt-1678",
+  "title": "Society",
+  "start": "2027-01-14T19:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/society",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-178",
@@ -6465,6 +7255,18 @@
   "comedy": true
  },
  {
+  "id": "evt-1780",
+  "title": "Stars & Aurora of Winter",
+  "start": "2027-01-15T19:00:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/shows/star-shows/stars-aurora-winter",
+  "source": "colorado.edu/fiske",
+  "featured": false
+ },
+ {
   "id": "evt-951",
   "title": "Drew Lynch",
   "start": "2027-01-15T19:15:00-07:00",
@@ -6609,6 +7411,18 @@
   "comedy": true
  },
  {
+  "id": "evt-1781",
+  "title": "Flashback at Fiske: A Laser Show for the Decades",
+  "start": "2027-01-15T20:30:00-07:00",
+  "venue": "Fiske Planetarium",
+  "neighborhood": "CU Boulder",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.colorado.edu/fiske/shows/music-shows/flashback-fiske-laser-show-decades",
+  "source": "colorado.edu/fiske",
+  "featured": false
+ },
+ {
   "id": "evt-355",
   "title": "Club 90s presents: The Body Ball",
   "start": "2027-01-15T21:00:00-07:00",
@@ -6671,6 +7485,19 @@
   "comedy": true
  },
  {
+  "id": "evt-1744",
+  "title": "Sie/Saw: Cecil B. Demented",
+  "start": "2027-01-15T21:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25a7b448ea8cb91790ca12",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-952",
   "title": "Drew Lynch",
   "start": "2027-01-15T21:45:00-07:00",
@@ -6682,6 +7509,45 @@
   "source": "Comedy Works South",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1717",
+  "title": "Trespass (1992)",
+  "start": "2027-01-15T21:45:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/trespass",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1718",
+  "title": "Trespass (1992)",
+  "start": "2027-01-15T21:45:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/trespass",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1618",
+  "title": "Blue Ruin",
+  "start": "2027-01-15T22:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/blue-ruin",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1212",
@@ -6777,6 +7643,32 @@
   }
  },
  {
+  "id": "evt-1639",
+  "title": "Hard Times",
+  "start": "2027-01-16T12:00:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/hard-times",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1640",
+  "title": "Hard Times",
+  "start": "2027-01-16T12:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/hard-times",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1056",
   "title": "Denver Pioneers vs. San Diego (women's basketball)",
   "start": "2027-01-16T13:00:00-07:00",
@@ -6812,6 +7704,19 @@
   "source": "Hudson Gardens",
   "featured": false,
   "class": true
+ },
+ {
+  "id": "evt-1641",
+  "title": "Hard Times",
+  "start": "2027-01-16T13:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/hard-times",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1109",
@@ -6863,6 +7768,19 @@
   "class": true
  },
  {
+  "id": "evt-1648",
+  "title": "Jurassic Park",
+  "start": "2027-01-16T14:45:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/jurassic-park",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-599",
   "title": "Megan Glover w/ Maddy Marsan, None Sunshine + American Candy",
   "start": "2027-01-16T15:00:00-07:00",
@@ -6885,6 +7803,32 @@
   "url": "https://cerebralbrewing.com/events",
   "source": "Cerebral Brewing - Congress Park",
   "featured": false
+ },
+ {
+  "id": "evt-1649",
+  "title": "Jurassic Park",
+  "start": "2027-01-16T15:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/jurassic-park",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1650",
+  "title": "Jurassic Park",
+  "start": "2027-01-16T15:45:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/jurassic-park",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-274",
@@ -7083,6 +8027,19 @@
   "featured": false
  },
  {
+  "id": "evt-1727",
+  "title": "January Giallo: Curtains",
+  "start": "2027-01-16T19:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b107c6936b90a831c8adcb1",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-953",
   "title": "Drew Lynch",
   "start": "2027-01-16T19:15:00-07:00",
@@ -7274,6 +8231,19 @@
   "comedy": true
  },
  {
+  "id": "evt-1745",
+  "title": "Sie/Saw: Cecil B. Demented",
+  "start": "2027-01-16T21:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25a7b448ea8cb91790ca12",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-954",
   "title": "Drew Lynch",
   "start": "2027-01-16T21:45:00-07:00",
@@ -7361,6 +8331,19 @@
   "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/36",
   "source": "Moby Arena",
   "featured": false
+ },
+ {
+  "id": "evt-1755",
+  "title": "Sie/Saw: Skyfall",
+  "start": "2027-01-17T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25bd8fe4a55be42685c58d",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-194",
@@ -7477,6 +8460,19 @@
   "featured": false
  },
  {
+  "id": "evt-1709",
+  "title": "The Long Riders",
+  "start": "2027-01-17T15:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-long-riders",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-601",
   "title": "Heir To Nothing w/ Get The Axe + Burning Through Darkness",
   "start": "2027-01-17T16:00:00-07:00",
@@ -7513,6 +8509,32 @@
   "featured": false
  },
  {
+  "id": "evt-1710",
+  "title": "The Long Riders",
+  "start": "2027-01-17T16:30:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-long-riders",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1711",
+  "title": "The Long Riders",
+  "start": "2027-01-17T16:30:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-long-riders",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-038",
   "title": "Denver Nuggets vs. Orlando Magic",
   "start": "2027-01-17T18:00:00-07:00",
@@ -7523,6 +8545,19 @@
   "url": "https://www.nba.com/nuggets/schedule",
   "source": "NBA (via ESPN schedule)",
   "featured": false
+ },
+ {
+  "id": "evt-1671",
+  "title": "Anna Karenina (2012)",
+  "start": "2027-01-17T18:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/sad-girl-cinema-club-anna-karenina-2012",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-930",
@@ -7536,6 +8571,32 @@
   "source": "Comedy Works Downtown",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1672",
+  "title": "Anna Karenina (2012)",
+  "start": "2027-01-17T19:30:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/sad-girl-cinema-club-anna-karenina-2012",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1673",
+  "title": "Anna Karenina (2012)",
+  "start": "2027-01-17T19:30:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/sad-girl-cinema-club-anna-karenina-2012",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-017",
@@ -7670,6 +8731,45 @@
   "end": "2027-01-18T16:45:00-07:00"
  },
  {
+  "id": "evt-1691",
+  "title": "Steel Magnolias",
+  "start": "2027-01-18T16:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/steel-magnolias",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1692",
+  "title": "Steel Magnolias",
+  "start": "2027-01-18T16:00:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/steel-magnolias",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1693",
+  "title": "Steel Magnolias",
+  "start": "2027-01-18T16:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/steel-magnolias",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1261",
   "title": "Board Game Speed Dating for Queer Women (21+)",
   "start": "2027-01-18T17:30:00-07:00",
@@ -7719,6 +8819,45 @@
   "featured": false
  },
  {
+  "id": "evt-1609",
+  "title": "Just Mercy",
+  "start": "2027-01-18T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/alamo-drafthouse-movie-book-club-just-mercy",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1682",
+  "title": "Cowboy Bebop: The Movie (Dubbed)",
+  "start": "2027-01-18T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1683",
+  "title": "Cowboy Bebop: The Movie (Dubbed)",
+  "start": "2027-01-18T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-931",
   "title": "Thick Skin",
   "start": "2027-01-18T19:30:00-07:00",
@@ -7730,6 +8869,19 @@
   "source": "Comedy Works Downtown",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1719",
+  "title": "Trespass (1992)",
+  "start": "2027-01-18T19:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/trespass",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-765",
@@ -7776,6 +8928,19 @@
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
   }
+ },
+ {
+  "id": "evt-1761",
+  "title": "Retro Replay: The Shining",
+  "start": "2027-01-19T13:00:00-07:00",
+  "venue": "Landmark Mayan Theatre",
+  "neighborhood": "Baker",
+  "category": "Arts",
+  "price": "$13 ($8 paid loyalty members)",
+  "url": "https://www.landmarktheatres.com/events/38129-retro-replay-stanley-kubrick-classics/",
+  "source": "landmarktheatres.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-295",
@@ -7941,6 +9106,58 @@
   "featured": false
  },
  {
+  "id": "evt-1756",
+  "title": "Sie/Saw: The Elephant Man",
+  "start": "2027-01-19T19:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25be8b539065f30268e0f1",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1622",
+  "title": "Dog of God",
+  "start": "2027-01-19T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/dog-of-god",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1684",
+  "title": "Cowboy Bebop: The Movie (Dubbed)",
+  "start": "2027-01-19T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1687",
+  "title": "Cowboy Bebop: The Movie (Subtitled)",
+  "start": "2027-01-19T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/special-event-cowboy-bebop-the-movie-subtitled-25th-anniversary-in-4k",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-932",
   "title": "New Talent Night",
   "start": "2027-01-19T19:30:00-07:00",
@@ -7976,6 +9193,19 @@
   "url": "https://www.ticketmaster.com/come-back-to-earth-mac-miller-denver-colorado-01-19-2027/event/1E006553756E22DD",
   "source": "Ophelia's Electric Soapbox",
   "featured": false
+ },
+ {
+  "id": "evt-1700",
+  "title": "The House of the Devil",
+  "start": "2027-01-19T20:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/terror-tuesday-the-house-of-the-devil-2",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-797",
@@ -8085,6 +9315,19 @@
   "featured": false
  },
  {
+  "id": "evt-1606",
+  "title": "Tangles",
+  "start": "2027-01-20T18:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/advance-screening-tangles-early-access",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-031",
   "title": "Colorado Avalanche vs. Boston Bruins",
   "start": "2027-01-20T19:00:00-07:00",
@@ -8133,6 +9376,32 @@
   "featured": false
  },
  {
+  "id": "evt-1685",
+  "title": "Cowboy Bebop: The Movie (Dubbed)",
+  "start": "2027-01-20T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1686",
+  "title": "Cowboy Bebop: The Movie (Dubbed)",
+  "start": "2027-01-20T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-713",
   "title": "All (H)ours",
   "start": "2027-01-20T19:30:00-07:00",
@@ -8169,6 +9438,19 @@
   "source": "Comedy Works South",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1720",
+  "title": "Bad Channels Shorts Program",
+  "start": "2027-01-20T20:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/weird-wednesday-bad-channels-shorts-program",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-798",
@@ -8226,6 +9508,19 @@
   "url": "https://larimerlounge.com/event/bass-bingo-special-wonky-willa-edition/larimer-lounge/denver-colorado/",
   "source": "Larimer Lounge",
   "featured": false
+ },
+ {
+  "id": "evt-1725",
+  "title": "Caine & Cocktails Happy Hour: A 1960s Vinyl Tribute to Michael Caine",
+  "start": "2027-01-21T17:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b255df63fca3216b794d3a0",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-298",
@@ -8522,6 +9817,19 @@
   "featured": false,
   "class": true,
   "end": "2027-01-22T11:30:00-07:00"
+ },
+ {
+  "id": "evt-1631",
+  "title": "Tales From the Crypt Marathon",
+  "start": "2027-01-22T12:00:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/free-victory-screening-tales-from-the-crypt-marathon",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1559",
@@ -8843,6 +10151,45 @@
   "comedy": true
  },
  {
+  "id": "evt-1610",
+  "title": "Alien",
+  "start": "2027-01-22T21:30:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/alien",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1746",
+  "title": "Sie/Saw: Freeway",
+  "start": "2027-01-22T21:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25c0aa7564c37801edcdae",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1611",
+  "title": "Alien",
+  "start": "2027-01-22T21:45:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/alien",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-830",
   "title": "Love in the Club – 2000’s Hip Hop and R&B Party",
   "start": "2027-01-22T22:00:00-07:00",
@@ -8866,6 +10213,19 @@
   "source": "Comedy Works South",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1612",
+  "title": "Alien",
+  "start": "2027-01-22T22:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/alien",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1100",
@@ -9008,6 +10368,32 @@
   "featured": false
  },
  {
+  "id": "evt-1632",
+  "title": "Tales From the Crypt Marathon",
+  "start": "2027-01-23T12:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/free-victory-screening-tales-from-the-crypt-marathon",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1633",
+  "title": "Tales From the Crypt Marathon",
+  "start": "2027-01-23T12:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/free-victory-screening-tales-from-the-crypt-marathon",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-307",
   "title": "Stained Glass Workshops at the Gardens",
   "start": "2027-01-23T13:00:00-07:00",
@@ -9081,6 +10467,19 @@
   "url": "https://larimerlounge.com/event/lostnote-w-kevin-bang-adam-hill-and-the-itty-bitty-ditty-committee/larimer-lounge/denver-colorado/",
   "source": "Larimer Lounge",
   "featured": false
+ },
+ {
+  "id": "evt-1657",
+  "title": "Clue",
+  "start": "2027-01-23T15:30:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/movie-party-clue",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-855",
@@ -9225,6 +10624,19 @@
   "featured": false
  },
  {
+  "id": "evt-1728",
+  "title": "January Giallo: Nothing Underneath",
+  "start": "2027-01-23T19:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b107e7fed503f98024b23d2",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-197",
   "title": "Colorado Symphony: Revolution, The Music of The Beatles",
   "start": "2027-01-23T19:30:00-07:00",
@@ -9346,6 +10758,19 @@
   "comedy": true
  },
  {
+  "id": "evt-1747",
+  "title": "Sie/Saw: Freeway",
+  "start": "2027-01-23T21:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25c0aa7564c37801edcdae",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-984",
   "title": "Saturday Late Night — January 23",
   "start": "2027-01-23T22:00:00-07:00",
@@ -9383,6 +10808,32 @@
   "url": "https://dairyblock.com/events/drag-queen-bingo-brunch-3/2027-01-24/",
   "source": "Dairy Block",
   "featured": false
+ },
+ {
+  "id": "evt-1701",
+  "title": "The Driver",
+  "start": "2027-01-24T11:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-driver",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1732",
+  "title": "National Theatre Live: Hay Fever",
+  "start": "2027-01-24T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25ee59882c8b32b72f0237",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1064",
@@ -9493,6 +10944,32 @@
   "featured": false
  },
  {
+  "id": "evt-1702",
+  "title": "The Driver",
+  "start": "2027-01-24T16:30:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-driver",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1703",
+  "title": "The Driver",
+  "start": "2027-01-24T16:30:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-driver",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1501",
   "title": "Once Upon A One More Time",
   "start": "2027-01-24T18:30:00-07:00",
@@ -9540,6 +11017,45 @@
   "source": "Comedy Works South",
   "featured": false,
   "comedy": true
+ },
+ {
+  "id": "evt-1603",
+  "title": "The Green Knight",
+  "start": "2027-01-24T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1604",
+  "title": "The Green Knight",
+  "start": "2027-01-24T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1605",
+  "title": "The Green Knight",
+  "start": "2027-01-24T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-503",
@@ -9626,6 +11142,19 @@
   "featured": false
  },
  {
+  "id": "evt-1665",
+  "title": "Happy Together",
+  "start": "2027-01-25T18:45:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/queer-film-theory-101-happy-together",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1585",
   "title": "St. Vrain Valley Schools High School Honor Choir",
   "start": "2027-01-25T19:00:00-07:00",
@@ -9636,6 +11165,32 @@
   "url": "https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-arts/performing-arts/district-wide-fine-arts-events/",
   "source": "Vance Brand Civic Auditorium",
   "featured": false
+ },
+ {
+  "id": "evt-1666",
+  "title": "Happy Together",
+  "start": "2027-01-25T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/queer-film-theory-101-happy-together",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1667",
+  "title": "Happy Together",
+  "start": "2027-01-25T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/queer-film-theory-101-happy-together",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-042",
@@ -9660,6 +11215,32 @@
   "url": "https://app.arts-people.com/index.php?show=370376",
   "source": "Vintage Theatre",
   "featured": false
+ },
+ {
+  "id": "evt-1689",
+  "title": "Mystery Voyage",
+  "start": "2027-01-25T21:35:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/special-event-mystery-voyage-january-2027",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1690",
+  "title": "Mystery Voyage",
+  "start": "2027-01-25T22:10:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/special-event-mystery-voyage-january-2027",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-258",
@@ -9695,6 +11276,32 @@
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum_(54940437051).jpg"
   }
+ },
+ {
+  "id": "evt-1762",
+  "title": "Retro Replay: Full Metal Jacket",
+  "start": "2027-01-26T13:30:00-07:00",
+  "venue": "Landmark Mayan Theatre",
+  "neighborhood": "Baker",
+  "category": "Arts",
+  "price": "$13 ($8 paid loyalty members)",
+  "url": "https://www.landmarktheatres.com/events/38129-retro-replay-stanley-kubrick-classics/",
+  "source": "landmarktheatres.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1613",
+  "title": "Alien",
+  "start": "2027-01-26T15:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/alien",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-238",
@@ -9801,6 +11408,32 @@
   "featured": false
  },
  {
+  "id": "evt-1736",
+  "title": "Otaku Tuesdays (free mystery anime)",
+  "start": "2027-01-26T18:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/689e56940ea93a25963acca3",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1771",
+  "title": "The Lake (Film, 2D)",
+  "start": "2027-01-26T18:30:00-07:00",
+  "venue": "Denver Museum of Nature & Science",
+  "neighborhood": "City Park",
+  "category": "Arts",
+  "price": null,
+  "url": "https://www.dmns.org/purchase/tickets/?category=events",
+  "source": "dmns.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-093",
   "title": "Colorado Avalanche vs. Edmonton Oilers",
   "start": "2027-01-26T19:00:00-07:00",
@@ -9811,6 +11444,58 @@
   "url": "https://www.nhl.com/avalanche/schedule",
   "source": "NHL",
   "featured": false
+ },
+ {
+  "id": "evt-1749",
+  "title": "Sie/Saw: Goodbye South, Goodbye",
+  "start": "2027-01-26T19:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25c480e800d92ec0150f93",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1614",
+  "title": "Alien",
+  "start": "2027-01-26T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/alien",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1615",
+  "title": "Alien",
+  "start": "2027-01-26T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/alien",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1696",
+  "title": "Malignant",
+  "start": "2027-01-26T20:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/terror-tuesday-malignant",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-802",
@@ -9876,6 +11561,19 @@
   "url": "https://clyffordstillmuseum.org/events/",
   "source": "Clyfford Still Museum",
   "featured": false
+ },
+ {
+  "id": "evt-1733",
+  "title": "National Theatre Live: Hay Fever",
+  "start": "2027-01-27T15:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25ee59882c8b32b72f0237",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1502",
@@ -10005,6 +11703,19 @@
   "url": "https://app.arts-people.com/index.php?show=389240",
   "source": "Vintage Theatre",
   "featured": false
+ },
+ {
+  "id": "evt-1688",
+  "title": "Demon Wind",
+  "start": "2027-01-27T20:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/special-event-demon-wind",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-803",
@@ -10187,6 +11898,32 @@
   "url": "https://cerebralbrewing.com/events",
   "source": "Cerebral Brewing - Congress Park",
   "featured": false
+ },
+ {
+  "id": "evt-1658",
+  "title": "Clue",
+  "start": "2027-01-28T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/movie-party-clue",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1659",
+  "title": "Clue",
+  "start": "2027-01-28T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/movie-party-clue",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-963",
@@ -10577,6 +12314,19 @@
   "comedy": true
  },
  {
+  "id": "evt-1751",
+  "title": "Sie/Saw: Master of the Flying Guillotine",
+  "start": "2027-01-29T21:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25c5ba26b679841fce5dcd",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1102",
   "title": "Layton Giordani (Open to Close 360 Set)",
   "start": "2027-01-30T00:00:00-07:00",
@@ -10602,6 +12352,19 @@
   "featured": false,
   "allDay": true,
   "kids": true
+ },
+ {
+  "id": "evt-1782",
+  "title": "Pond Hockey Championship 2027",
+  "start": "2027-01-30T00:00:00-07:00",
+  "venue": "Evergreen Lake",
+  "neighborhood": "Evergreen",
+  "category": "Arts",
+  "price": "$750 per team",
+  "url": "https://www.evergreenrecreation.com/2027-01-30-pond-hockey-championship-2027",
+  "source": "evergreenrecreation.com",
+  "featured": false,
+  "allDay": true
  },
  {
   "id": "evt-1505",
@@ -10676,6 +12439,19 @@
   "url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/2172",
   "source": "Hamilton Gymnasium",
   "featured": false
+ },
+ {
+  "id": "evt-1758",
+  "title": "Sie/Saw: Welcome II the Terrordome",
+  "start": "2027-01-30T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25eb489a92e69e13fb269e",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-141",
@@ -10799,6 +12575,32 @@
   "url": "https://arvadacenter.org/events/big-band-royalty-quincy-jones",
   "source": "Arvada Center",
   "featured": false
+ },
+ {
+  "id": "evt-1729",
+  "title": "January Giallo: Night School",
+  "start": "2027-01-30T19:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b107f54a1da53d7e8fded77",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1724",
+  "title": "When Harry Met Sally...",
+  "start": "2027-01-30T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/when-harry-met-sally",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-142",
@@ -11016,6 +12818,19 @@
   "comedy": true
  },
  {
+  "id": "evt-1738",
+  "title": "Rocky Horror Picture Show w/ Elusive Ingredient Shadowcast",
+  "start": "2027-01-30T22:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/66abd8e3812f2400a8261e5a",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1588",
   "title": "NYT Jr.: The Lion, The Witch and the Wardrobe Jr. (showtimes 2 PM & 6:30 PM)",
   "start": "2027-01-31T00:00:00-07:00",
@@ -11028,6 +12843,45 @@
   "featured": false,
   "allDay": true,
   "kids": true
+ },
+ {
+  "id": "evt-1653",
+  "title": "Mars Attacks!",
+  "start": "2027-01-31T12:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/mars-attacks",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1742",
+  "title": "Sie/Saw: Bellissima",
+  "start": "2027-01-31T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25c722a96941bf067e31e8",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1668",
+  "title": "Red Heat",
+  "start": "2027-01-31T12:45:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/red-heat",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-200",
@@ -11052,6 +12906,19 @@
   "url": "https://cerebralbrewing.com/events",
   "source": "Cerebral Brewing - Aurora Arts",
   "featured": false
+ },
+ {
+  "id": "evt-1669",
+  "title": "Red Heat",
+  "start": "2027-01-31T13:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/red-heat",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-143",
@@ -11126,6 +12993,32 @@
   "featured": false
  },
  {
+  "id": "evt-1670",
+  "title": "Red Heat",
+  "start": "2027-01-31T15:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/red-heat",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1645",
+  "title": "Johnny Handsome",
+  "start": "2027-01-31T15:45:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/johnny-handsome",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-653",
   "title": "Hopefully Soon w/ Time Release Formula + BRGADE",
   "start": "2027-01-31T16:00:00-07:00",
@@ -11138,6 +13031,19 @@
   "featured": false
  },
  {
+  "id": "evt-1646",
+  "title": "Johnny Handsome",
+  "start": "2027-01-31T16:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/johnny-handsome",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-107",
   "title": "Denver Nuggets vs. Portland Trail Blazers",
   "start": "2027-01-31T18:00:00-07:00",
@@ -11148,6 +13054,19 @@
   "url": "https://www.nba.com/nuggets/schedule",
   "source": "NBA (via ESPN schedule)",
   "featured": false
+ },
+ {
+  "id": "evt-1647",
+  "title": "Johnny Handsome",
+  "start": "2027-01-31T18:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/johnny-handsome",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-564",
@@ -11172,6 +13091,19 @@
   "url": "https://globehall.com/event/jon-bryant-the-harbour-tour/globe-hall/denver-colorado/",
   "source": "Globe Hall",
   "featured": false
+ },
+ {
+  "id": "evt-1598",
+  "title": "48 Hrs.",
+  "start": "2027-01-31T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/48-hrs",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-528",
@@ -11221,6 +13153,45 @@
   "url": "https://cerebralbrewing.com/events",
   "source": "Cerebral Brewing - Congress Park",
   "featured": false
+ },
+ {
+  "id": "evt-1654",
+  "title": "Chicago",
+  "start": "2027-02-01T18:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/movie-party-chicago",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1655",
+  "title": "Chicago",
+  "start": "2027-02-01T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/movie-party-chicago",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1656",
+  "title": "Chicago",
+  "start": "2027-02-01T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/movie-party-chicago",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1508",
@@ -11477,6 +13448,45 @@
   "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2172",
   "source": "Hamilton Gymnasium",
   "featured": false
+ },
+ {
+  "id": "evt-1599",
+  "title": "48 Hrs.",
+  "start": "2027-02-03T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/48-hrs",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1600",
+  "title": "48 Hrs.",
+  "start": "2027-02-03T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/48-hrs",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1601",
+  "title": "48 Hrs.",
+  "start": "2027-02-03T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/48-hrs",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-529",
@@ -12753,6 +14763,19 @@
   "featured": false
  },
  {
+  "id": "evt-1628",
+  "title": "Face/Off",
+  "start": "2027-02-07T18:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/face-off",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-437",
   "title": "El David Aguilar",
   "start": "2027-02-07T19:00:00-07:00",
@@ -12775,6 +14798,32 @@
   "url": "https://www.chautauqua.com/event/mountains-of-the-moon/",
   "source": "Chautauqua Auditorium",
   "featured": false
+ },
+ {
+  "id": "evt-1629",
+  "title": "Face/Off",
+  "start": "2027-02-07T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/face-off",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1630",
+  "title": "Face/Off",
+  "start": "2027-02-07T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/face-off",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-769",
@@ -12829,6 +14878,19 @@
   "featured": false
  },
  {
+  "id": "evt-1661",
+  "title": "My Best Friend's Wedding",
+  "start": "2027-02-08T18:30:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/my-best-friends-wedding",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-720",
   "title": "Ali Hazelwood with Amalie Howard and Mariana Zapata",
   "start": "2027-02-08T19:00:00-07:00",
@@ -12839,6 +14901,32 @@
   "url": "https://theorientaltheater.com/",
   "source": "The Oriental Theater",
   "featured": false
+ },
+ {
+  "id": "evt-1662",
+  "title": "My Best Friend's Wedding",
+  "start": "2027-02-08T19:00:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/my-best-friends-wedding",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1663",
+  "title": "My Best Friend's Wedding",
+  "start": "2027-02-08T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/my-best-friends-wedding",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-231",
@@ -13876,6 +15964,19 @@
   "url": "https://northglennarts.org/upcoming-events/",
   "source": "Northglenn Arts (Parsons Theatre)",
   "featured": false
+ },
+ {
+  "id": "evt-1741",
+  "title": "Scream Screen: Nekromantik Double Feature (director in person)",
+  "start": "2027-02-13T19:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b1a00505cffbec6484110b4",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-214",
@@ -15227,6 +17328,19 @@
   "allDay": true
  },
  {
+  "id": "evt-1730",
+  "title": "National Theatre Live: All My Sons",
+  "start": "2027-02-21T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25f25a5f9e73f52cfd3cbe",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1483",
   "title": "Doubt: A Parable",
   "start": "2027-02-21T13:00:00-07:00",
@@ -15263,6 +17377,19 @@
   "featured": false
  },
  {
+  "id": "evt-1674",
+  "title": "Eve's Bayou",
+  "start": "2027-02-21T18:15:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/sad-girl-cinema-club-eves-bayou",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-573",
   "title": "James Marriott World Tour",
   "start": "2027-02-21T18:30:00-07:00",
@@ -15297,6 +17424,32 @@
   "url": "https://www.ticketmaster.com/william-shakespeares-romeo-juliet-film-in-denver-colorado-02-21-2027/event/1E00652AB2AE8E82",
   "source": "Paramount Theatre",
   "featured": false
+ },
+ {
+  "id": "evt-1675",
+  "title": "Eve's Bayou",
+  "start": "2027-02-21T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/sad-girl-cinema-club-eves-bayou",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1676",
+  "title": "Eve's Bayou",
+  "start": "2027-02-21T19:15:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/sad-girl-cinema-club-eves-bayou",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-510",
@@ -15356,18 +17509,6 @@
   "allDay": true
  },
  {
-  "id": "evt-1089",
-  "title": "Denver Pioneers vs. Loyola Marymount (men's basketball)",
-  "start": "2027-02-24T19:00:00-07:00",
-  "venue": "Hamilton Gymnasium",
-  "neighborhood": "University Park, Denver",
-  "category": "Sports",
-  "price": "$13.50-$66.50",
-  "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2172",
-  "source": "Hamilton Gymnasium",
-  "featured": false
- },
- {
   "id": "evt-776",
   "title": "Closed for Private Event",
   "start": "2027-02-23T17:00:00-07:00",
@@ -15402,6 +17543,19 @@
   "url": "https://www.ticketmaster.com/caskets-denver-colorado-02-23-2027/event/1E00655EDDF480F1",
   "source": "Summit",
   "featured": false
+ },
+ {
+  "id": "evt-1737",
+  "title": "Otaku Tuesdays (free mystery anime)",
+  "start": "2027-02-23T18:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/689e56940ea93a25963acca3",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-372",
@@ -15453,6 +17607,19 @@
   "featured": false
  },
  {
+  "id": "evt-1731",
+  "title": "National Theatre Live: All My Sons",
+  "start": "2027-02-24T15:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25f25a5f9e73f52cfd3cbe",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-864",
   "title": "Max Davidson",
   "start": "2027-02-24T18:30:00-07:00",
@@ -15462,6 +17629,18 @@
   "price": "$40-$45",
   "url": "https://tickets.meowwolf.com/events/denver/",
   "source": "Meow Wolf Convergence Station",
+  "featured": false
+ },
+ {
+  "id": "evt-1089",
+  "title": "Denver Pioneers vs. Loyola Marymount (men's basketball)",
+  "start": "2027-02-24T19:00:00-07:00",
+  "venue": "Hamilton Gymnasium",
+  "neighborhood": "University Park, Denver",
+  "category": "Sports",
+  "price": "$13.50-$66.50",
+  "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2172",
+  "source": "Hamilton Gymnasium",
   "featured": false
  },
  {
@@ -15658,18 +17837,6 @@
   "source": "Buntport Theater",
   "featured": false,
   "allDay": true
- },
- {
-  "id": "evt-1092",
-  "title": "Denver Pioneers vs. San Diego (men's basketball)",
-  "start": "2027-02-27T17:00:00-07:00",
-  "venue": "Hamilton Gymnasium",
-  "neighborhood": "University Park, Denver",
-  "category": "Sports",
-  "price": "$13.50-$66.50",
-  "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2172",
-  "source": "Hamilton Gymnasium",
-  "featured": false
  },
  {
   "id": "evt-997",
@@ -15928,6 +18095,19 @@
   "featured": false
  },
  {
+  "id": "evt-1642",
+  "title": "Henry Fool",
+  "start": "2027-02-27T15:00:00-07:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/henry-fool",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-279",
   "title": "Floating Shelves Class",
   "start": "2027-02-27T16:00:00-07:00",
@@ -15940,6 +18120,44 @@
   "featured": false,
   "class": true,
   "end": "2027-02-27T21:00:00-07:00"
+ },
+ {
+  "id": "evt-1643",
+  "title": "Henry Fool",
+  "start": "2027-02-27T16:00:00-07:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/henry-fool",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1644",
+  "title": "Henry Fool",
+  "start": "2027-02-27T16:00:00-07:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/henry-fool",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1092",
+  "title": "Denver Pioneers vs. San Diego (men's basketball)",
+  "start": "2027-02-27T17:00:00-07:00",
+  "venue": "Hamilton Gymnasium",
+  "neighborhood": "University Park, Denver",
+  "category": "Sports",
+  "price": "$13.50-$66.50",
+  "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2172",
+  "source": "Hamilton Gymnasium",
+  "featured": false
  },
  {
   "id": "evt-098",
@@ -16177,6 +18395,19 @@
   "url": "https://tickets.meowwolf.com/events/denver/",
   "source": "Meow Wolf Convergence Station",
   "featured": false
+ },
+ {
+  "id": "evt-1739",
+  "title": "Rocky Horror Picture Show w/ Elusive Ingredient Shadowcast",
+  "start": "2027-02-27T22:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/66abd8e3812f2400a8261e5a",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-1249",
@@ -18322,6 +20553,19 @@
   "featured": false
  },
  {
+  "id": "evt-1634",
+  "title": "Gattaca",
+  "start": "2027-03-17T18:30:00-06:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/gattaca",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-423",
   "title": "Haken w/ Thank You Scientist, Einar Solberg (of Leprous)",
   "start": "2027-03-17T19:00:00-06:00",
@@ -18344,6 +20588,32 @@
   "url": "https://hi-dive.com/listing/the-body-cel-genesis/",
   "source": "Hi-Dive",
   "featured": false
+ },
+ {
+  "id": "evt-1635",
+  "title": "Gattaca",
+  "start": "2027-03-17T19:15:00-06:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/gattaca",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1636",
+  "title": "Gattaca",
+  "start": "2027-03-17T19:15:00-06:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/gattaca",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-387",
@@ -18591,6 +20861,45 @@
   "featured": false
  },
  {
+  "id": "evt-1704",
+  "title": "The End of Evangelion",
+  "start": "2027-03-19T21:30:00-06:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-end-of-evangelion",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1705",
+  "title": "The End of Evangelion",
+  "start": "2027-03-19T21:45:00-06:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-end-of-evangelion",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1706",
+  "title": "The End of Evangelion",
+  "start": "2027-03-19T21:45:00-06:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/the-end-of-evangelion",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-352",
   "title": "Jo Koy",
   "start": "2027-03-20T00:00:00-06:00",
@@ -18824,6 +21133,19 @@
   }
  },
  {
+  "id": "evt-1734",
+  "title": "National Theatre Live: Who's Afraid of Virginia Woolf?",
+  "start": "2027-03-21T12:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25f556b0d522c894d97de7",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-1330",
   "title": "Candlelight Celtic",
   "start": "2027-03-21T14:00:00-06:00",
@@ -19043,6 +21365,19 @@
   "source": "Arvada Center",
   "featured": false,
   "allDay": true
+ },
+ {
+  "id": "evt-1735",
+  "title": "National Theatre Live: Who's Afraid of Virginia Woolf?",
+  "start": "2027-03-24T15:00:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/6b25f556b0d522c894d97de7",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-021",
@@ -19409,6 +21744,19 @@
   }
  },
  {
+  "id": "evt-1740",
+  "title": "Rocky Horror Picture Show w/ Elusive Ingredient Shadowcast",
+  "start": "2027-03-27T22:30:00-07:00",
+  "venue": "Sie FilmCenter",
+  "neighborhood": "East Colfax",
+  "category": "Arts",
+  "price": null,
+  "url": "https://denverfilm.eventive.org/all_movies/66abd8e3812f2400a8261e5a",
+  "source": "denverfilm.org",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-518",
   "title": "David Kushner",
   "start": "2027-03-28T19:30:00-06:00",
@@ -19453,6 +21801,19 @@
   "featured": false
  },
  {
+  "id": "evt-1617",
+  "title": "Black Widow",
+  "start": "2027-03-29T10:00:00-06:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/black-widow",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-455",
   "title": "Midrift",
   "start": "2027-03-29T18:00:00-06:00",
@@ -19465,6 +21826,19 @@
   "featured": false
  },
  {
+  "id": "evt-1619",
+  "title": "Boogie Nights",
+  "start": "2027-03-29T18:00:00-06:00",
+  "venue": "Alamo Drafthouse Sloans Lake",
+  "neighborhood": "Sloan's Lake",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/boogie-nights",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
   "id": "evt-339",
   "title": "Def Leppard and Goo Goo Dolls",
   "start": "2027-03-29T19:00:00-06:00",
@@ -19475,6 +21849,32 @@
   "url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-denver-colorado-03-29-2027/event/1E00654788474904",
   "source": "Ball Arena",
   "featured": false
+ },
+ {
+  "id": "evt-1620",
+  "title": "Boogie Nights",
+  "start": "2027-03-29T19:15:00-06:00",
+  "venue": "Alamo Drafthouse Littleton",
+  "neighborhood": "Littleton",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/boogie-nights",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
+ },
+ {
+  "id": "evt-1621",
+  "title": "Boogie Nights",
+  "start": "2027-03-29T19:15:00-06:00",
+  "venue": "Alamo Drafthouse Westminster",
+  "neighborhood": "Westminster",
+  "category": "Arts",
+  "price": null,
+  "url": "https://drafthouse.com/denver/show/boogie-nights",
+  "source": "drafthouse.com",
+  "featured": false,
+  "film": true
  },
  {
   "id": "evt-549",
