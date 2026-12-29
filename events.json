@@ -2291,8 +2291,8 @@
   "neighborhood": "Central Platte Valley",
   "category": "Sports",
   "price": "From $64.00",
-  "url": "https://www.nba.com/nuggets/schedule",
-  "source": "NBA (via ESPN schedule)",
+  "url": "https://www.ticketmaster.com/denver-nuggets-v-new-york-knicks-denver-colorado-01-02-2027/event/1E00650BB7ACB903",
+  "source": "Ticketmaster (official Nuggets primary)",
   "featured": true
  },
  {
@@ -2338,9 +2338,9 @@
   "venue": "Red Rocks Amphitheatre",
   "neighborhood": "Morrison",
   "category": "Family",
-  "price": "$34.99-$59.99",
-  "url": "https://www.redrocksonline.com/events/",
-  "source": "Red Rocks",
+  "price": "From $34.99 per vehicle",
+  "url": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+  "source": "Christmas in Color (official ticketing)",
   "featured": true
  },
  {
