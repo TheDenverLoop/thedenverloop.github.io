@@ -135,7 +135,8 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 .ev .t{font:600 14px/1.2 var(--display);color:var(--mut)}.ev a.tt{font-weight:600;text-decoration:none}.ev a.tt:hover{text-decoration:underline}.ev .m{font-size:14px;color:var(--mut)}
 @media(max-width:560px){.ev{grid-template-columns:60px 1fr}.ev .badge{display:none}}
 .empty{padding:var(--s4);border:1px dashed var(--line);border-radius:var(--r);color:var(--mut);text-align:center}
-@media(prefers-reduced-motion:reduce){.trow{animation:none}}
+@media(prefers-reduced-motion:reduce){.trow{animation:none}.ticker{overflow-x:auto;scrollbar-width:thin;scrollbar-color:#ff8a5c transparent;-webkit-overflow-scrolling:touch;padding-bottom:10px}.ticker::-webkit-scrollbar{height:6px}.ticker::-webkit-scrollbar-thumb{background:#ff8a5c}}
+.ticker:hover .trow,.ticker:focus-within .trow{animation-play-state:paused}
 /* v4: save, my list, dates */
 .save{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;flex:none;transition:border-color .2s,background .2s}
 .save:hover{border-color:var(--ink)}.save svg{width:20px;height:20px}
