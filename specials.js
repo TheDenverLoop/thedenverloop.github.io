@@ -1,3 +1,4 @@
+var $id=function(i){var e=document.getElementById(i);if(e)return e;var w=document.createElement('div'),d=document.createElement(i==='fArea'?'select':i==='fBud'?'input':'div');d.id=i;w.appendChild(d);return d};
 /* Bar Specials & Deals. Reads specials.json; falls back to specials.sample.json (dev only, shown with a SAMPLE banner). */
 (function(){
 var TZ='America/Denver',DN=['sun','mon','tue','wed','thu','fri','sat'],DL={sun:'Sun',mon:'Mon',tue:'Tue',wed:'Wed',thu:'Thu',fri:'Fri',sat:'Sat'};
@@ -23,30 +24,30 @@ function card(r,n){var live=liveNow(r,n);
  '<div class="meta">'+esc(dayTxt(r))+(r.startTime?' · '+t12(r.startTime)+(r.endTime?' to '+t12(r.endTime):' to close'):'')+(r.neighborhood?' · '+esc(r.neighborhood):'')+'</div>'+
  '<div class="src">Verified '+vdate(r.lastVerified)+' · <a href="'+esc(safe(r.url))+'" target="_blank" rel="noopener">Source</a></div></article>'}
 function mini(r,n){var s=span(r);return '<li><b>'+esc(r.venue)+'</b> <span>'+esc(r.deal)+'</span> <em>'+(liveNow(r,n)?(r.endTime?'until '+t12(r.endTime):'until close'):t12(r.startTime))+(r.neighborhood?' · '+esc(r.neighborhood):'')+'</em></li>'}
-function teaser(){var el=document.getElementById('spTeaser');if(!el)return;var n=now();
+function teaser(){var el=$id('spTeaser');if(!el)return;var n=now();
  var a=rows.filter(function(r){return liveNow(r,n)}),b=rows.filter(function(r){return tonight(r,n)}).sort(function(x,y){return mins(x.startTime)-mins(y.startTime)});
  function col(t,l,e){return '<div class="sp-col"><h3>'+t+' <span class="sp-n">'+l.length+'</span></h3>'+(l.length?'<ul>'+l.slice(0,4).map(function(r){return mini(r,n)}).join('')+'</ul>':'<p class="mut">'+e+'</p>')+'</div>'}
  el.innerHTML=col('Happening now',a,'Nothing on right now. Check tonight\'s list.')+col('Tonight\'s specials',b,'No more specials listed for tonight.')}
-function chips(id,opts,cur,set){var el=document.getElementById(id);el.innerHTML=opts.map(function(o){return '<button class="chip" type="button" aria-pressed="'+(o[0]===cur)+'" data-v="'+esc(o[0])+'">'+esc(o[1])+'</button>'}).join('');
+function chips(id,opts,cur,set){var el=$id(id);el.innerHTML=opts.map(function(o){return '<button class="chip" type="button" aria-pressed="'+(o[0]===cur)+'" data-v="'+esc(o[0])+'">'+esc(o[1])+'</button>'}).join('');
  el.onclick=function(e){var b=e.target.closest('button');if(!b)return;set(b.dataset.v===cur&&cur!=='today'&&cur!==''?'':b.dataset.v)}}
-function list(){var n=now(),el=document.getElementById('spList');
+function list(){var n=now(),el=$id('spList');
  chips('spDay',[['today','Today'],['now','Now']].concat(DN.slice(1).concat(['sun']).map(function(d){return[d,DL[d]]})).concat([['any','Any day']]),fDay,function(v){fDay=v||'today';list()});
  chips('spType',[['','All']].concat(Object.keys(TYPES).filter(function(t){return rows.some(function(r){return r.type===t})}).map(function(t){return[t,TYPES[t]]})),fType,function(v){fType=v;list()});
- var sel=document.getElementById('spArea'),ar=rows.map(function(r){return r.neighborhood}).filter(Boolean).filter(function(v,i,a){return a.indexOf(v)===i}).sort();
+ var sel=$id('spArea'),ar=rows.map(function(r){return r.neighborhood}).filter(Boolean).filter(function(v,i,a){return a.indexOf(v)===i}).sort();
  sel.innerHTML='<option value="">All neighborhoods</option>'+ar.map(function(a){return '<option'+(a===fArea?' selected':'')+'>'+esc(a)+'</option>'}).join('');sel.onchange=function(){fArea=sel.value;list()};
  var di=fDay==='today'?n.d:DN.indexOf(fDay);
  var out=rows.filter(function(r){return(!fType||r.type===fType)&&(!fArea||r.neighborhood===fArea)&&(fDay==='any'||(fDay==='now'?liveNow(r,n):on(r,di)))})
   .sort(function(x,y){return (liveNow(y,n)-liveNow(x,n))||(mins(x.startTime)-mins(y.startTime))||String(x.venue).localeCompare(y.venue)});
- var rs=document.getElementById('spReset');rs.hidden=!(fType||fArea||fDay!=='today');rs.onclick=function(){fType='';fArea='';fDay='today';list()};
+ var rs=$id('spReset');rs.hidden=!(fType||fArea||fDay!=='today');rs.onclick=function(){fType='';fArea='';fDay='today';list()};
  el.innerHTML=out.length?out.map(function(r){return card(r,n)}).join(''):'<div class="empty" style="grid-column:1/-1">No specials match these filters yet.</div>'}
-function render(){var b=document.getElementById('spSample');if(b)b.hidden=!isSample;
- var sec=document.getElementById('specials'),tz=document.getElementById('spHome');
+function render(){var b=$id('spSample');if(b)b.hidden=!isSample;
+ var sec=$id('specials'),tz=$id('spHome');
  if(!rows.length){if(sec)sec.hidden=true;if(tz)tz.hidden=true;document.querySelectorAll('a[href="#specials"]').forEach(function(a){a.parentNode.tagName==='LI'?a.parentNode.hidden=true:a.hidden=true});return}
  teaser();list()}
 function load(u,n){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){if((n||0)<3)return new Promise(function(ok){setTimeout(ok,600*((n||0)+1))}).then(function(){return load(u,(n||0)+1)});throw e})}
 function ok(a){return (Array.isArray(a)?a:[]).filter(function(r){return r&&r.venue&&r.deal&&r.days})}
-load('specials.json').then(function(a){rows=ok(a).filter(function(r){return !r.sample})}).catch(function(){
- return load('specials.sample.json').then(function(a){rows=ok(a);isSample=rows.length>0}).catch(function(){rows=[]})
+load('/specials.json').then(function(a){rows=ok(a).filter(function(r){return !r.sample})}).catch(function(){
+ return load('/specials.sample.json').then(function(a){rows=ok(a);isSample=rows.length>0}).catch(function(){rows=[]})
 }).then(render);
 setInterval(function(){if(rows.length){teaser();if(fDay==='now'||fDay==='today')list()}},60000);
 })();

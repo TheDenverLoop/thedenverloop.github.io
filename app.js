@@ -1,3 +1,4 @@
+var $id=function(i){var e=document.getElementById(i);if(e)return e;var w=document.createElement('div'),d=document.createElement(i==='fArea'?'select':i==='fBud'?'input':'div');d.id=i;w.appendChild(d);return d};
 (function(){
 var TZ='America/Denver',SUB='https://thedenverloop.beehiiv.com/subscribe',DAY=864e5,KEY='tdl.mylist.v1';
 var ICON={Music:'i-music',Food:'i-food',Outdoors:'i-mtn',Free:'i-free',Family:'i-fam',Markets:'i-food',Sports:'i-pin',Arts:'i-pin'};
@@ -31,12 +32,12 @@ var byId={};
 function toggleSave(id){if(mine[id])delete mine[id];else if(byId[id])mine[id]=snap(byId[id]);persist();syncHearts();renderMine();toast(mine[id]?'Saved to My List':'Removed from My List')}
 function heart(e){var on=!!mine[e.id];return '<button class="save" type="button" data-save="'+esc(e.id)+'" aria-pressed="'+on+'" aria-label="'+(on?'Remove from':'Save to')+' My List: '+esc(e.title)+'"><svg aria-hidden="true"><use href="#'+(on?'i-heart':'i-heart-o')+'"/></svg></button>'}
 function syncHearts(){document.querySelectorAll('[data-save]').forEach(function(b){var on=!!mine[b.dataset.save];b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',(on?'Remove from':'Save to')+' My List: '+((byId[b.dataset.save]||{}).title||''));b.querySelector('use').setAttribute('href',on?'#i-heart':'#i-heart-o')});
- document.getElementById('mlCount').textContent=Object.keys(mine).length}
+ $id('mlCount').textContent=Object.keys(mine).length}
 document.addEventListener('click',function(ev){var b=ev.target.closest('[data-save]');if(b){ev.preventDefault();toggleSave(b.dataset.save)}});
-var tEl=document.getElementById('toast'),tT;function toast(m){tEl.textContent=m;tEl.classList.add('on');clearTimeout(tT);tT=setTimeout(function(){tEl.classList.remove('on')},1800)}
+var tEl=$id('toast'),tT;function toast(m){tEl.textContent=m;tEl.classList.add('on');clearTimeout(tT);tT=setTimeout(function(){tEl.classList.remove('on')},1800)}
 
 /* ---------- elements & state ---------- */
-var picks=document.getElementById('picksGrid'),list=document.getElementById('upList'),tk=document.getElementById('tk'),badge=document.getElementById('dataBadge'),note=document.getElementById('fNote'),dFrom=document.getElementById('dFrom'),dTo=document.getElementById('dTo');
+var picks=$id('picksGrid'),list=$id('upList'),tk=$id('tk'),badge=$id('dataBadge'),note=$id('fNote'),dFrom=$id('dFrom'),dTo=$id('dTo');
 var all=[],cat='',area='',from='',to='',preset='',pick=false;
 var qs=new URLSearchParams(location.search);
 function okDay(v){return /^\d{4}-\d{2}-\d{2}$/.test(v||'')?v:''}
@@ -53,9 +54,9 @@ function setRange(a,b){from=a||'';to=b||'';if(from&&to&&from>to){var x=from;from
 dFrom.addEventListener('change',function(){setRange(okDay(dFrom.value),to||okDay(dFrom.value))});
 dTo.addEventListener('change',function(){setRange(from||okDay(dTo.value),okDay(dTo.value))});
 function inRange(e){if(!from&&!to)return true;var a=from||'0000-01-01',b=to||'9999-12-31';return e._sd<=b&&e._ed>=a}
-function dateChips(){var P=presets(),el=document.getElementById('fDate'),cur='Any date';
+function dateChips(){var P=presets(),el=$id('fDate'),cur='Any date';
  Object.keys(P).forEach(function(k){if(P[k][0]===from&&P[k][1]===to)cur=k});if(pick||(cur==='Any date'&&(from||to)))cur='Pick dates';
- document.getElementById('fRange').hidden=cur!=='Pick dates';
+ $id('fRange').hidden=cur!=='Pick dates';
  el.innerHTML=['Any date'].concat(Object.keys(P),['Pick dates']).map(function(v){return '<button class="chip" type="button" aria-pressed="'+(v===cur)+'" data-v="'+esc(v)+'">'+esc(v)+'</button>'}).join('');
  el.onclick=function(ev){var b=ev.target.closest('button');if(!b)return;var v=b.dataset.v;if(v==='Pick dates'){pick=true;dateChips();dFrom.focus();return}pick=false;if(v==='Any date')setRange('','');else setRange(P[v][0],P[v][1])}}
 
@@ -66,7 +67,7 @@ function kid(e){return cls(e)+(e.soldOut?' <span class="clsb sold">Sold out</spa
 function meta(e){return whenLabel(e)+' · '+esc(e.venue)+(e.neighborhood?' · '+esc(e.neighborhood):'')}
 function imgOk(m){return m&&typeof m.src==='string'&&/^(img\/[\w\/.-]+|https:\/\/[^"'<>\s]+)$/.test(m.src)}
 function card(e){var c=COL[e.category]||'#2a2d3a',i=ICON[e.category]||'i-pin',m=e.image;
- var ph='<div class="ph" style="--c:'+c+'"><svg aria-hidden="true"><use href="#'+i+'"/></svg>'+(imgOk(m)?'<img src="'+esc(m.src)+'" alt="'+esc(m.alt||'')+'" loading="lazy" decoding="async" width="800" height="600" onerror="var c=this.nextSibling;if(c)c.remove();this.remove()">'+(m.credit?'<small class="cr">'+(m.sourceUrl?'<a href="'+esc(safeUrl(m.sourceUrl))+'" target="_blank" rel="noopener">'+esc(m.credit)+'</a>':esc(m.credit))+'</small>':''):'')+'</div>';
+ var ph='<div class="ph" style="--c:'+c+'"><svg aria-hidden="true"><use href="#'+i+'"/></svg>'+(imgOk(m)?'<img src="'+esc(/^img\//.test(m.src)?'/'+m.src:m.src)+'" alt="'+esc(m.alt||'')+'" loading="lazy" decoding="async" width="800" height="600" onerror="var c=this.nextSibling;if(c)c.remove();this.remove()">'+(m.credit?'<small class="cr">'+(m.sourceUrl?'<a href="'+esc(safeUrl(m.sourceUrl))+'" target="_blank" rel="noopener">'+esc(m.credit)+'</a>':esc(m.credit))+'</small>':''):'')+'</div>';
  return '<article class="pick">'+ph+'<div class="bd">'+heart(e)+'<span class="badge">'+esc(e.category)+(e.price?' · '+esc(e.price):' · Price TBA')+'</span><h3 style="margin-top:12px"><a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.title)+'</a>'+kid(e)+'</h3><div class="meta">'+meta(e)+'</div><div class="src">Source: <a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.source||'link')+'</a></div></div></article>'}
 function empty(msg){return '<div class="empty" style="grid-column:1/-1">'+msg+' <a href="'+SUB+'" target="_blank" rel="noopener">Get in the Loop</a> for this week\'s picks.</div>'}
 var AREAS=[['Downtown & Central',['Downtown','LoDo','Central Platte Valley','Golden Triangle','Capitol Hill','Cheesman Park','City Park','Five Points','Union Station','Ballpark','Uptown','Civic Center']],['North Denver',['RiNo','Globeville','Elyria-Swansea','Sunnyside','Jefferson Park','Commerce City','LoHi','Highlands','Berkeley','Tennyson']],['East & South',['Cherry Creek','Lowry','Belmar','Aurora','South Broadway','Washington Park','Baker','Englewood','Stapleton','Central Park']],['West & Foothills',['Golden','Lakewood','Morrison','Edgewater','Wheat Ridge','Arvada','Standley Lake','Evergreen']],['South Metro',['Littleton','Columbine','Highlands Ranch','Centennial','Lone Tree']],['Citywide',['Citywide']]];
@@ -75,36 +76,36 @@ function isCom(e){return e.category==='Comedy'||e.comedy===true}
 function catOk(e){return !cat||(cat==='Kids'?!!e.kids:cat==='Classes'?!!e['class']:cat==='Comedy'?isCom(e):e.category===cat)}
 function chips(el,vals,cur,set){el.innerHTML=vals.map(function(v){return '<button class="chip" type="button" aria-pressed="'+(v===cur)+'" data-v="'+esc(v)+'">'+esc(v)+'</button>'}).join('');
  el.onclick=function(ev){var b=ev.target.closest('button');if(!b)return;set(b.dataset.v===cur?'':b.dataset.v);syncUrl();renderList()}}
-(function(){var sel=document.getElementById('fArea'),fb=document.getElementById('fbar'),tg=document.getElementById('fToggle'),nav=document.querySelector('.nav');
+(function(){var sel=$id('fArea'),fb=$id('fbar'),tg=$id('fToggle'),nav=document.querySelector('.nav');
  sel.onchange=function(){area=sel.value;syncUrl();renderList()};
- var br=document.getElementById('fBud'),bt=document.getElementById('fTba');var bq=0;br.oninput=function(){bmax=BUD[+br.value];bsync();if(!bq)bq=requestAnimationFrame(function(){bq=0;syncUrl();renderList()})};bt.onchange=function(){btba=bt.checked;syncUrl();renderList()};bsync();
- document.getElementById('fReset').onclick=function(){cat='';area='';pick=false;bmax=-1;btba=true;bsync();setRange('','')};
+ var br=$id('fBud'),bt=$id('fTba');var bq=0;br.oninput=function(){bmax=BUD[+br.value];bsync();if(!bq)bq=requestAnimationFrame(function(){bq=0;syncUrl();renderList()})};bt.onchange=function(){btba=bt.checked;syncUrl();renderList()};bsync();
+ $id('fReset').onclick=function(){cat='';area='';pick=false;bmax=-1;btba=true;bsync();setRange('','')};
  tg.onclick=function(){var o=!fb.classList.contains('open');fb.classList.toggle('open',o);tg.setAttribute('aria-expanded',String(o));pad()};
  function top(){fb.style.top=(nav?nav.offsetHeight:0)+'px'}top();addEventListener('resize',top);
- var sent=document.getElementById('fSent'),was=null,h0=0;function pad(){fb.style.marginBottom='';if(!fb.classList.contains('stuck'))return;var mb=parseFloat(getComputedStyle(fb).marginBottom)||0,d=h0-fb.offsetHeight;if(d>0)fb.style.marginBottom=(mb+d)+'px'}function chk(){var st=matchMedia('(max-width:700px)').matches&&sent.getBoundingClientRect().top<(nav?nav.offsetHeight:0)-1;if(st===was)return;was=st;if(st)h0=fb.offsetHeight;fb.classList.toggle('stuck',st);if(!st)fb.classList.remove('open');pad();tg.setAttribute('aria-expanded',String(!st||fb.classList.contains('open')))}addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);chk()})();
-function bsync(){var br=document.getElementById('fBud'),bt=document.getElementById('fTba'),bv=document.getElementById('fBudV');if(!br)return;var i=BUD.indexOf(bmax);br.value=String(i);bv.textContent=bmax<0?'Any price':bmax===0?'Free only':'Up to '+BL[i];br.setAttribute('aria-valuetext',bv.textContent);bt.checked=btba;document.getElementById('fTbaW').hidden=bmax<0}
+ var sent=$id('fSent'),was=null,h0=0;function pad(){fb.style.marginBottom='';if(!fb.classList.contains('stuck'))return;var mb=parseFloat(getComputedStyle(fb).marginBottom)||0,d=h0-fb.offsetHeight;if(d>0)fb.style.marginBottom=(mb+d)+'px'}function chk(){var st=matchMedia('(max-width:700px)').matches&&sent.getBoundingClientRect().top<(nav?nav.offsetHeight:0)-1;if(st===was)return;was=st;if(st)h0=fb.offsetHeight;fb.classList.toggle('stuck',st);if(!st)fb.classList.remove('open');pad();tg.setAttribute('aria-expanded',String(!st||fb.classList.contains('open')))}addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);chk()})();
+function bsync(){var br=$id('fBud'),bt=$id('fTba'),bv=$id('fBudV');if(!br)return;var i=BUD.indexOf(bmax);br.value=String(i);bv.textContent=bmax<0?'Any price':bmax===0?'Free only':'Up to '+BL[i];br.setAttribute('aria-valuetext',bv.textContent);bt.checked=btba;$id('fTbaW').hidden=bmax<0}
 var PAGE=60,lim=60,lastSig=null;
 function renderList(){
  var cats=[...new Set(all.map(function(e){return e.category}).filter(Boolean))];if(all.some(isCom)&&cats.indexOf('Comedy')<0)cats.push('Comedy');cats.sort();if(all.some(function(e){return e.kids}))cats.push('Kids');if(all.some(function(e){return e['class']}))cats.push('Classes');
- chips(document.getElementById('fCat'),cats,cat,function(v){cat=v});dateChips();
- ['fCat','fDate'].forEach(function(id){var r=document.getElementById(id),b=r.querySelector('[aria-pressed=true]');if(b&&(b.offsetLeft+b.offsetWidth>r.scrollLeft+r.clientWidth||b.offsetLeft<r.scrollLeft))r.scrollLeft=b.offsetLeft-r.offsetLeft-12});
+ chips($id('fCat'),cats,cat,function(v){cat=v});dateChips();
+ ['fCat','fDate'].forEach(function(id){var r=$id(id),b=r.querySelector('[aria-pressed=true]');if(b&&(b.offsetLeft+b.offsetWidth>r.scrollLeft+r.clientWidth||b.offsetLeft<r.scrollLeft))r.scrollLeft=b.offsetLeft-r.offsetLeft-12});
  var cnt={};all.forEach(function(e){if(catOk(e)&&inRange(e)){var a=areaOf(e.neighborhood);cnt[a]=(cnt[a]||0)+1}});
  var names=AREAS.map(function(a){return a[0]}).concat(['Other']).filter(function(a){return cnt[a]||a===area});
- var sel=document.getElementById('fArea');sel.innerHTML='<option value="">All areas</option>'+names.map(function(a){return '<option value="'+esc(a)+'"'+(a===area?' selected':'')+'>'+esc(a)+' ('+(cnt[a]||0)+')</option>'}).join('');
- var n=(from||to?1:0)+(cat?1:0)+(area?1:0)+(bmax>=0?1:0);document.getElementById('fCount').textContent=n?String(n):'';document.getElementById('fToggle').setAttribute('aria-label','Filters'+(n?', '+n+' active':''));document.getElementById('fReset').hidden=!n;
+ var sel=$id('fArea');sel.innerHTML='<option value="">All areas</option>'+names.map(function(a){return '<option value="'+esc(a)+'"'+(a===area?' selected':'')+'>'+esc(a)+' ('+(cnt[a]||0)+')</option>'}).join('');
+ var n=(from||to?1:0)+(cat?1:0)+(area?1:0)+(bmax>=0?1:0);$id('fCount').textContent=n?String(n):'';$id('fToggle').setAttribute('aria-label','Filters'+(n?', '+n+' active':''));$id('fReset').hidden=!n;
  var ev=all.filter(function(e){return catOk(e)&&(!area||areaOf(e.neighborhood)===area)&&inRange(e)&&budOk(e)});
  note.innerHTML=(from||to)?'Showing '+ev.length+' event'+(ev.length===1?'':'s')+' '+(from===to?'on '+f(kDate(from),{weekday:'short',month:'short',day:'numeric'}):'from '+(from?f(kDate(from),{month:'short',day:'numeric'}):'now')+' to '+(to?f(kDate(to),{month:'short',day:'numeric'}):'later'))+'.':'';
- var c=document.getElementById('clrD');if(c)c.onclick=function(){setRange('','')};
+ var c=$id('clrD');if(c)c.onclick=function(){setRange('','')};
  if(!ev.length){list.innerHTML=empty(all.length?'No events match those filters.':'No upcoming events listed right now.');return}
  var sig=[cat,area,from,to,bmax,btba].join('|');if(sig!==lastSig){lim=PAGE;lastSig=sig}var total=ev.length;ev=ev.slice(0,lim);
  var t=today(),floor=from&&from>t?from:t,groups={},order=[];
  ev.forEach(function(e){var k=e._sd<floor?floor:e._sd;if(!groups[k]){groups[k]=[];order.push(k)}groups[k].push(e)});order.sort();
  list.innerHTML=order.map(function(k){return '<div class="day"><h3>'+f(kDate(k),{weekday:'long',month:'long',day:'numeric'})+'</h3>'+groups[k].map(function(e){
   return '<div class="ev"><div class="t">'+timeLabel(e)+'</div><div><a class="tt" href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.title)+'</a>'+kid(e)+'<div class="m">'+esc(e.venue)+(e.neighborhood?' · '+esc(e.neighborhood):'')+(e.price?' · '+esc(e.price):' · <span class="tba">Price TBA</span>')+' · <a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.source||'source')+'</a></div></div><span class="badge">'+esc(e.category)+'</span>'+heart(e)+'</div>'}).join('')+'</div>'}).join('')+(total>lim?'<div class="more"><button class="btn btn-s" type="button" id="upMore">Show more events ('+(total-lim)+' left)</button></div>':'');
- var mb=document.getElementById('upMore');if(mb)mb.onclick=function(){lim+=PAGE;renderList();if(typeof syncHearts==='function')syncHearts()}}
+ var mb=$id('upMore');if(mb)mb.onclick=function(){lim+=PAGE;renderList();if(typeof syncHearts==='function')syncHearts()}}
 
 /* ---------- kids & families ---------- */
-var kFree=document.getElementById('kFree'),kMade=document.getElementById('kMade'),kNote=document.getElementById('kNote');
+var kFree=$id('kFree'),kMade=$id('kMade'),kNote=$id('kNote');
 function kRow(e){return '<div class="ev"><div class="t">'+(e.allDay&&e._sd!==e._ed?timeLabel(e):f(e.allDay?kDate(e._sd):new Date(e._s),{month:'short',day:'numeric'})+'<br>'+timeLabel(e))+'</div><div><a class="tt" href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.title)+'</a><div class="m">'+esc(e.venue)+(e.neighborhood?' · '+esc(e.neighborhood):'')+' · <a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.source||'source')+'</a></div></div>'+(e.ages?'<span class="badge age">'+esc(e.ages)+'</span>':'<span></span>')+heart(e)+'</div>'}
 function renderKids(){var fr=all.filter(function(e){return e.freeDay&&inRange(e)}),md=all.filter(function(e){return e.kids&&!e.freeDay&&inRange(e)});
  kNote.textContent=(from||to)?'Matching your dates above.':'';
@@ -112,13 +113,13 @@ function renderKids(){var fr=all.filter(function(e){return e.freeDay&&inRange(e)
  kMade.innerHTML=md.length?md.map(kRow).join(''):'<div class="empty">No kids events listed'+((from||to)?' for these dates':' right now')+'. Check back Thursday.</div>'}
 
 /* ---------- my list ---------- */
-var mlBody=document.getElementById('mlBody');
+var mlBody=$id('mlBody');
 function mineEvents(){return Object.keys(mine).map(function(id){var m=mine[id],e=norm({id:id,title:m.t,start:m.s,end:m.e,allDay:m.a,venue:m.v,neighborhood:m.h,url:m.u,source:m.src,category:m.c});return e?Object.assign(e,{done:!!m.done}):null}).filter(Boolean).sort(function(a,b){return a._s-b._s})}
 function mi(e){return '<div class="mi'+(e.done?' done':'')+'"><label class="chk"><input type="checkbox" data-done="'+esc(e.id)+'"'+(e.done?' checked':'')+'>Been there</label><div><a class="tt" href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.title)+'</a><div class="when">'+whenLabel(e)+' · '+esc(e.venue)+'</div><button class="lnk" type="button" data-cal="'+esc(e.id)+'">Add to calendar</button></div>'+heart(e)+'</div>'}
 function renderMine(){var ev=mineEvents(),now=Date.now(),todo=[],done=[],missed=[];
  ev.forEach(function(e){(e.done?done:e._e<now?missed:todo).push(e)});
- var n=ev.length,d=done.length;document.getElementById('mlProg').textContent=d+' of '+n+' done';document.getElementById('mlBar').style.width=(n?Math.round(d/n*100):0)+'%';
- document.getElementById('mlCount').textContent=n;
+ var n=ev.length,d=done.length;$id('mlProg').textContent=d+' of '+n+' done';$id('mlBar').style.width=(n?Math.round(d/n*100):0)+'%';
+ $id('mlCount').textContent=n;
  if(!n){mlBody.innerHTML='<div class="empty">Nothing saved yet. Tap the heart on any event above to build your list.</div>';return}
  function sec(t,a,m){return '<div class="ml-sec"><h3>'+t+' ('+a.length+')</h3>'+(a.length?a.map(mi).join(''):'<p class="mut" style="margin:12px 0 0">'+m+'</p>')+'</div>'}
  mlBody.innerHTML=sec('To do',todo,'All caught up.')+sec('Done',done,'Tick "Been there" after you go.')+(missed.length?sec('Missed',missed,''):'')}
@@ -138,10 +139,10 @@ function buildIcs(ev,name){var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//The
 function download(name,blob){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1000)}
 function utc(ms){return new Date(ms).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}
 function fold(l){var o='';while(l.length>74){o+=l.slice(0,74)+'\r\n ';l=l.slice(74)}return o+l}
-document.getElementById('mlIcs').onclick=function(){var ev=mineEvents();if(!ev.length){toast('Save some events first');return}download('denver-loop-my-list.ics',new Blob([buildIcs(ev,'The Denver Loop - My List')],{type:'text/calendar'}));toast('Calendar file downloaded')};
+$id('mlIcs').onclick=function(){var ev=mineEvents();if(!ev.length){toast('Save some events first');return}download('denver-loop-my-list.ics',new Blob([buildIcs(ev,'The Denver Loop - My List')],{type:'text/calendar'}));toast('Calendar file downloaded')};
 mlBody.addEventListener('click',function(ev){var b=ev.target.closest('[data-cal]');if(!b)return;var e=mineEvents().filter(function(x){return x.id===b.dataset.cal})[0];if(e)download(e.id+'.ics',new Blob([buildIcs([e],e.title)],{type:'text/calendar'}))});
-document.getElementById('mlPrint').onclick=function(){if(!Object.keys(mine).length){toast('Save some events first');return}document.body.classList.add('printing');window.print();setTimeout(function(){document.body.classList.remove('printing')},500)};
-document.getElementById('mlImg').onclick=function(){var ev=mineEvents();if(!ev.length){toast('Save some events first');return}
+$id('mlPrint').onclick=function(){if(!Object.keys(mine).length){toast('Save some events first');return}document.body.classList.add('printing');window.print();setTimeout(function(){document.body.classList.remove('printing')},500)};
+$id('mlImg').onclick=function(){var ev=mineEvents();if(!ev.length){toast('Save some events first');return}
  var now=Date.now(),W=1080,P=72,rowH=112,rows=ev.length,H=P*2+220+rows*rowH+80,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');
  x.fillStyle='#f7f4ee';x.fillRect(0,0,W,H);x.save();x.translate(P,P);x.scale(.056,.056);x.save();x.translate(500,500);x.rotate(-25*Math.PI/180);x.setLineDash([1800,273]);x.lineCap='round';x.strokeStyle='#e8572a';x.lineWidth=80;x.beginPath();x.arc(0,0,330,0,2*Math.PI);x.stroke();x.restore();x.fillStyle='#e8572a';x.beginPath();x.arc(736,266,40,0,7);x.fill();x.fillStyle='#0b2545';x.strokeStyle='#0b2545';x.lineWidth=26;x.lineJoin='round';x.beginPath();x.moveTo(250,625);x.lineTo(405,420);x.lineTo(468,500);x.lineTo(568,352);x.lineTo(750,625);x.closePath();x.fill();x.stroke();x.restore();x.setLineDash([]);
  x.font='700 40px "Inter Tight",system-ui,sans-serif';x.fillText('The Denver Loop',P+76,P+42);
@@ -154,8 +155,8 @@ document.getElementById('mlImg').onclick=function(){var ev=mineEvents();if(!ev.l
  x.fillStyle='#4f5b6e';x.font='400 24px Inter,system-ui,sans-serif';x.fillText('thedenverloop.com',P,H-P+10);
  c.toBlob(function(b){var file=new File([b],'denver-loop-my-list.png',{type:'image/png'});
   if(navigator.canShare&&navigator.canShare({files:[file]})&&/Mobi|Android|iPhone/i.test(navigator.userAgent)){navigator.share({files:[file],title:'My Denver Loop list'}).catch(function(){download(file.name,b)})}else download(file.name,b);toast('Image saved')},'image/png')};
-document.getElementById('mlShare').onclick=function(){var ids=Object.keys(mine);if(!ids.length){toast('Save some events first');return}
- var u=new URL(location.href);u.search='';u.hash='mylist';u.searchParams.set('list',ids.join(','));var s=u.toString();
+$id('mlShare').onclick=function(){var ids=Object.keys(mine);if(!ids.length){toast('Save some events first');return}
+ var u=new URL(location.href);u.pathname='/my-list/';u.search='';u.hash='';u.searchParams.set('list',ids.join(','));var s=u.toString();
  if(navigator.share){navigator.share({title:'My Denver Loop list',url:s}).catch(function(){})}
  else if(navigator.clipboard){navigator.clipboard.writeText(s).then(function(){toast('Share link copied')},function(){prompt('Copy this link',s)})}else prompt('Copy this link',s)};
 function importShared(){var ids=(qs.get('list')||'').split(',').map(function(x){return x.trim()}).filter(function(x){return /^[\w-]{1,64}$/.test(x)});if(!ids.length)return;
@@ -177,11 +178,11 @@ function render(data){var now=Date.now();byId={};
  var t=all.slice(0,12).map(function(e){return '<a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener"><b>'+(e.allDay&&e._sd<today()?'Now':f(new Date(e._s),{weekday:'short'}))+'</b> '+esc(e.title)+'</a>'}).join('');
  if(t){tk.innerHTML=t+t;tk.parentNode.hidden=false}else tk.parentNode.hidden=true;
  dFrom.value=from;dTo.value=to;renderList();renderKids();renderMine();importShared();syncHearts();
- var view=qs.get('view');if(view==='kids'&&!location.hash)document.getElementById('kids').scrollIntoView();else if((from||to)&&!location.hash)document.getElementById('upcoming').scrollIntoView()}
-function getEv(n){return fetch('events.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){if(n>0)return new Promise(function(ok){setTimeout(ok,600)}).then(function(){return getEv(n-1)});throw e})}getEv(2).then(render).catch(function(){render([])});
+ var view=qs.get('view');if(view==='kids'&&!location.hash)$id('kids').scrollIntoView();else if((from||to)&&!location.hash)$id('upcoming').scrollIntoView()}
+function getEv(n){return fetch('/events.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){if(n>0)return new Promise(function(ok){setTimeout(ok,600)}).then(function(){return getEv(n-1)});throw e})}getEv(2).then(render).catch(function(){render([])});
 })();
-if('serviceWorker' in navigator&&location.protocol!=='file:'){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
-(function(){var ios=/iPhone|iPad|iPod/.test(navigator.userAgent),standalone=navigator.standalone||matchMedia('(display-mode: standalone)').matches,h=document.getElementById('a2hs');
+if('serviceWorker' in navigator&&location.protocol!=='file:'){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}
+(function(){var ios=/iPhone|iPad|iPod/.test(navigator.userAgent),standalone=navigator.standalone||matchMedia('(display-mode: standalone)').matches,h=$id('a2hs');
  if(!h||standalone)return;try{if(localStorage.getItem('tdl.a2hs'))return}catch(x){}var dp,ok=false,visits=0;try{if(!sessionStorage.getItem('tdl.s')){sessionStorage.setItem('tdl.s','1');localStorage.setItem('tdl.v',String((+localStorage.getItem('tdl.v')||0)+1))}visits=+localStorage.getItem('tdl.v')||0}catch(x){}
  function show(){if(!ok)return;if(ios||dp)h.hidden=false}function arm(){ok=true;show()}if(visits>=2)arm();else addEventListener('scroll',function sc(){if(scrollY>900){removeEventListener('scroll',sc);arm()}},{passive:true});addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;h.querySelector('p').textContent='Install The Denver Loop on your phone for quick access to My List.';h.querySelector('.go').hidden=false;show()});
  h.querySelector('.go').onclick=function(){if(dp){dp.prompt();dp=null;h.hidden=true}};h.querySelector('.x').onclick=function(){h.hidden=true;try{localStorage.setItem('tdl.a2hs','1')}catch(x){}};
