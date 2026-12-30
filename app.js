@@ -11,18 +11,20 @@ function dk(d){return isoF.format(d)} // YYYY-MM-DD in Denver
 function addDays(k,n){var d=new Date(k+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
 function dow(k){return new Date(k+'T12:00:00Z').getUTCDay()}
 function kDate(k){return new Date(k+'T19:00:00Z')} // noon Denver, for labels
+var TBA_IDS={'evt-400':1}; // placeholder times shown as Time TBA
 function dayEnd(k){var n=addDays(k,1),g=Date.parse(n+'T07:00:00Z');return dk(new Date(g-1))===k?g:Date.parse(n+'T06:00:00Z')} // midnight Denver after day k
 // normalize: startMs, endMs (exclusive visibility end), sDay, eDay
 function norm(e){var s=Date.parse(e.start);if(isNaN(s))return null;var sd=dk(new Date(s)),ed,end;
  if(e.allDay){ed=e.end?dk(new Date(Date.parse(e.end))):sd;end=Date.parse(addDays(ed,1)+'T07:00:00Z')}
  else{end=e.end?Date.parse(e.end):dayEnd(sd);ed=dk(new Date(e.end?Date.parse(e.end):s))}
  if(isNaN(end))end=dayEnd(sd);
- return Object.assign({},e,{_s:s,_e:end,_sd:sd,_ed:ed})}
+ var tba=!e.allDay&&(e.timeTBA||TBA_IDS[e.id]||/T00:00(:00)?([+-]|Z|$)/.test(e.start));if(tba&&!e.end)end=dayEnd(sd);
+ return Object.assign({},e,{_s:s,_e:end,_sd:sd,_ed:ed,_tba:tba})}
 function rangeLabel(sd,ed){var a=kDate(sd),b=kDate(ed);if(sd===ed)return f(a,{month:'short',day:'numeric'});
  return f(a,{month:'short',day:'numeric'})+' to '+(sd.slice(0,7)===ed.slice(0,7)?f(b,{day:'numeric'}):f(b,{month:'short',day:'numeric'}))}
-function timeLabel(e){if(e.allDay)return e._sd===e._ed?'All day':rangeLabel(e._sd,e._ed);return f(new Date(e._s),{hour:'numeric',minute:'2-digit'})}
+function timeLabel(e){if(e._tba)return 'Time TBA';if(e.allDay)return e._sd===e._ed?'All day':rangeLabel(e._sd,e._ed);return f(new Date(e._s),{hour:'numeric',minute:'2-digit'})}
 function whenLabel(e){if(e.allDay)return e._sd===e._ed?f(kDate(e._sd),{weekday:'short',month:'short',day:'numeric'})+' · All day':rangeLabel(e._sd,e._ed);
- return f(new Date(e._s),{weekday:'short',month:'short',day:'numeric'})+' · '+f(new Date(e._s),{hour:'numeric',minute:'2-digit'})}
+ return f(new Date(e._s),{weekday:'short',month:'short',day:'numeric'})+' · '+(e._tba?'Time TBA':f(new Date(e._s),{hour:'numeric',minute:'2-digit'}))}
 
 /* ---------- my list storage (device only) ---------- */
 function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||'{}');return v&&typeof v==='object'?v:{}}catch(x){return{}}}
@@ -133,7 +135,7 @@ var locF=new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-di
 function den(ms){var p={};locF.formatToParts(new Date(ms)).forEach(function(x){p[x.type]=x.value});return p.year+p.month+p.day+'T'+p.hour+p.minute+p.second}
 function buildIcs(ev,name){var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//The Denver Loop//My List//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:'+icsEsc(name),'X-WR-TIMEZONE:America/Denver'].concat(VTZ);
  ev.forEach(function(e){L.push('BEGIN:VEVENT','UID:'+icsEsc(e.id)+'@thedenverloop.com','DTSTAMP:'+utc(Date.now()));
-  if(e.allDay){L.push('DTSTART;VALUE=DATE:'+e._sd.replace(/-/g,''),'DTEND;VALUE=DATE:'+addDays(e._ed,1).replace(/-/g,''))}
+  if(e.allDay||e._tba){L.push('DTSTART;VALUE=DATE:'+e._sd.replace(/-/g,''),'DTEND;VALUE=DATE:'+addDays(e._ed,1).replace(/-/g,''))}
   else{var thru='';L.push('DTSTART;TZID=America/Denver:'+den(e._s));if(e.end&&!isNaN(Date.parse(e.end))){var ds=den(e._s),de=den(Date.parse(e.end));if(de.slice(0,8)!==ds.slice(0,8)){var de2=ds.slice(0,8)+de.slice(8);if(de2<=ds)de2=ds.slice(0,9)+'235900';L.push('DTEND;TZID=America/Denver:'+de2);var thru='Runs through '+de.slice(4,6)+'/'+de.slice(6,8)+'/'+de.slice(0,4)+'. '}else L.push('DTEND;TZID=America/Denver:'+de)}}
   L.push('SUMMARY:'+icsEsc(e.title),'LOCATION:'+icsEsc(e.venue));if(/^https?:/.test(e.url||''))L.push('URL:'+e.url,'DESCRIPTION:'+icsEsc((typeof thru!=='undefined'&&thru?thru:'')+'Source: '+e.url+' (check details with the organizer before you go)'));L.push('END:VEVENT')});
  L.push('END:VCALENDAR');return L.map(fold).join('\r\n')+'\r\n'}
