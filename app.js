@@ -23,7 +23,7 @@ function norm(e){var s=Date.parse(e.start);if(isNaN(s))return null;var sd=dk(new
 function rangeLabel(sd,ed){var a=kDate(sd),b=kDate(ed);if(sd===ed)return f(a,{month:'short',day:'numeric'});
  return f(a,{month:'short',day:'numeric'})+' to '+(sd.slice(0,7)===ed.slice(0,7)?f(b,{day:'numeric'}):f(b,{month:'short',day:'numeric'}))}
 function timeLabel(e){if(e._tba)return 'Time TBA';if(e.allDay)return e._sd===e._ed?'All day':rangeLabel(e._sd,e._ed);return f(new Date(e._s),{hour:'numeric',minute:'2-digit'})}
-function whenLabel(e){if(e.allDay)return e._sd===e._ed?f(kDate(e._sd),{weekday:'short',month:'short',day:'numeric'})+' · All day':rangeLabel(e._sd,e._ed);
+function whenLabel(e){if(e._s<Date.parse(dk(new Date())+'T00:00:00'+(e.start.match(/[+-]\d\d:\d\d$/)||['-07:00'])[0])&&e._e>Date.now()&&e._ed>dk(new Date(e._s)))return 'Now · through '+f(kDate(e._ed),{weekday:'short',month:'short',day:'numeric'});if(e.allDay)return e._sd===e._ed?f(kDate(e._sd),{weekday:'short',month:'short',day:'numeric'})+' · All day':rangeLabel(e._sd,e._ed);
  return f(new Date(e._s),{weekday:'short',month:'short',day:'numeric'})+' · '+(e._tba?'Time TBA':f(new Date(e._s),{hour:'numeric',minute:'2-digit'}))}
 
 /* ---------- my list storage (device only) ---------- */
