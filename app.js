@@ -11,11 +11,12 @@ function dk(d){return isoF.format(d)} // YYYY-MM-DD in Denver
 function addDays(k,n){var d=new Date(k+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
 function dow(k){return new Date(k+'T12:00:00Z').getUTCDay()}
 function kDate(k){return new Date(k+'T19:00:00Z')} // noon Denver, for labels
+function dayEnd(k){var n=addDays(k,1),g=Date.parse(n+'T07:00:00Z');return dk(new Date(g-1))===k?g:Date.parse(n+'T06:00:00Z')} // midnight Denver after day k
 // normalize: startMs, endMs (exclusive visibility end), sDay, eDay
 function norm(e){var s=Date.parse(e.start);if(isNaN(s))return null;var sd=dk(new Date(s)),ed,end;
  if(e.allDay){ed=e.end?dk(new Date(Date.parse(e.end))):sd;end=Date.parse(addDays(ed,1)+'T07:00:00Z')}
- else{end=e.end?Date.parse(e.end):s+3*36e5;ed=dk(new Date(e.end?Date.parse(e.end):s))}
- if(isNaN(end))end=s+3*36e5;
+ else{end=e.end?Date.parse(e.end):dayEnd(sd);ed=dk(new Date(e.end?Date.parse(e.end):s))}
+ if(isNaN(end))end=dayEnd(sd);
  return Object.assign({},e,{_s:s,_e:end,_sd:sd,_ed:ed})}
 function rangeLabel(sd,ed){var a=kDate(sd),b=kDate(ed);if(sd===ed)return f(a,{month:'short',day:'numeric'});
  return f(a,{month:'short',day:'numeric'})+' to '+(sd.slice(0,7)===ed.slice(0,7)?f(b,{day:'numeric'}):f(b,{month:'short',day:'numeric'}))}
@@ -115,14 +116,14 @@ function renderKids(){var fr=all.filter(function(e){return e.freeDay&&inRange(e)
 /* ---------- my list ---------- */
 var mlBody=$id('mlBody');
 function mineEvents(){return Object.keys(mine).map(function(id){var m=mine[id],e=norm({id:id,title:m.t,start:m.s,end:m.e,allDay:m.a,venue:m.v,neighborhood:m.h,url:m.u,source:m.src,category:m.c});return e?Object.assign(e,{done:!!m.done}):null}).filter(Boolean).sort(function(a,b){return a._s-b._s})}
-function mi(e){return '<div class="mi'+(e.done?' done':'')+'"><label class="chk"><input type="checkbox" data-done="'+esc(e.id)+'"'+(e.done?' checked':'')+'>Been there</label><div><a class="tt" href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.title)+'</a><div class="when">'+whenLabel(e)+' · '+esc(e.venue)+'</div><button class="lnk" type="button" data-cal="'+esc(e.id)+'">Add to calendar</button></div>'+heart(e)+'</div>'}
+function mi(e){var pa=!e.done&&e._e<=Date.now();return '<div class="mi'+(e.done?' done':'')+(pa?' past':'')+'">'+(pa?'<span class="pastTag">Past</span>':'')+'<label class="chk"><input type="checkbox" data-done="'+esc(e.id)+'"'+(e.done?' checked':'')+'>Been there</label><div><a class="tt" href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.title)+'</a><div class="when">'+whenLabel(e)+' · '+esc(e.venue)+'</div><button class="lnk" type="button" data-cal="'+esc(e.id)+'">Add to calendar</button></div>'+heart(e)+'</div>'}
 function renderMine(){var ev=mineEvents(),now=Date.now(),todo=[],done=[],missed=[];
- ev.forEach(function(e){(e.done?done:e._e<now?missed:todo).push(e)});
+ ev.forEach(function(e){(e.done?done:e._e<=now?missed:todo).push(e)});
  var n=ev.length,d=done.length;$id('mlProg').textContent=d+' of '+n+' done';$id('mlBar').style.width=(n?Math.round(d/n*100):0)+'%';
  $id('mlCount').textContent=n;
  if(!n){mlBody.innerHTML='<div class="empty">Nothing saved yet. Tap the heart on any event above to build your list.</div>';return}
  function sec(t,a,m){return '<div class="ml-sec"><h3>'+t+' ('+a.length+')</h3>'+(a.length?a.map(mi).join(''):'<p class="mut" style="margin:12px 0 0">'+m+'</p>')+'</div>'}
- mlBody.innerHTML=sec('To do',todo,'All caught up.')+sec('Done',done,'Tick "Been there" after you go.')+(missed.length?sec('Missed',missed,''):'')}
+ mlBody.innerHTML=sec('To do',todo,'All caught up.')+sec('Done',done,'Tick "Been there" after you go.')+(missed.length?sec('Past',missed,''):'')}
 mlBody.addEventListener('change',function(ev){var c=ev.target.closest('[data-done]');if(!c||!mine[c.dataset.done])return;mine[c.dataset.done].done=c.checked;persist();renderMine()});
 
 /* ---------- export .ics + share ---------- */
@@ -139,7 +140,7 @@ function buildIcs(ev,name){var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//The
 function download(name,blob){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1000)}
 function utc(ms){return new Date(ms).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}
 function fold(l){var o='';while(l.length>74){o+=l.slice(0,74)+'\r\n ';l=l.slice(74)}return o+l}
-$id('mlIcs').onclick=function(){var ev=mineEvents();if(!ev.length){toast('Save some events first');return}download('denver-loop-my-list.ics',new Blob([buildIcs(ev,'The Denver Loop - My List')],{type:'text/calendar'}));toast('Calendar file downloaded')};
+$id('mlIcs').onclick=function(){var ev=mineEvents().filter(function(x){return x._e>Date.now()});if(!ev.length){toast('No upcoming saved events');return}download('denver-loop-my-list.ics',new Blob([buildIcs(ev,'The Denver Loop - My List')],{type:'text/calendar'}));toast('Calendar file downloaded')};
 mlBody.addEventListener('click',function(ev){var b=ev.target.closest('[data-cal]');if(!b)return;var e=mineEvents().filter(function(x){return x.id===b.dataset.cal})[0];if(e)download(e.id+'.ics',new Blob([buildIcs([e],e.title)],{type:'text/calendar'}))});
 $id('mlPrint').onclick=function(){if(!Object.keys(mine).length){toast('Save some events first');return}document.body.classList.add('printing');window.print();setTimeout(function(){document.body.classList.remove('printing')},500)};
 $id('mlImg').onclick=function(){var ev=mineEvents();if(!ev.length){toast('Save some events first');return}
@@ -151,7 +152,7 @@ $id('mlImg').onclick=function(){var ev=mineEvents();if(!ev.length){toast('Save s
  ev.forEach(function(e,i){var y=P+250+i*rowH;x.strokeStyle='#e2dcd1';x.lineWidth=2;x.beginPath();x.moveTo(P,y);x.lineTo(W-P,y);x.stroke();
   x.strokeStyle=e.done?'#b3401a':'#4f5b6e';x.lineWidth=3;x.strokeRect(P,y+30,36,36);if(e.done){x.fillStyle='#b3401a';x.fillRect(P,y+30,36,36);x.strokeStyle='#fff';x.lineWidth=5;x.beginPath();x.moveTo(P+8,y+48);x.lineTo(P+16,y+57);x.lineTo(P+29,y+39);x.stroke()}
   var t=e.title.length>44?e.title.slice(0,43)+'…':e.title;x.fillStyle=e.done?'#4f5b6e':'#0b2545';x.font='600 34px Inter,system-ui,sans-serif';x.fillText(t,P+64,y+52);
-  x.fillStyle='#4f5b6e';x.font='400 26px Inter,system-ui,sans-serif';var m=whenLabel(e).replace(/&[a-z#0-9]+;/g,'')+' · '+e.venue+(e._e<now&&!e.done?' · Missed':'');x.fillText(m.length>70?m.slice(0,69)+'…':m,P+64,y+92)});
+  x.fillStyle='#4f5b6e';x.font='400 26px Inter,system-ui,sans-serif';var m=whenLabel(e).replace(/&[a-z#0-9]+;/g,'')+' · '+e.venue+(e._e<now&&!e.done?' · Past':'');x.fillText(m.length>70?m.slice(0,69)+'…':m,P+64,y+92)});
  x.fillStyle='#4f5b6e';x.font='400 24px Inter,system-ui,sans-serif';x.fillText('thedenverloop.com',P,H-P+10);
  c.toBlob(function(b){var file=new File([b],'denver-loop-my-list.png',{type:'image/png'});
   if(navigator.canShare&&navigator.canShare({files:[file]})&&/Mobi|Android|iPhone/i.test(navigator.userAgent)){navigator.share({files:[file],title:'My Denver Loop list'}).catch(function(){download(file.name,b)})}else download(file.name,b);toast('Image saved')},'image/png')};
@@ -170,7 +171,7 @@ function render(data){var now=Date.now();byId={};
  var raw=(Array.isArray(data)?data:[]).filter(function(e){return e&&e.title&&e.start}).map(norm).filter(Boolean);
  raw.forEach(function(e){if(e.id)byId[e.id]=e;e._p=minPrice(e.price)});
  Object.keys(mine).forEach(function(id){if(byId[id]){var d=mine[id].done;mine[id]=snap(byId[id]);mine[id].done=d}});persist();
- all=raw.filter(function(e){return e._e>=now}).sort(function(a,b){return a._s-b._s});
+ all=raw.filter(function(e){return e._e>now}).sort(function(a,b){return a._s-b._s});
  var real=all.some(function(e){return !/^TEST\b/.test(e.title)});
  badge.textContent=!all.length?'No events yet':real?'Updated weekly':'Test data · not real events';
  var fe=all.filter(function(e){return e.featured});if(!fe.length)fe=all;fe=fe.slice(0,4);
