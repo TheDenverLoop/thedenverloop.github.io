@@ -8,6 +8,8 @@ var TBA_IDS={'evt-400':1};
 function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function dk(ms){return isoF.format(new Date(ms))}
 var evs=[],byDay={},chosen={};
+function saved(){try{return JSON.parse(localStorage.getItem('tdl.mylist.v1')||'{}')||{}}catch(x){return {}}}
+function preset(day){chosen={};var m=saved();(byDay[day]||[]).forEach(function(e){if(m[e.id])chosen[e.id]=true})}
 function dirUrl(a,b){return 'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(a)+'&destination='+encodeURIComponent(b)+'&travelmode=driving'}
 function where(e){return [e.venue,e.neighborhood].filter(Boolean).join(', ')+', CO'}
 function prep(e){var s=Date.parse(e.start);if(isNaN(s))return null;var tba=!e.allDay&&!!(e.timeTBA||TBA_IDS[e.id]||/T00:00(:00)?([+-]|Z|$)/.test(e.start));
@@ -22,7 +24,7 @@ function render(){var day=document.getElementById('planDay').value,list=document
  list.querySelectorAll('input').forEach(function(i){i.addEventListener('change',function(){chosen[i.value]=i.checked;if(!i.checked)delete chosen[i.value]})})}
 function build(){var day=document.getElementById('planDay').value,out=document.getElementById('planOut');
  var sel=(byDay[day]||[]).filter(function(e){return chosen[e.id]});
- if(sel.length<1){out.innerHTML='<p class="pl-m">Select at least one event.</p>';return}
+ if(sel.length<1){out.innerHTML='<p class="pl-m">Select at least one event. Events saved in My List for this date are ticked automatically.</p>';return}
  var timed=sel.filter(function(e){return !e.tba}).sort(function(a,b){return a.s-b.s||a.e-b.e}),tbaL=sel.filter(function(e){return e.tba});
  var h='<ol class="pl-tl">',prev=null,notes=[];
  timed.forEach(function(e,i){
@@ -41,7 +43,8 @@ fetch('/events.json',{cache:'no-cache'}).then(function(r){return r.json()}).then
  d.forEach(function(e){var p=prep(e);if(!p)return;(byDay[p.day]=byDay[p.day]||[]).push(p);evs.push(p)});
  var days=Object.keys(byDay).sort(),sel=document.getElementById('planDay');
  sel.innerHTML='<option value="">Choose a date</option>'+days.map(function(k){return '<option value="'+k+'">'+k+'</option>'}).join('');
- sel.addEventListener('change',function(){chosen={};render();document.getElementById('planOut').innerHTML=''});
+ sel.addEventListener('change',function(){preset(sel.value);render();document.getElementById('planOut').innerHTML=''});
  document.getElementById('planBuild').addEventListener('click',build);
+ if(days.length){}
 }).catch(function(){document.getElementById('planList').innerHTML='<p class="pl-m">Events could not load. Try again later.</p>'});
 })();
