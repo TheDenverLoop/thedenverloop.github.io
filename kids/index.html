@@ -252,6 +252,12 @@ h3{font-size:24px;line-height:1.05}
 .teasers b{display:block;font:800 26px/1 var(--display);text-transform:uppercase;margin-bottom:8px}
 .teasers span{color:var(--mut);font-size:15px}
 </style>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Denver Loop: the best events in Denver, every Thursday">
+<meta name="twitter:title" content="Kids & family events in Denver · Free museum days · The Denver Loop">
+<meta name="twitter:description" content="Free museum days and events made for kids in Denver and the Front Range.">
+<meta name="twitter:image" content="https://thedenverloop.com/og.png">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -299,10 +305,10 @@ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
 document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
 
 </script>
-<script src="/app.js" defer></script>
+<script src="/growth.js" defer></script><script src="/app.js" defer></script>
 <script src="/specials.js" defer></script>
 <script src="/deals.js" defer></script>
 <script>(function(){var d=document.querySelector('.mnav');if(!d)return;var c1=document.getElementById('mlCount'),c2=document.getElementById('mlCount2');function sy(){if(c1&&c2)c2.textContent='('+c1.textContent+')'}sy();if(c1)new MutationObserver(sy).observe(c1,{childList:true,characterData:true,subtree:true});d.addEventListener('click',function(e){if(e.target.closest('.mnav-p a'))d.open=false});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}})})();</script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0df370dfa1c741008db189b53b798a6b"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics (skipped for test visits: ?tdl_test=1, localStorage tdl_test=1, localhost, automation) --><script>(function(){var q=location.search,t=0;try{if(/[?&]tdl_test=1\b/.test(q))localStorage.setItem('tdl_test','1');if(/[?&]tdl_test=0\b/.test(q))localStorage.removeItem('tdl_test');t=localStorage.getItem('tdl_test')==='1'}catch(e){t=/[?&]tdl_test=1\b/.test(q)}if(t||navigator.webdriver||/^(localhost|127\.|0\.0\.0\.0|\[::1\]|.*\.local$)/.test(location.hostname)||location.protocol==='file:')return;var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "0df370dfa1c741008db189b53b798a6b"}');document.head.appendChild(s)})()</script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /my-list/
+Disallow: /*?list=
 
 Sitemap: https://thedenverloop.com/sitemap.xml

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Event details · The Denver Loop</title>
+<meta name="description" content="Date, time, venue and the official link for this Denver event, plus add-to-calendar and share. From The Denver Loop, a free weekly Denver events newsletter.">
+<meta name="theme-color" content="#0b2545">
+<link rel="canonical" href="https://thedenverloop.com/events/" id="canon">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b2545;--paper:#f7f4ee;--line:#e2dcd1;--mut:#4f5b6e;--acc:#e8572a;--acc-d:#b3401a;--acc-dd:#9a3615}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:12px}
+h1{font:900 clamp(38px,8vw,64px)/.95 "Big Shoulders Display","Arial Narrow",Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin:12px 0 16px}
+.badge{display:inline-block;font:600 13px/1 Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;margin:32px 0;box-shadow:0 12px 32px -12px rgba(11,37,69,.18)}
+.ph{border-radius:14px;overflow:hidden;margin:-8px -8px 20px;aspect-ratio:4/3;max-height:340px;background:var(--line)}.ph img{width:100%;height:100%;object-fit:cover;display:block}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0}dt{font-weight:700}dd{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 16px/1 Archivo,sans-serif;padding:16px 22px;border-radius:999px;text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
+.btn-p{background:var(--acc-d);border-color:var(--acc-d);color:#fff}.btn-p:hover{background:var(--acc-dd)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.mut{color:var(--mut)}small.cr{display:block;font-size:12px;color:var(--mut);margin-top:6px}
+footer{margin-top:64px;padding:32px 0;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+@media(max-width:480px){.row .btn{flex:1 1 100%}}
+</style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Denver Loop">
+<meta property="og:title" content="Event details · The Denver Loop">
+<meta property="og:description" content="Date, time, venue and the official link for this Denver event, plus add-to-calendar and share. From The Denver Loop, a free weekly Denver events newsletter.">
+<meta property="og:image" content="https://thedenverloop.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Denver Loop: the best events in Denver, every Thursday">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Event details · The Denver Loop">
+<meta name="twitter:description" content="Date, time, venue and the official link for this Denver event, plus add-to-calendar and share. From The Denver Loop, a free weekly Denver events newsletter.">
+<meta name="twitter:image" content="https://thedenverloop.com/og.png">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/"><img src="/logo.svg" alt="The Denver Loop" width="177" height="44" style="display:block;height:44px;width:auto"></a><a class="btn btn-p" style="padding:12px 18px;min-height:0;font-size:14px" href="https://thedenverloop.beehiiv.com/subscribe?utm_source=site&amp;utm_medium=event_page" target="_blank" rel="noopener">Get in the Loop</a></div></header>
+<main class="wrap" id="main">
+<p style="margin-top:24px"><a href="/events/">← All Denver events</a></p>
+<div id="ev" aria-live="polite"><p class="mut">Loading event…</p></div>
+<section class="card">
+<h2 style="margin:0 0 8px;font-size:22px">Get the best of Denver every Thursday</h2>
+<p class="mut" style="margin:0">A free weekly email with this week's picks: music, food, markets, outdoors and family days.</p>
+<div class="row"><a class="btn btn-p" href="https://thedenverloop.beehiiv.com/subscribe?utm_source=site&amp;utm_medium=event_page" target="_blank" rel="noopener">Subscribe free</a><a class="btn" href="/events/">See what's on</a></div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 The Denver Loop · <a href="/">Home</a> · <a href="/events/">Events</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:hello@thedenverloop.com">hello@thedenverloop.com</a></div></footer>
+<script src="/growth.js"></script>
+<script>
+(function(){
+var BASE='https://thedenverloop.com',id=(new URLSearchParams(location.search).get('id')||'').replace(/[^\w-]/g,''),box=document.getElementById('ev');
+function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function safe(u){return /^https?:\/\//i.test(u||'')?u:'#'}
+function minPrice(p){if(p==null)return null;var s=String(p).trim().toLowerCase();if(!s)return null;if(/^(free\b|\$?0(\.00)?(?![\d.]))/.test(s)||/pay[- ]what/.test(s))return 0;var m=s.match(/\d+(?:\.\d+)?/g);if(!m||s.indexOf('$')<0&&!/^\d/.test(s))return null;return Math.min.apply(null,m.map(Number))}
+var F=function(o){return new Intl.DateTimeFormat('en-US',Object.assign({timeZone:'America/Denver'},o))};
+function meta(n,v,a){var m=document.head.querySelector('meta['+(a||'property')+'="'+n+'"]');if(!m){m=document.createElement('meta');m.setAttribute(a||'property',n);document.head.appendChild(m)}m.setAttribute('content',v)}
+function none(msg){box.innerHTML='<h1>'+msg+'</h1><p>It may have passed or been removed. <a href="/events/">Browse all upcoming Denver events</a>.</p>';var r=document.createElement('meta');r.name='robots';r.content='noindex';document.head.appendChild(r)}
+if(!id){none('Event not found');return}
+fetch('/events.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(all){
+ var raw=(all||[]).filter(function(x){return x&&x.id===id})[0];if(!raw){none('Event not found');return}
+ TDLG.remember(raw);var e=TDLG.norm(raw),past=TDLG.isPast(e),d=new Date(e._s);
+ var date=e.allDay&&e._sd!==e._ed?F({month:'short',day:'numeric'}).format(new Date(e._sd+'T19:00:00Z'))+' – '+F({month:'short',day:'numeric',year:'numeric'}).format(new Date(e._ed+'T19:00:00Z')):F({weekday:'long',month:'long',day:'numeric',year:'numeric'}).format(d);
+ var time=e._tba?'Time TBA':e.allDay?'All day':F({hour:'numeric',minute:'2-digit'}).format(d)+(e.end&&e._ed===e._sd?' – '+F({hour:'numeric',minute:'2-digit'}).format(new Date(Date.parse(e.end))):'');
+ var where=[e.venue,e.neighborhood].filter(Boolean).join(' · ');
+ var title=e.title+' · '+F({month:'short',day:'numeric'}).format(d)+(e.venue?' at '+e.venue:'')+' · The Denver Loop';
+ var desc=e.title+(e.venue?' at '+e.venue:'')+(e.neighborhood?', '+e.neighborhood:'')+' on '+date+(e._tba?' (time TBA)':e.allDay?'':' at '+time)+'. '+(e.price?'Price: '+e.price+'. ':'')+'Add it to your calendar or share it. Free weekly Denver events newsletter.';
+ document.title=title;var md=document.head.querySelector('meta[name="description"]');md.setAttribute('content',desc);
+ var url=BASE+'/e/?id='+encodeURIComponent(id);document.getElementById('canon').href=url;
+ meta('og:title',title);meta('og:description',desc);meta('og:url',url);meta('twitter:title',title,'name');meta('twitter:description',desc,'name');
+ var m=e.image,img=m&&typeof m.src==='string'&&/^img\/[\w\/.-]+$/.test(m.src);
+ box.innerHTML='<div class="card">'+(img?'<div class="ph"><img src="/'+esc(m.src)+'" alt="'+esc(m.alt||'')+'" width="800" height="600" onerror="this.parentNode.remove()"></div>':'')+'<span class="badge">'+esc(e.category||'Event')+(e.price?' · '+esc(e.price):' · Price TBA')+'</span>'+(past?' <span class="badge" style="background:#eee">Past</span>':'')+'<h1>'+esc(e.title)+'</h1>'+
+  '<dl><dt>When</dt><dd>'+esc(date)+' · '+esc(time)+'</dd>'+(where?'<dt>Where</dt><dd>'+esc(where)+'</dd>':'')+'<dt>Price</dt><dd>'+esc(e.price||'TBA')+'</dd><dt>Source</dt><dd><a href="'+esc(safe(e.url))+'" target="_blank" rel="noopener">'+esc(e.source||'Official link')+'</a></dd></dl>'+
+  (e.description?'<p>'+esc(e.description)+'</p>':'')+'<p class="mut" style="font-size:14px">Check details with the organizer before you go.</p>'+
+  '<div class="row">'+(past?'':'<button class="btn btn-p" type="button" data-ics="'+esc(id)+'">Add to calendar (.ics)</button><a class="btn" target="_blank" rel="noopener" href="'+esc(TDLG.gcal(e))+'">Google Calendar</a>')+'<button class="btn" type="button" data-share="'+esc(id)+'">Share</button><a class="btn" href="'+esc(safe(e.url))+'" target="_blank" rel="noopener">Official page</a></div>'+
+  (img&&m.credit?'<small class="cr">'+esc(m.credit)+'</small>':'')+'</div>';
+ if(!past){var o={'@context':'https://schema.org','@type':'Event',name:e.title,startDate:e.allDay||e._tba?e._sd:e.start,eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',location:{'@type':'Place',name:e.venue||'Denver',address:{'@type':'PostalAddress',addressLocality:e.neighborhood||'Denver',addressRegion:'CO',addressCountry:'US'}},url:url};
+  if(e.end)o.endDate=e.allDay||e._tba?e._ed:e.end;if(img)o.image=BASE+'/'+m.src;
+  if(e.price_source){var p=minPrice(e.price);if(p!=null)o.offers={'@type':'Offer',price:String(p),priceCurrency:'USD',url:e.price_source}}
+  var s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify(o);document.head.appendChild(s)}
+}).catch(function(){none('Could not load this event')});
+})();
+</script>
+<!-- Cloudflare Web Analytics (skipped for test visits: ?tdl_test=1, localStorage tdl_test=1, localhost, automation) --><script>(function(){var q=location.search,t=0;try{if(/[?&]tdl_test=1\b/.test(q))localStorage.setItem('tdl_test','1');if(/[?&]tdl_test=0\b/.test(q))localStorage.removeItem('tdl_test');t=localStorage.getItem('tdl_test')==='1'}catch(e){t=/[?&]tdl_test=1\b/.test(q)}if(t||navigator.webdriver||/^(localhost|127\.|0\.0\.0\.0|\[::1\]|.*\.local$)/.test(location.hostname)||location.protocol==='file:')return;var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "0df370dfa1c741008db189b53b798a6b"}');document.head.appendChild(s)})()</script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
