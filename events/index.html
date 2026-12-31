@@ -131,7 +131,7 @@ button.chip{font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
 .pick .ph .cr{position:absolute;left:0;right:0;bottom:0;padding:14px 10px 5px;font-size:10.5px;line-height:1.3;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6));text-align:left;padding-right:70px}.pick .ph .cr a{color:#fff;text-decoration:none}.pick .ph .cr a:hover{text-decoration:underline}
 .pick .src{font-size:13px;color:var(--mut);margin-top:var(--s2)}.pick h3 a{text-decoration:none}.pick h3 a:hover{text-decoration:underline}
 .day{margin-bottom:var(--s4)}.day h3{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding-bottom:var(--s1);border-bottom:1px solid var(--line)}
-.ev{display:grid;grid-template-columns:72px 1fr auto;gap:var(--s2);align-items:center;padding:var(--s2) 0;border-bottom:1px solid var(--line)}
+.ev{display:grid;grid-template-columns:72px 1fr auto;gap:var(--s2);align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
 .ev .t{font:600 14px/1.2 var(--display);color:var(--mut)}.ev a.tt{font-weight:600;text-decoration:none}.ev a.tt:hover{text-decoration:underline}.ev .m{font-size:14px;color:var(--mut)}
 @media(max-width:560px){.ev{grid-template-columns:60px 1fr}.ev .badge{display:none}}
 .empty{padding:var(--s4);border:1px dashed var(--line);border-radius:var(--r);color:var(--mut);text-align:center}
@@ -297,6 +297,7 @@ h3{font-size:24px;line-height:1.05}
    </div>
   </div>
   <p class="fnote" id="fNote" aria-live="polite"></p>
+  <p class="jumps"><a class="btn btn-s btn-sm" href="#plan">Plan my day ↓</a></p>
   <div id="upList" aria-live="polite"></div>
  </div>
 </div></section>
@@ -315,6 +316,9 @@ h3{font-size:24px;line-height:1.05}
 <style>.plan-sec{padding:var(--s6) 0;background:var(--paper-2)}.pl-h{margin:0 0 var(--s2);font:800 32px/1 var(--display);text-transform:uppercase;color:var(--ink)}.pl-m{color:var(--mut);font-size:15px}.pl-lab{display:grid;gap:6px;font:600 15px/1.2 var(--text);max-width:320px}.pl-lab select{font:inherit;font-size:16px;padding:12px;border:2px solid var(--ink);border-radius:2px;background:#fff;min-height:44px}#planList{display:grid;gap:8px;margin:var(--s2) 0}.pl-row{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2px solid var(--ink);padding:12px;cursor:pointer}.pl-row input{width:22px;height:22px;accent-color:var(--acc-d);margin-top:2px;flex-shrink:0}.pl-btn{font:700 15px/1 var(--text);text-transform:uppercase;letter-spacing:.04em;padding:14px 22px;background:var(--acc-d);color:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;min-height:44px}.pl-tl{list-style:none;padding:0;margin:var(--s3) 0 0;border-left:4px solid var(--acc);display:grid;gap:12px}.pl-ev,.pl-leg{padding:10px 14px;background:#fff;margin-left:-4px}.pl-leg{font-size:14px;color:var(--mut);border-left:2px dashed var(--ink)}.pl-warn{border:2px solid var(--acc-dd);background:#fff4ee;padding:10px 14px;margin-top:var(--s2);color:var(--acc-dd);font-weight:600}.pl-warn p{margin:4px 0}.pl-tl a,#planOut a{color:var(--acc-dd)}@media(max-width:700px){.plan-sec{padding:var(--s4) 0}.pl-h{font-size:26px}}</style>
 </section>
 <script src="/plan.js" defer></script>
+<style>.jumps{margin:var(--s2) 0 var(--s3)}.xm{border:0;padding:0;margin:0;font:400 14px/1.2 var(--text)}.xm summary{font:600 14px/1 var(--text);letter-spacing:0;text-transform:none;color:var(--acc-dd);text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center;padding:0;cursor:pointer;list-style:none;margin-top:-6px}.xm summary::-webkit-details-marker{display:none}.xm summary:after{content:none}.xm summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}.xm .acts{margin:0 0 4px}.xm[open] summary{margin-bottom:0}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.totop{position:fixed;right:16px;bottom:16px;z-index:40;font:600 14px/1 var(--text);padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);box-shadow:var(--sh);cursor:pointer}.totop[hidden]{display:none}</style>
+<button type="button" class="totop" id="toTop" hidden>Back to top</button>
+<script>(function(){var b=document.getElementById("toTop");function s(){b.hidden=window.scrollY<900}addEventListener("scroll",s,{passive:true});b.addEventListener("click",function(){var up=document.getElementById("upcoming");(up||document.body).scrollIntoView({behavior:"smooth",block:"start"});});s()})();</script>
 </main>
 
 <footer><div class="wrap g">
