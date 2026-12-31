@@ -282,13 +282,27 @@ h3{font-size:24px;line-height:1.05}
 
 <main>
 <section class="pagetop" id="promoters" style="background:var(--paper-2)"><div class="wrap g">
- <div class="sec-head fade"><span class="eyebrow">For promoters & venues</span><h1 class="ph1">Reach locals who are planning their weekend.</h1><p class="mut">Pricing is coming soon. Email us and we'll be in touch.</p></div>
+ <div class="sec-head fade"><span class="eyebrow">For promoters & venues</span><h1 class="ph1">Reach locals who are planning their weekend.</h1><p class="mut">Pricing on request. Tell us what you have planned and we'll reply with options.</p></div>
  <div class="tier fade"><h3>Submit an event</h3><span class="price">Free</span><ul><li>Send us your details</li><li>Considered for the weekly picks</li><li>Editorial choice, no guarantee</li></ul><a class="btn btn-s" href="mailto:hello@thedenverloop.com?subject=Event%20submission">Submit an event</a></div>
- <div class="tier f fade"><h3>Featured listing</h3><span class="price">Pricing coming soon</span><ul><li>Top spot in one issue</li><li>Clearly labeled as featured</li><li>Image and link</li></ul><a class="btn btn-p" href="mailto:hello@thedenverloop.com?subject=Featured%20listing">Ask about featuring</a></div>
- <div class="tier fade"><h3>Sponsorship</h3><span class="price">Pricing coming soon</span><ul><li>Newsletter sponsor slot</li><li>Instagram & TikTok mentions</li><li>Multi-week packages</li></ul><a class="btn btn-s" href="mailto:hello@thedenverloop.com?subject=Sponsorship">Talk sponsorship</a></div>
+ <div class="tier f fade"><h3>Featured listing</h3><span class="price">Pricing on request</span><ul><li>Top spot in one issue</li><li>Clearly labeled as featured</li><li>Image and link</li></ul><a class="btn btn-p" href="#pq" data-kind="Featured listing">Request pricing</a></div>
+ <div class="tier fade"><h3>Sponsorship</h3><span class="price">Pricing on request</span><ul><li>Newsletter sponsor slot</li><li>Instagram & TikTok mentions</li><li>Multi-week packages</li></ul><a class="btn btn-s" href="#pq" data-kind="Sponsorship">Request pricing</a></div>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap g"><div class="cta fade"><h2>Never miss a good weekend in Denver again.</h2><a class="btn" href="https://thedenverloop.beehiiv.com/subscribe" target="_blank" rel="noopener">Get in the Loop, Free →</a></div></div></section>
+<section class="pq-wrap" id="pq" aria-labelledby="pq-h"><div class="wrap">
+ <h2 id="pq-h" class="pq-h">Request pricing</h2>
+ <p class="mut">Short form. It opens an email to our team in your mail app, addressed to hello@thedenverloop.com. Nothing is stored on this site.</p>
+ <form class="pq" id="pqForm" action="mailto:hello@thedenverloop.com" method="post" enctype="text/plain">
+  <label>Name<input name="name" autocomplete="name" required></label>
+  <label>Email<input name="email" type="email" autocomplete="email" required></label>
+  <label>Venue or company<input name="org" autocomplete="organization"></label>
+  <label>What are you interested in?<select name="kind" id="pqKind"><option>Featured listing</option><option>Sponsorship</option><option>Submit an event (free)</option><option>Not sure yet</option></select></label>
+  <label>Tell us a little more<textarea name="message" rows="4"></textarea></label>
+  <button class="btn btn-p" type="submit">Open email to send</button>
+ </form>
+</div></section>
+<style>.pq-wrap{padding:var(--s6) 0;background:#fff}.pq-h{margin:0 0 var(--s2)}.pq{display:grid;gap:var(--s2);max-width:560px;margin-top:var(--s3)}.pq label{display:grid;gap:6px;font:600 15px/1.2 var(--text)}.pq input,.pq select,.pq textarea{font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:44px}.pq .btn{justify-self:start}</style>
+<script>(function(){var f=document.getElementById('pqForm');if(!f)return;document.querySelectorAll('a[href="#pq"][data-kind]').forEach(function(a){a.addEventListener('click',function(){var k=document.getElementById('pqKind');var v=a.getAttribute('data-kind');for(var i=0;i<k.options.length;i++){if(k.options[i].text===v)k.selectedIndex=i}})});f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);var sub='Pricing request: '+(d.get('kind')||'');var body=['Name: '+d.get('name'),'Email: '+d.get('email'),'Venue or company: '+(d.get('org')||''),'Interest: '+d.get('kind'),'','Message:',d.get('message')||''].join('\n');location.href='mailto:hello@thedenverloop.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body)})})();</script>
 </main>
 
 <footer><div class="wrap g">
