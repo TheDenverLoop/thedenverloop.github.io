@@ -317,7 +317,7 @@ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
 document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
 
 </script>
-<script src="/growth.js" defer></script><script src="/app.js" defer></script>
+<script src="/time.js" defer></script><script src="/growth.js" defer></script><script src="/app.js" defer></script>
 <script src="/specials.js" defer></script>
 <script src="/deals.js" defer></script>
 <script>(function(){var d=document.querySelector('.mnav');if(!d)return;var c1=document.getElementById('mlCount'),c2=document.getElementById('mlCount2');function sy(){if(c1&&c2)c2.textContent='('+c1.textContent+')'}sy();if(c1)new MutationObserver(sy).observe(c1,{childList:true,characterData:true,subtree:true});d.addEventListener('click',function(e){if(e.target.closest('.mnav-p a'))d.open=false});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}})})();</script>
