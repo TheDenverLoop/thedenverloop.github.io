@@ -12,15 +12,14 @@ function saved(){try{return JSON.parse(localStorage.getItem('tdl.mylist.v1')||'{
 function preset(day){chosen={};var m=saved();(byDay[day]||[]).forEach(function(e){if(m[e.id])chosen[e.id]=true})}
 function dirUrl(a,b){return 'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(a)+'&destination='+encodeURIComponent(b)+'&travelmode=driving'}
 function where(e){return [e.venue,e.neighborhood].filter(Boolean).join(', ')+', CO'}
-function prep(e){var s=Date.parse(e.start);if(isNaN(s))return null;var tba=!e.allDay&&!!(e.timeTBA||TBA_IDS[e.id]||/T00:00(:00)?([+-]|Z|$)/.test(e.start));
- var end=e.end?Date.parse(e.end):s+2*3600000;if(isNaN(end)||end<=s)end=s+2*3600000;
- return{id:e.id,title:e.title,venue:e.venue||'',where:where(e),day:dk(s),s:s,e:end,allDay:!!e.allDay,tba:tba||!!e.allDay}}
+function prep(e){var s=Date.parse(e.start);if(isNaN(s))return null;var end=TDLT.endOf(e);if(end===null||end<=Date.now())return null;var tba=TDLT.tba(e);
+ return{id:e.id,title:e.title,venue:e.venue||'',where:where(e),day:dk(s),s:s,e:end,hasEnd:!!e.end,allDay:!!e.allDay,tba:tba||!!e.allDay}}
 function fmt(ms){return tF.format(new Date(ms))}
 function render(){var day=document.getElementById('planDay').value,list=document.getElementById('planList');
  var rows=(byDay[day]||[]).slice().sort(function(a,b){return (a.tba-b.tba)||(a.s-b.s)});
  if(!day){list.innerHTML='<p class="pl-m">Pick a date to see its events.</p>';return}
  if(!rows.length){list.innerHTML='<p class="pl-m">No listed events on this date.</p>';return}
- list.innerHTML=rows.map(function(e){return '<label class="pl-row"><input type="checkbox" value="'+esc(e.id)+'"'+(chosen[e.id]?' checked':'')+'><span><b>'+esc(e.title)+'</b><br><small>'+(e.tba?'Time TBA':fmt(e.s)+(e.allDay?'':' – '+fmt(e.e)))+' · '+esc(e.where)+'</small></span></label>'}).join('');
+ list.innerHTML=rows.map(function(e){return '<label class="pl-row"><input type="checkbox" value="'+esc(e.id)+'"'+(chosen[e.id]?' checked':'')+'><span><b>'+esc(e.title)+'</b><br><small>'+(e.tba?'Time TBA':e.hasEnd?fmt(e.s)+' – '+fmt(e.e):fmt(e.s))+' · '+esc(e.where)+'</small></span></label>'}).join('');
  list.querySelectorAll('input').forEach(function(i){i.addEventListener('change',function(){chosen[i.value]=i.checked;if(!i.checked)delete chosen[i.value]})})}
 function build(){var day=document.getElementById('planDay').value,out=document.getElementById('planOut');
  var sel=(byDay[day]||[]).filter(function(e){return chosen[e.id]});
@@ -32,19 +31,21 @@ function build(){var day=document.getElementById('planDay').value,out=document.g
    if(e.s<prev.e){notes.push('Overlap: '+esc(prev.title)+' and '+esc(e.title)+' overlap in time.')}
    else if(gap<30&&prev.where!==e.where){notes.push('Tight: only '+Math.round(gap)+' min between '+esc(prev.title)+' and '+esc(e.title)+' at different venues.')}
    h+='<li class="pl-leg">'+(prev.where!==e.where?'<a target="_blank" rel="noopener" href="'+dirUrl(prev.where,e.where)+'">Directions to next stop</a>':'Same venue area')+(gap<0?'':' · '+Math.round(gap)+' min gap')+'</li>'}
-  h+='<li class="pl-ev"><b>'+fmt(e.s)+' – '+fmt(e.e)+'</b> '+esc(e.title)+'<br><small>'+esc(e.where)+' · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(e.where)+'">Get directions</a></small></li>';
+  h+='<li class="pl-ev"><b>'+(e.hasEnd?fmt(e.s)+' – '+fmt(e.e):fmt(e.s)+' start')+'</b> '+esc(e.title)+'<br><small>'+esc(e.where)+' · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(e.where)+'">Get directions</a></small></li>';
   prev=e});
  tbaL.forEach(function(e){h+='<li class="pl-ev"><b>Time TBA</b> '+esc(e.title)+'<br><small>'+esc(e.where)+' · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(e.where)+'">Get directions</a></small></li>'});
  h+='</ol>';
  if(notes.length)h='<div class="pl-warn">'+notes.map(function(n){return '<p>'+n+'</p>'}).join('')+'</div>'+h;
  out.innerHTML=h+'<p class="pl-m">Travel times are not estimated. Check the map before you go.</p>'}
+var raw=[],sel=document.getElementById('planDay');
+function rebuild(){var keep=sel.value;byDay={};evs=[];raw.forEach(function(e){var p=prep(e);if(!p)return;(byDay[p.day]=byDay[p.day]||[]).push(p);evs.push(p)});
+ var days=Object.keys(byDay).sort();sel.innerHTML='<option value="">Choose a date</option>'+days.map(function(k){return '<option value="'+k+'">'+k+'</option>'}).join('');
+ if(keep&&byDay[keep]){sel.value=keep;render()}else{sel.value='';document.getElementById('planList').innerHTML='<p class="pl-m">Pick a date to see its events.</p>'}}
+sel.addEventListener('change',function(){preset(sel.value);render();document.getElementById('planOut').innerHTML=''});
+document.getElementById('planBuild').addEventListener('click',build);
+setInterval(function(){if(raw.length)rebuild()},60000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&raw.length)rebuild()});
 fetch('/events.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
- d=Array.isArray(d)?d:(d.events||[]);
- d.forEach(function(e){var p=prep(e);if(!p)return;(byDay[p.day]=byDay[p.day]||[]).push(p);evs.push(p)});
- var days=Object.keys(byDay).sort(),sel=document.getElementById('planDay');
- sel.innerHTML='<option value="">Choose a date</option>'+days.map(function(k){return '<option value="'+k+'">'+k+'</option>'}).join('');
- sel.addEventListener('change',function(){preset(sel.value);render();document.getElementById('planOut').innerHTML=''});
- document.getElementById('planBuild').addEventListener('click',build);
- if(days.length){}
+ raw=Array.isArray(d)?d:(d.events||[]);rebuild();
 }).catch(function(){document.getElementById('planList').innerHTML='<p class="pl-m">Events could not load. Try again later.</p>'});
 })();

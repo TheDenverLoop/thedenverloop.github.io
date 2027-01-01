@@ -7,12 +7,10 @@ var locF=new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-di
 function dk(d){return isoF.format(d)}
 function addDays(k,n){var d=new Date(k+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
 function dayEnd(k){var n=addDays(k,1),g=Date.parse(n+'T07:00:00Z');return dk(new Date(g-1))===k?g:Date.parse(n+'T06:00:00Z')}
-function norm(e){var s=Date.parse(e.start);if(isNaN(s))return null;var sd=dk(new Date(s)),ed,end;
- if(e.allDay){ed=e.end?dk(new Date(Date.parse(e.end))):sd;end=Date.parse(addDays(ed,1)+'T07:00:00Z')}
- else{end=e.end?Date.parse(e.end):dayEnd(sd);ed=dk(new Date(e.end?Date.parse(e.end):s))}
- if(isNaN(end))end=dayEnd(sd);
- var tba=!e.allDay&&!!(e.timeTBA||TBA_IDS[e.id]||/T00:00(:00)?([+-]|Z|$)/.test(e.start));if(tba&&!e.end)end=dayEnd(sd);
- var o={};for(var k in e)o[k]=e[k];o._s=s;o._e=end;o._sd=sd;o._ed=ed;o._tba=tba;return o}
+function norm(e){var s=Date.parse(e.start);if(isNaN(s))return null;var sd=dk(new Date(s)),ed,end=TDLT.endOf(e);
+ if(e.allDay)ed=e.end?dk(new Date(Date.parse(e.end))):sd;else ed=dk(new Date(e.end?Date.parse(e.end):s));
+ var tba=TDLT.tba(e);
+ var o={};for(var k in e)o[k]=e[k];o._s=s;o._e=end;o._sd=sd;o._ed=ed;o._tba=tba;o._hasEnd=!!e.end;return o}
 function den(ms){var p={};locF.formatToParts(new Date(ms)).forEach(function(x){p[x.type]=x.value});return p.year+p.month+p.day+'T'+p.hour+p.minute+p.second}
 function utc(ms){return new Date(ms).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}
 function icsEsc(s){return String(s||'').replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n')}

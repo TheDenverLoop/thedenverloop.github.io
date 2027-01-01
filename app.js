@@ -14,12 +14,10 @@ function kDate(k){return new Date(k+'T19:00:00Z')} // noon Denver, for labels
 var TBA_IDS={'evt-400':1};window.TDL_E=function(id){return byId[id]}; // placeholder times shown as Time TBA
 function dayEnd(k){var n=addDays(k,1),g=Date.parse(n+'T07:00:00Z');return dk(new Date(g-1))===k?g:Date.parse(n+'T06:00:00Z')} // midnight Denver after day k
 // normalize: startMs, endMs (exclusive visibility end), sDay, eDay
-function norm(e){var s=Date.parse(e.start);if(isNaN(s))return null;var sd=dk(new Date(s)),ed,end;
- if(e.allDay){ed=e.end?dk(new Date(Date.parse(e.end))):sd;end=Date.parse(addDays(ed,1)+'T07:00:00Z')}
- else{end=e.end?Date.parse(e.end):dayEnd(sd);ed=dk(new Date(e.end?Date.parse(e.end):s))}
- if(isNaN(end))end=dayEnd(sd);
- var tba=!e.allDay&&(e.timeTBA||TBA_IDS[e.id]||/T00:00(:00)?([+-]|Z|$)/.test(e.start));if(tba&&!e.end)end=dayEnd(sd);
- return Object.assign({},e,{_s:s,_e:end,_sd:sd,_ed:ed,_tba:tba})}
+function norm(e){var s=Date.parse(e.start);if(isNaN(s))return null;var sd=dk(new Date(s)),ed,end=TDLT.endOf(e);
+ if(e.allDay)ed=e.end?dk(new Date(Date.parse(e.end))):sd;else ed=dk(new Date(e.end?Date.parse(e.end):s));
+ var tba=TDLT.tba(e);
+ return Object.assign({},e,{_s:s,_e:end,_sd:sd,_ed:ed,_tba:tba,_hasEnd:!!e.end})}
 function rangeLabel(sd,ed){var a=kDate(sd),b=kDate(ed);if(sd===ed)return f(a,{month:'short',day:'numeric'});
  return f(a,{month:'short',day:'numeric'})+' to '+(sd.slice(0,7)===ed.slice(0,7)?f(b,{day:'numeric'}):f(b,{month:'short',day:'numeric'}))}
 function timeLabel(e){if(e._tba)return 'Time TBA';if(e.allDay)return e._sd===e._ed?'All day':rangeLabel(e._sd,e._ed);return f(new Date(e._s),{hour:'numeric',minute:'2-digit'})}
@@ -49,7 +47,7 @@ function minPrice(p){if(p==null)return null;var s=String(p).trim().toLowerCase()
 var BUD=[0,10,25,50,100,-1],BL=['Free','$10','$25','$50','$100','Any'],bmax=-1,btba=true;
 (function(){var q=parseFloat(qs.get('max'));if(!isNaN(q)&&BUD.indexOf(q)>=0)bmax=q;if(qs.get('tba')==='0')btba=false})();
 function budOk(e){if(bmax<0)return true;if(e._p==null)return btba;return e._p<=bmax}
-function today(){return dk(new Date())}
+function today(){return dk(new Date(Date.now()-3*3600000))} // service day: 1 AM still counts as the night before
 function presets(){var t=today(),d=dow(t),fri=d===0?addDays(t,-2):addDays(t,(5-d+7)%7),sun=addDays(fri,2),ws=d===0||d===6?t:(d===5?t:fri);
  return{'Today':[t,t],'This weekend':[ws,sun],'Next 7 days':[t,addDays(t,6)]}}
 function syncUrl(){var u=new URL(location.href);['from','to','view','cat','area','max','tba'].forEach(function(k){u.searchParams.delete(k)});if(from)u.searchParams.set('from',from);if(to)u.searchParams.set('to',to);if(cat)u.searchParams.set('cat',cat);if(area)u.searchParams.set('area',area);if(bmax>=0)u.searchParams.set('max',String(bmax));if(bmax>=0&&!btba)u.searchParams.set('tba','0');history.replaceState(null,'',u.pathname+u.search+u.hash)}
@@ -104,8 +102,8 @@ function renderList(){
  var c=$id('clrD');if(c)c.onclick=function(){setRange('','')};
  if(!ev.length){list.innerHTML=empty(all.length?'No events match those filters.':'No upcoming events listed right now.');return}
  var sig=[cat,area,from,to,bmax,btba].join('|');if(sig!==lastSig){lim=PAGE;lastSig=sig}var total=ev.length;ev=ev.slice(0,lim);
- var t=today(),floor=from&&from>t?from:t,groups={},order=[];
- ev.forEach(function(e){var k=e._sd<floor?floor:e._sd;if(!groups[k]){groups[k]=[];order.push(k)}groups[k].push(e)});order.sort();
+ var t=today(),floor=from&&from>t?from:t,yest=addDays(t,-1),groups={},order=[];
+ ev.forEach(function(e){var k=e._sd<floor?(e._sd===yest?e._sd:floor):e._sd;if(!groups[k]){groups[k]=[];order.push(k)}groups[k].push(e)});order.sort();
  list.innerHTML=order.map(function(k){return '<div class="day"><h3>'+f(kDate(k),{weekday:'long',month:'long',day:'numeric'})+'</h3>'+groups[k].map(function(e){
   return '<div class="ev"><div class="t">'+timeLabel(e)+'</div><div><a class="tt" href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.title)+'</a>'+kid(e)+'<div class="m">'+esc(e.venue)+(e.neighborhood?' · '+esc(e.neighborhood):'')+(e.price?' · '+esc(e.price):' · <span class="tba">Price TBA</span>')+(dupSrc(e)?'':' · <a href="'+esc(safeUrl(e.url))+'" target="_blank" rel="noopener">'+esc(e.source||'source')+'</a>')+'</div>'+moreBox(e)+'</div><span class="badge">'+esc(e.category)+'</span>'+heart(e)+'</div>'}).join('')+'</div>'}).join('')+(total>lim?'<div class="more"><button class="btn btn-s" type="button" id="upMore">Show more events ('+(total-lim)+' left)</button></div>':'');
  var mb=$id('upMore');if(mb)mb.onclick=function(){var sy=window.scrollY,first=lim;lim+=PAGE;renderList();window.scrollTo({top:sy,left:0,behavior:"instant"});var t=document.querySelectorAll('#upList .ev .tt')[first];if(t)t.focus({preventScroll:true});if(typeof syncHearts==='function')syncHearts()}}
@@ -172,6 +170,17 @@ function importShared(){var ids=(qs.get('list')||'').split(',').map(function(x){
  mlBody.parentNode.insertBefore(box,mlBody)}
 
 /* ---------- boot ---------- */
+var lastData=null;
+function rowKey(ev){var t=ev.querySelector('.tt');return t?(t.getAttribute('href')||'')+'|'+t.textContent:''}
+/* Re-run the list when the clock moves on. Keeps the reader's place (anchored to the first row on screen) and any open More menus. */
+function rerender(){if(!lastData)return;var open={},anchor=null,aTop=0;
+ document.querySelectorAll('#upList .ev').forEach(function(ev){var d=ev.querySelector('details.xm[open]');if(d)open[rowKey(ev)]=1;var r=ev.getBoundingClientRect();if(!anchor&&r.bottom>0){anchor=rowKey(ev);aTop=r.top}});
+ var sy=window.scrollY;render(lastData);
+ document.querySelectorAll('#upList .ev').forEach(function(ev){var k=rowKey(ev);if(open[k]){var d=ev.querySelector('details.xm');if(d)d.open=true}});
+ var moved=null;if(anchor)document.querySelectorAll('#upList .ev').forEach(function(ev){if(!moved&&rowKey(ev)===anchor)moved=ev.getBoundingClientRect().top});
+ window.scrollTo({top:moved!==null?sy+(moved-aTop):sy,left:0,behavior:'instant'})}
+setInterval(rerender,60000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)rerender()});
 function render(data){var now=Date.now();byId={};
  var raw=(Array.isArray(data)?data:[]).filter(function(e){return e&&e.title&&e.start}).map(norm).filter(Boolean);
  raw.forEach(function(e){if(e.id)byId[e.id]=e;e._p=minPrice(e.price)});
@@ -185,7 +194,7 @@ function render(data){var now=Date.now();byId={};
  if(t){tk.innerHTML=t+t;tk.parentNode.hidden=false}else tk.parentNode.hidden=true;
  dFrom.value=from;dTo.value=to;renderList();renderKids();renderMine();importShared();syncHearts();
  var view=qs.get('view');if(view==='kids'&&!location.hash)$id('kids').scrollIntoView();else if((from||to)&&!location.hash)$id('upcoming').scrollIntoView()}
-function getEv(n){return fetch('/events.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){if(n>0)return new Promise(function(ok){setTimeout(ok,600)}).then(function(){return getEv(n-1)});throw e})}getEv(2).then(render).catch(function(){render([])});
+function getEv(n){return fetch('/events.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){if(n>0)return new Promise(function(ok){setTimeout(ok,600)}).then(function(){return getEv(n-1)});throw e})}getEv(2).then(function(d){lastData=d;render(d)}).catch(function(){lastData=[];render([])});
 })();
 if('serviceWorker' in navigator&&location.protocol!=='file:'){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}
 (function(){var ios=/iPhone|iPad|iPod/.test(navigator.userAgent),standalone=navigator.standalone||matchMedia('(display-mode: standalone)').matches,h=$id('a2hs');
